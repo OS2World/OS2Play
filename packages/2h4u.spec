@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-2h4u
-Version:        1.3r3
+Version:        1.3r4
 Release:        2%{?dist}
 Summary:        2H4U (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -28,9 +28,9 @@ Requires:       stdcpp6.dll
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/2h4u %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-2H4U/dist/2h4u-1.3r3-os2-sdl3-fix1.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-2H4U/dist/2h4u-1.3r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/2h4u-1.3r3/. %{buildroot}%{_prefix}/games/os2/2h4u/
+cp -R stage/2h4u-1.3r4/. %{buildroot}%{_prefix}/games/os2/2h4u/
 cat > %{buildroot}%{_datadir}/os2play/games/2h4u.json <<'EOF'
 {"id": "2h4u", "dir": "/@unixroot/usr/games/os2/2h4u", "run": "2h4u.exe"}
 EOF
