@@ -38,6 +38,7 @@ The catalogue is itself a package, `os2play-catalogue`, so `yum` delivers new ga
   `sh packages/build_games.sh` (the game packages).
 - Index: `createrepo_c --general-compress-type=gz --baseurl <release download URL> <folder>`.
   Gzip matters: the `yum` of ArcaOS cannot read the default compression.
+  Run it without `TZ` set: a wrong index timestamp makes `yum` reject the new index as older.
 
 Paths in the scripts assume the folder is `D:\Projects\Qt\OS2Play`.
 

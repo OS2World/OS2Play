@@ -1,5 +1,5 @@
 # On ArcaOS: builds the packages that get published into publish/ and indexes them.
-export PATH="C:/usr/bin;C:/OS2;$PATH" UNIXROOT=C: TZ=UTC0
+export PATH="C:/usr/bin;C:/OS2;$PATH" UNIXROOT=C: TZ=UTC0   # for rpmbuild only; never index with this (see build notes)
 P=D:/Projects/Qt/OS2Play
 URL=https://github.com/OS2World/OS2Play/releases/download/packages/
 cd $P

@@ -134,7 +134,7 @@ public:
         });
         connect(install, &QPushButton::clicked, this, [this] { yum("install"); });
         connect(remove, &QPushButton::clicked, this, [this] { yum("remove"); });
-        connect(refresh, &QPushButton::clicked, this, [this] { run({"-y", "update", "os2play-catalogue"}); });
+        connect(refresh, &QPushButton::clicked, this, [this] { run({"-y", "--setopt=metadata_expire=0", "update", "os2play-catalogue"}); });
 
         fill();
         refreshInstalled();
