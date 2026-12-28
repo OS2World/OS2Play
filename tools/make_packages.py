@@ -27,6 +27,9 @@ NAMES = {
     "Still_Yet_Another_Sokoban_2": ("syasokoban2", "Still Yet Another Sokoban 2"),
 }
 
+# categories that do not follow from the repository name
+CATEGORIES = {"yape": "Emulators"}
+
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
@@ -100,7 +103,7 @@ for folder in folders:
     version = version[version.index("-") + 1:].replace("-", ".")
     description, licence = repos.get(repo, ("", None))
     package = "os2game-" + gid
-    games.append({"id": gid, "title": title, "category": category.title(), "package": package,
+    games.append({"id": gid, "title": title, "category": CATEGORIES.get(gid, category.title()), "package": package,
                   "version": version, "description": description or "",
                   "license": licence if licence not in (None, "NOASSERTION") else "not declared",
                   "homepage": "https://github.com/OS2World/" + repo})
