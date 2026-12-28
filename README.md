@@ -30,6 +30,8 @@ from its package on ArcaOS in a virtual machine, not played through.
 | release `packages` | the RPM files |
 
 The catalogue is itself a package, `os2play-catalogue`, so `yum` delivers new games.
+It also requires the oldest library versions the games should run with, so the same update
+brings in a fixed SDL3.
 
 ## Build
 
