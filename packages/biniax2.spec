@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-biniax2
-Version:        1.30r3
+Version:        1.30r4
 Release:        1%{?dist}
 Summary:        Biniax-2 (SDL3 game for OS/2)
 License:        Zlib
@@ -26,9 +26,9 @@ Biniax-2 for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/biniax2 %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Biniax-2/dist/biniax2-1.30r3-os2-sdl3-fix1.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Biniax-2/dist/biniax2-1.30r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/biniax2-1.30r3/. %{buildroot}%{_prefix}/games/os2/biniax2/
+cp -R stage/biniax2-1.30r4/. %{buildroot}%{_prefix}/games/os2/biniax2/
 cat > %{buildroot}%{_datadir}/os2play/games/biniax2.json <<'EOF'
 {"id": "biniax2", "dir": "/@unixroot/usr/games/os2/biniax2", "run": "biniax2.exe"}
 EOF

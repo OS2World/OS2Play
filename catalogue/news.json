@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-28",
+   "title": "Ctrl+X quits, and four more games",
+   "text": "Every game now closes with Ctrl+X, and switches full screen with Alt+Enter.\nAtomiks, xrick, 54321 and Lopan are in the library. The catalogue holds freeware and open source games."
+  },
+  {
+   "date": "2026-12-28",
    "title": "Eleven more games",
    "text": "AirStrike, Amphetamine, Anagramarama, Berusky, Biniax-2, Blob Wars, Cuyo, DD2, Don Ceferino, SnakeMe and Still Yet Another Sokoban 2 are in the library now."
   },

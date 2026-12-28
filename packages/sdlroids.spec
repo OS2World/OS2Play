@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-sdlroids
-Version:        1.3.4r3
+Version:        1.3.4r4
 Release:        1%{?dist}
 Summary:        SDLRoids (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -25,9 +25,9 @@ SDLRoids for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/sdlroids %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-SDLRoids/dist/sdlroids-1.3.4r3-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-SDLRoids/dist/sdlroids-1.3.4r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/sdlroids-1.3.4r3/. %{buildroot}%{_prefix}/games/os2/sdlroids/
+cp -R stage/sdlroids-1.3.4r4/. %{buildroot}%{_prefix}/games/os2/sdlroids/
 cat > %{buildroot}%{_datadir}/os2play/games/sdlroids.json <<'EOF'
 {"id": "sdlroids", "dir": "/@unixroot/usr/games/os2/sdlroids", "run": "sdlroids.exe"}
 EOF

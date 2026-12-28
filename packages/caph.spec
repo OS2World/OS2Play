@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-caph
-Version:        1.1r4
+Version:        1.1r5
 Release:        2%{?dist}
 Summary:        Caph (SDL3 game for OS/2)
 License:        GPL-3.0
@@ -25,9 +25,9 @@ Caph for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/caph %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/_sdl3work/GAME-SDL-EDUCATIONAL-Caph/dist/caph-1.1r4-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/_sdl3work/GAME-SDL-EDUCATIONAL-Caph/dist/caph-1.1r5-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/caph-1.1r4/. %{buildroot}%{_prefix}/games/os2/caph/
+cp -R stage/caph-1.1r5/. %{buildroot}%{_prefix}/games/os2/caph/
 cat > %{buildroot}%{_datadir}/os2play/games/caph.json <<'EOF'
 {"id": "caph", "dir": "/@unixroot/usr/games/os2/caph", "run": "caph.exe"}
 EOF

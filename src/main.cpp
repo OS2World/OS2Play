@@ -2,7 +2,7 @@
 // usage: os2play [--catalogue file] [--tab games|news|about] [--shot file.png]
 #include <QtWidgets>
 
-#define OS2PLAY_VERSION "0.2"
+#define OS2PLAY_VERSION "0.3"
 
 struct Game {
     QString id, title, category, package, version, description, license, homepage;
@@ -288,7 +288,7 @@ private:
             "<h1>OS2Play</h1>"
             "<p>Version %1 (early prototype), Qt %2</p>"
             "<p>A game library for ArcaOS and OS/2: browse, install, play and remove<br>"
-            "open source games. It installs them with <b>yum</b> and <b>rpm</b>.</p>"
+            "freeware and open source games. It installs them with <b>yum</b> and <b>rpm</b>.</p>"
             "<p>Made by the OS2World community.<br>"
             "<a href=\"https://github.com/OS2World/OS2Play\">github.com/OS2World/OS2Play</a><br>"
             "<a href=\"https://www.os2world.com\">www.os2world.com</a></p>"

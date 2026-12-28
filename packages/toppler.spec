@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-toppler
-Version:        1.3.6r3
+Version:        1.3.6r4
 Release:        2%{?dist}
 Summary:        Toppler (SDL3 game for OS/2)
 License:        GPL-3.0
@@ -27,9 +27,9 @@ Toppler for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/toppler %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-Toppler/dist/toppler-1.3.6r3-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-Toppler/dist/toppler-1.3.6r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/toppler-1.3.6r3/. %{buildroot}%{_prefix}/games/os2/toppler/
+cp -R stage/toppler-1.3.6r4/. %{buildroot}%{_prefix}/games/os2/toppler/
 cat > %{buildroot}%{_datadir}/os2play/games/toppler.json <<'EOF'
 {"id": "toppler", "dir": "/@unixroot/usr/games/os2/toppler", "run": "toppler.exe"}
 EOF

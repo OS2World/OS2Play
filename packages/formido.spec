@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-formido
-Version:        1.0.1r5
+Version:        1.0.1r6
 Release:        2%{?dist}
 Summary:        Formido (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -27,9 +27,9 @@ Formido for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/formido %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Formido/dist/formido-1.0.1r5-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Formido/dist/formido-1.0.1r6-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/formido-1.0.1r5/. %{buildroot}%{_prefix}/games/os2/formido/
+cp -R stage/formido-1.0.1r6/. %{buildroot}%{_prefix}/games/os2/formido/
 cat > %{buildroot}%{_datadir}/os2play/games/formido.json <<'EOF'
 {"id": "formido", "dir": "/@unixroot/usr/games/os2/formido", "run": "formido.exe"}
 EOF

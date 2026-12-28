@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-blobwars
-Version:        2.00r2
+Version:        2.00r3
 Release:        2%{?dist}
 Summary:        Blob Wars: Metal Blob Solid (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -29,17 +29,17 @@ Blob Wars: Metal Blob Solid for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/blobwars %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part1of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part2of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part3of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part4of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part5of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part6of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part7of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part8of9.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r2-os2-sdl3-part9of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part1of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part2of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part3of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part4of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part5of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part6of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part7of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part8of9.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/dist/blobwars-2.00r3-os2-sdl3-part9of9.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/blobwars-2.00r2/. %{buildroot}%{_prefix}/games/os2/blobwars/
+cp -R stage/blobwars-2.00r3/. %{buildroot}%{_prefix}/games/os2/blobwars/
 cat > %{buildroot}%{_datadir}/os2play/games/blobwars.json <<'EOF'
 {"id": "blobwars", "dir": "/@unixroot/usr/games/os2/blobwars", "run": "blobwars.exe"}
 EOF

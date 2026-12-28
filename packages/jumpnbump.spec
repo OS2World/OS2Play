@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-jumpnbump
-Version:        1.61r2
+Version:        1.61r3
 Release:        2%{?dist}
 Summary:        JumpnBump (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -26,9 +26,9 @@ JumpnBump for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/jumpnbump %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-JumpnBump/dist/jumpnbump-1.61r2-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-JumpnBump/dist/jumpnbump-1.61r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/jumpnbump-1.61r2/. %{buildroot}%{_prefix}/games/os2/jumpnbump/
+cp -R stage/jumpnbump-1.61r3/. %{buildroot}%{_prefix}/games/os2/jumpnbump/
 cat > %{buildroot}%{_datadir}/os2play/games/jumpnbump.json <<'EOF'
 {"id": "jumpnbump", "dir": "/@unixroot/usr/games/os2/jumpnbump", "run": "jumpnbump.exe"}
 EOF

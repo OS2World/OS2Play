@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-bomberclone
-Version:        0.12.0
+Version:        0.12.0r2
 Release:        1%{?dist}
 Summary:        BomberClone (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -26,9 +26,9 @@ BomberClone for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/bomberclone %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-BomberClone/dist/bomberclone-0.12.0-os2-fix1.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-BomberClone/dist/bomberclone-0.12.0r2-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/bomberclone-0.12.0/. %{buildroot}%{_prefix}/games/os2/bomberclone/
+cp -R stage/bomberclone-0.12.0r2/. %{buildroot}%{_prefix}/games/os2/bomberclone/
 cat > %{buildroot}%{_datadir}/os2play/games/bomberclone.json <<'EOF'
 {"id": "bomberclone", "dir": "/@unixroot/usr/games/os2/bomberclone", "run": "bomberclone.exe"}
 EOF

@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-cuyo
-Version:        2.1.0r4
+Version:        2.1.0r5
 Release:        2%{?dist}
 Summary:        Cuyo (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
@@ -28,9 +28,9 @@ Cuyo for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/cuyo %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Cuyo/dist/cuyo-2.1.0r4-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Cuyo/dist/cuyo-2.1.0r5-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/cuyo-2.1.0r4/. %{buildroot}%{_prefix}/games/os2/cuyo/
+cp -R stage/cuyo-2.1.0r5/. %{buildroot}%{_prefix}/games/os2/cuyo/
 cat > %{buildroot}%{_datadir}/os2play/games/cuyo.json <<'EOF'
 {"id": "cuyo", "dir": "/@unixroot/usr/games/os2/cuyo", "run": "cuyo.exe"}
 EOF

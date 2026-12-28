@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-yape
-Version:        0.32.3r2
+Version:        0.32.3r3
 Release:        2%{?dist}
 Summary:        YAPE (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -25,9 +25,9 @@ YAPE for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/yape %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-YAPE/dist/yape-0.32.3r2-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-YAPE/dist/yape-0.32.3r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/yape-0.32.3r2/. %{buildroot}%{_prefix}/games/os2/yape/
+cp -R stage/yape-0.32.3r3/. %{buildroot}%{_prefix}/games/os2/yape/
 cat > %{buildroot}%{_datadir}/os2play/games/yape.json <<'EOF'
 {"id": "yape", "dir": "/@unixroot/usr/games/os2/yape", "run": "yape.exe"}
 EOF

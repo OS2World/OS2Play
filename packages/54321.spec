@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-54321
-Version:        r3
+Version:        r4
 Release:        2%{?dist}
 Summary:        54321 (SDL3 game for OS/2)
-License:        not declared
+License:        Freeware, no licence stated
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-54321
 AutoReqProv:    no
@@ -26,9 +26,9 @@ Requires:       stdcpp6.dll
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/54321 %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-54321/dist/54321-r3-os2-sdl3-fix1.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-54321/dist/54321-r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/54321-r3/. %{buildroot}%{_prefix}/games/os2/54321/
+cp -R stage/54321-r4/. %{buildroot}%{_prefix}/games/os2/54321/
 cat > %{buildroot}%{_datadir}/os2play/games/54321.json <<'EOF'
 {"id": "54321", "dir": "/@unixroot/usr/games/os2/54321", "run": "54321.cmd"}
 EOF

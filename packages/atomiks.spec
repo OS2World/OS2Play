@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-atomiks
-Version:        1.0.4.1r3
+Version:        1.0.4.1r4
 Release:        1%{?dist}
 Summary:        Atomiks (SDL3 game for OS/2)
-License:        not declared
+License:        GPL program; Atomix artwork used with permission
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Atomiks
 AutoReqProv:    no
@@ -25,9 +25,9 @@ Atomiks for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/atomiks %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Atomiks/dist/atomiks-1.0.4.1r3-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Atomiks/dist/atomiks-1.0.4.1r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/atomiks-1.0.4.1r3/. %{buildroot}%{_prefix}/games/os2/atomiks/
+cp -R stage/atomiks-1.0.4.1r4/. %{buildroot}%{_prefix}/games/os2/atomiks/
 cat > %{buildroot}%{_datadir}/os2play/games/atomiks.json <<'EOF'
 {"id": "atomiks", "dir": "/@unixroot/usr/games/os2/atomiks", "run": "atomiks.exe"}
 EOF

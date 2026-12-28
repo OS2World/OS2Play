@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-dd2
-Version:        0.2.2b_r3
+Version:        0.2.2b_r4
 Release:        1%{?dist}
 Summary:        DD2 (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
@@ -25,9 +25,9 @@ DD2 for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/dd2 %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAMES-SDL-ACTION-DD2/dist/dd2-0.2.2b_r3-os2-sdl3-fix1.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAMES-SDL-ACTION-DD2/dist/dd2-0.2.2b_r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/dd2-0.2.2b_r3/. %{buildroot}%{_prefix}/games/os2/dd2/
+cp -R stage/dd2-0.2.2b_r4/. %{buildroot}%{_prefix}/games/os2/dd2/
 cat > %{buildroot}%{_datadir}/os2play/games/dd2.json <<'EOF'
 {"id": "dd2", "dir": "/@unixroot/usr/games/os2/dd2", "run": "dd2.exe"}
 EOF

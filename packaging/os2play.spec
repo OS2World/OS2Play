@@ -1,5 +1,5 @@
 Name:           os2play
-Version:        0.2
+Version:        0.3
 Release:        1%{?dist}
 Summary:        Game library for ArcaOS on top of rpm and yum
 License:        BSD-3-Clause
@@ -12,7 +12,7 @@ Requires:       yum
 Requires:       os2play-catalogue
 
 %description
-Browse, install and start open source games. Uses yum underneath.
+Browse, install and start freeware and open source games. Uses yum underneath.
 
 %install
 rm -rf %{buildroot}

@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-amoebax
-Version:        0.2.1r2
+Version:        0.2.1r3
 Release:        2%{?dist}
 Summary:        Amoebax (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -27,10 +27,10 @@ Amoebax for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/amoebax %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Amoebax/dist/amoebax-0.2.1r2-os2-sdl3-part1of2.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Amoebax/dist/amoebax-0.2.1r2-os2-sdl3-part2of2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Amoebax/dist/amoebax-0.2.1r3-os2-sdl3-part1of2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Amoebax/dist/amoebax-0.2.1r3-os2-sdl3-part2of2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/amoebax-0.2.1r2/. %{buildroot}%{_prefix}/games/os2/amoebax/
+cp -R stage/amoebax-0.2.1r3/. %{buildroot}%{_prefix}/games/os2/amoebax/
 cat > %{buildroot}%{_datadir}/os2play/games/amoebax.json <<'EOF'
 {"id": "amoebax", "dir": "/@unixroot/usr/games/os2/amoebax", "run": "amoebax.exe"}
 EOF

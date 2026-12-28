@@ -1,6 +1,6 @@
 # OS2Play
 
-A game library for ArcaOS: browse, install, play and remove open source games. It is a Qt 6
+A game library for ArcaOS: browse, install, play and remove freeware and open source games. It is a Qt 6
 program on top of `yum` and `rpm`. **Early prototype** ("OS2Play" is a working name).
 
 ## Install on ArcaOS

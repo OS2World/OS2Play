@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-donceferino
-Version:        0.97.8r3
+Version:        0.97.8r4
 Release:        2%{?dist}
 Summary:        DonCeferino (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -27,9 +27,9 @@ DonCeferino for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/donceferino %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-DonCeferino/dist/ceferino-0.97.8r3-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-DonCeferino/dist/ceferino-0.97.8r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/ceferino-0.97.8r3/. %{buildroot}%{_prefix}/games/os2/donceferino/
+cp -R stage/ceferino-0.97.8r4/. %{buildroot}%{_prefix}/games/os2/donceferino/
 cat > %{buildroot}%{_datadir}/os2play/games/donceferino.json <<'EOF'
 {"id": "donceferino", "dir": "/@unixroot/usr/games/os2/donceferino", "run": "ceferino.exe"}
 EOF

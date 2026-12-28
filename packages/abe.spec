@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-abe
-Version:        1.2r3
+Version:        1.2r4
 Release:        1%{?dist}
 Summary:        Abe's Amazing Adventure (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -25,9 +25,9 @@ Abe's Amazing Adventure for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/abe %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure/dist/abe-1.2r3-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure/dist/abe-1.2r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/abe-1.2r3/. %{buildroot}%{_prefix}/games/os2/abe/
+cp -R stage/abe-1.2r4/. %{buildroot}%{_prefix}/games/os2/abe/
 cat > %{buildroot}%{_datadir}/os2play/games/abe.json <<'EOF'
 {"id": "abe", "dir": "/@unixroot/usr/games/os2/abe", "run": "abe.exe"}
 EOF

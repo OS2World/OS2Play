@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-anagramarama
-Version:        0.9r3
+Version:        0.9r4
 Release:        1%{?dist}
 Summary:        Anagramarama (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
@@ -26,9 +26,9 @@ Anagramarama for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/anagramarama %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Anagramarama/dist/anagramarama-0.9r3-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Anagramarama/dist/anagramarama-0.9r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/anagramarama-0.9r3/. %{buildroot}%{_prefix}/games/os2/anagramarama/
+cp -R stage/anagramarama-0.9r4/. %{buildroot}%{_prefix}/games/os2/anagramarama/
 cat > %{buildroot}%{_datadir}/os2play/games/anagramarama.json <<'EOF'
 {"id": "anagramarama", "dir": "/@unixroot/usr/games/os2/anagramarama", "run": "anagramarama.exe"}
 EOF

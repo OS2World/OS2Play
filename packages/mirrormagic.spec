@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-mirrormagic
-Version:        3.3.0
+Version:        3.3.0r2
 Release:        2%{?dist}
 Summary:        MirrorMagic (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -28,9 +28,9 @@ MirrorMagic for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/mirrormagic %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-MirrorMagic/dist/mirrormagic-3.3.0-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-MirrorMagic/dist/mirrormagic-3.3.0r2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/mirrormagic-3.3.0-os2-sdl3/. %{buildroot}%{_prefix}/games/os2/mirrormagic/
+cp -R stage/mirrormagic-3.3.0r2-os2-sdl3/. %{buildroot}%{_prefix}/games/os2/mirrormagic/
 cat > %{buildroot}%{_datadir}/os2play/games/mirrormagic.json <<'EOF'
 {"id": "mirrormagic", "dir": "/@unixroot/usr/games/os2/mirrormagic", "run": "mirrormagic.exe"}
 EOF

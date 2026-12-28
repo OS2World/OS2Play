@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-rocksndiamonds
-Version:        4.3.6.0
+Version:        4.3.6.0r2
 Release:        2%{?dist}
 Summary:        RocksnDiamonds (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -28,9 +28,9 @@ RocksnDiamonds for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/rocksndiamonds %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-RocksnDiamonds/dist/rocksndiamonds-4.3.6.0-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-RocksnDiamonds/dist/rocksndiamonds-4.3.6.0r2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/rocksndiamonds-4.3.6.0-os2-sdl3/. %{buildroot}%{_prefix}/games/os2/rocksndiamonds/
+cp -R stage/rocksndiamonds-4.3.6.0r2-os2-sdl3/. %{buildroot}%{_prefix}/games/os2/rocksndiamonds/
 cat > %{buildroot}%{_datadir}/os2play/games/rocksndiamonds.json <<'EOF'
 {"id": "rocksndiamonds", "dir": "/@unixroot/usr/games/os2/rocksndiamonds", "run": "rocksndiamonds.exe"}
 EOF

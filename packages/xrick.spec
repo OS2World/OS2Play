@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-xrick
-Version:        021212r3
+Version:        021212r4
 Release:        2%{?dist}
 Summary:        xrick (SDL3 game for OS/2)
-License:        not declared
+License:        Freeware; game data from Rick Dangerous
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-ACTION-xrick
 AutoReqProv:    no
@@ -25,9 +25,9 @@ xrick for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/xrick %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-xrick/dist/xrick-021212r3-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-xrick/dist/xrick-021212r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/xrick-021212r3/. %{buildroot}%{_prefix}/games/os2/xrick/
+cp -R stage/xrick-021212r4/. %{buildroot}%{_prefix}/games/os2/xrick/
 cat > %{buildroot}%{_datadir}/os2play/games/xrick.json <<'EOF'
 {"id": "xrick", "dir": "/@unixroot/usr/games/os2/xrick", "run": "xrick.exe"}
 EOF

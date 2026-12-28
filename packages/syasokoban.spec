@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-syasokoban
-Version:        1.02r2
+Version:        1.02r3
 Release:        2%{?dist}
 Summary:        Still Yet Another Sokoban (SDL3 game for OS/2)
 License:        GPL-3.0
@@ -25,9 +25,9 @@ Still Yet Another Sokoban for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/syasokoban %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban/dist/syasokoban-1.02r2-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban/dist/syasokoban-1.02r3-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/syasokoban-1.02r2/. %{buildroot}%{_prefix}/games/os2/syasokoban/
+cp -R stage/syasokoban-1.02r3/. %{buildroot}%{_prefix}/games/os2/syasokoban/
 cat > %{buildroot}%{_datadir}/os2play/games/syasokoban.json <<'EOF'
 {"id": "syasokoban", "dir": "/@unixroot/usr/games/os2/syasokoban", "run": "syasokoban.exe"}
 EOF

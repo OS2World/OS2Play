@@ -36,12 +36,17 @@ LICENSES = {
     "berusky": "GPL-2.0", "biniax2": "Zlib", "blobwars": "GPL-2.0", "cuyo": "GPL-2.0-or-later",
     "dd2": "GPL-2.0-or-later", "donceferino": "GPL-2.0", "snakeme": "GPL-2.0",
     "syasokoban2": "GPL-2.0 or BSD",
+    # freeware: free of charge, without a full open source licence
+    "atomiks": "GPL program; Atomix artwork used with permission",
+    "xrick": "Freeware; game data from Rick Dangerous",
+    "54321": "Freeware, no licence stated",
+    "lopan": "Freeware, no licence stated",
 }
 
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
-MINIMUM = ["SDL3 >= 3.4.22-3", "os2play >= 0.2"]   # 0.2 shows the icons and news
+MINIMUM = ["SDL3 >= 3.4.22-3", "os2play >= 0.3"]
 
 
 def imports(data):

@@ -1,11 +1,13 @@
 2h4u
 2pong
+54321
 abe
 airstrike
 alizarintetris
 amoebax
 amphetamine
 anagramarama
+atomiks
 berusky
 biniax2
 blobwars
@@ -19,6 +21,7 @@ gilbert
 jumpnbump
 kobodeluxe
 kuklomenos
+lopan
 mirrormagic
 rockdodger
 rocksndiamonds
@@ -30,4 +33,5 @@ syasokoban
 syasokoban2
 tinytrispc
 toppler
+xrick
 yape

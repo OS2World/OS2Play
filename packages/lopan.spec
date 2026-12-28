@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-lopan
-Version:        0.9r2
+Version:        0.9r3
 Release:        1%{?dist}
 Summary:        Lopan (SDL3 game for OS/2)
-License:        not declared
+License:        Freeware, no licence stated
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-BOARD-Lopan
 AutoReqProv:    no
@@ -24,9 +24,9 @@ Lopan for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/lopan %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-BOARD-Lopan/dist/lopan-0.9r2-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-BOARD-Lopan/dist/lopan-0.9r3-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/lopan-0.9r2/. %{buildroot}%{_prefix}/games/os2/lopan/
+cp -R stage/lopan-0.9r3/. %{buildroot}%{_prefix}/games/os2/lopan/
 cat > %{buildroot}%{_datadir}/os2play/games/lopan.json <<'EOF'
 {"id": "lopan", "dir": "/@unixroot/usr/games/os2/lopan", "run": "lopan.exe"}
 EOF
