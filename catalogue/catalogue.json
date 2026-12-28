@@ -16,7 +16,7 @@
    "title": "2Pong",
    "category": "Strategy",
    "package": "os2game-2pong",
-   "version": "1.0.1a.r3",
+   "version": "1.0.1a.r4",
    "description": "A pong clone. However, there is one visible difference from the regular pong - it is played with two balls instead of one.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-2Pong"
@@ -26,7 +26,7 @@
    "title": "Abe's Amazing Adventure",
    "category": "Adventure",
    "package": "os2game-abe",
-   "version": "1.2r2",
+   "version": "1.2r3",
    "description": "A scrolling, platform-jumping, key-collecting, ancient pyramid exploring game, vaguely in the style of similar games for the Commodore+4. The game is intended to show young people (I'm writing it for my son's birthday) all the cool games they missed.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure"
@@ -36,7 +36,7 @@
    "title": "Alizarin Tetris",
    "category": "Puzzle",
    "package": "os2game-alizarintetris",
-   "version": "1.0.7r3",
+   "version": "1.0.7r4",
    "description": "Alizarin Tetris is a Tetris-like game with a twist for Unix, Win32 and BeOS systems. It includes multi-player support, user-extensible color, shape and sound styles, can use TCP/IP networking and features a few different AI opponents. It was written using the SDL Library. ",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Alizarin_Tetris"
@@ -76,7 +76,7 @@
    "title": "Formido",
    "category": "Action",
    "package": "os2game-formido",
-   "version": "1.0.1r4",
+   "version": "1.0.1r5",
    "description": "Formido is one of those games, where you are loaded with some guns and you go shooting different things.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Formido"
@@ -86,7 +86,7 @@
    "title": "Gilbert and the Doors",
    "category": "Action",
    "package": "os2game-gilbert",
-   "version": "2.2.3r2",
+   "version": "2.2.3r3",
    "description": "A 2D Platform game. ",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Gilbert_and_the_Doors"
@@ -96,7 +96,7 @@
    "title": "JumpnBump",
    "category": "Action",
    "package": "os2game-jumpnbump",
-   "version": "1.61",
+   "version": "1.61r2",
    "description": "Game. You're a cute little bunny and you have to avoid the other bunnies from stomping on you and at the same time try to stomp as many opponents as possible. ",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-JumpnBump"
@@ -106,7 +106,7 @@
    "title": "KoboDeluxe",
    "category": "Action",
    "package": "os2game-kobodeluxe",
-   "version": "0.5.1r2",
+   "version": "0.5.1r3",
    "description": "Kobo Deluxe is an enhanced version of Akira Higuchi's game XKobo for Un*x systems with X11.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-KoboDeluxe"
@@ -116,7 +116,7 @@
    "title": "Kuklomenos",
    "category": "Action",
    "package": "os2game-kuklomenos",
-   "version": "0.4.5r3",
+   "version": "0.4.5r4",
    "description": "An abstract shoot-em-up. Minimalistic graphics, short game-length. ",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Kuklomenos"
@@ -136,7 +136,7 @@
    "title": "RockDodger",
    "category": "Action",
    "package": "os2game-rockdodger",
-   "version": "1.1.4r2",
+   "version": "1.1.4r3",
    "description": "Dodge the rocks for as long as possible until you die. Kill greeblies to make the universe safe for non-greeblie life once again.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-RockDodger"
@@ -156,7 +156,7 @@
    "title": "SDLInvaders",
    "category": "Action",
    "package": "os2game-sdlinvaders",
-   "version": "0.8.0r3",
+   "version": "0.8.0r4",
    "description": "Invaders game created with SDL.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SDLInvaders"
@@ -176,7 +176,7 @@
    "title": "sdlZombies",
    "category": "Action",
    "package": "os2game-sdlzombies",
-   "version": "1.0.0r4",
+   "version": "1.0.0r5",
    "description": "\"SdlZombies\" is based on a very old game who run on ZX81 (Sinclair).",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-sdlZombies"
@@ -206,7 +206,7 @@
    "title": "Toppler",
    "category": "Strategy",
    "package": "os2game-toppler",
-   "version": "1.3.6r2",
+   "version": "1.3.6r3",
    "description": "",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-Toppler"
@@ -216,7 +216,7 @@
    "title": "YAPE",
    "category": "Other",
    "package": "os2game-yape",
-   "version": "0.32.3",
+   "version": "0.32.3r2",
    "description": "Comodore Emulator?",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-YAPE"

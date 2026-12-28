@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-alizarintetris
-Version:        1.0.7r3
+Version:        1.0.7r4
 Release:        1%{?dist}
 Summary:        Alizarin Tetris (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -25,9 +25,9 @@ Alizarin Tetris for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/alizarintetris %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Alizarin_Tetris/dist/atris-1.0.7r3-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Alizarin_Tetris/dist/atris-1.0.7r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/atris-1.0.7r3/. %{buildroot}%{_prefix}/games/os2/alizarintetris/
+cp -R stage/atris-1.0.7r4/. %{buildroot}%{_prefix}/games/os2/alizarintetris/
 cat > %{buildroot}%{_datadir}/os2play/games/alizarintetris.json <<'EOF'
 {"id": "alizarintetris", "dir": "/@unixroot/usr/games/os2/alizarintetris", "run": "atris.exe"}
 EOF

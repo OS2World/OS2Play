@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-2pong
-Version:        1.0.1a.r3
+Version:        1.0.1a.r4
 Release:        2%{?dist}
 Summary:        2Pong (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -27,9 +27,9 @@ Requires:       xml22.dll
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/2pong %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-2Pong/dist/2pong-1.0.1a-r3-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-STRATEGY-2Pong/dist/2pong-1.0.1a-r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/2pong-1.0.1a-r3/. %{buildroot}%{_prefix}/games/os2/2pong/
+cp -R stage/2pong-1.0.1a-r4/. %{buildroot}%{_prefix}/games/os2/2pong/
 cat > %{buildroot}%{_datadir}/os2play/games/2pong.json <<'EOF'
 {"id": "2pong", "dir": "/@unixroot/usr/games/os2/2pong", "run": "2pong.exe"}
 EOF

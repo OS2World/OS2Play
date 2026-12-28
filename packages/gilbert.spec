@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-gilbert
-Version:        2.2.3r2
+Version:        2.2.3r3
 Release:        1%{?dist}
 Summary:        Gilbert and the Doors (SDL3 game for OS/2)
 License:        GPL-3.0
@@ -25,12 +25,9 @@ Gilbert and the Doors for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/gilbert %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Gilbert_and_the_Doors/dist/gilbert-2.2.3r2-sdl3-os2-part1of4.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Gilbert_and_the_Doors/dist/gilbert-2.2.3r2-sdl3-os2-part2of4.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Gilbert_and_the_Doors/dist/gilbert-2.2.3r2-sdl3-os2-part3of4.zip" -d stage
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Gilbert_and_the_Doors/dist/gilbert-2.2.3r2-sdl3-os2-part4of4.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Gilbert_and_the_Doors/dist/gilbert-2.2.3r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/gilbert-2.2.3r2/. %{buildroot}%{_prefix}/games/os2/gilbert/
+cp -R stage/gilbert-2.2.3r3/. %{buildroot}%{_prefix}/games/os2/gilbert/
 cat > %{buildroot}%{_datadir}/os2play/games/gilbert.json <<'EOF'
 {"id": "gilbert", "dir": "/@unixroot/usr/games/os2/gilbert", "run": "gilbert.exe"}
 EOF

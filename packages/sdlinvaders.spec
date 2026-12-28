@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-sdlinvaders
-Version:        0.8.0r3
+Version:        0.8.0r4
 Release:        1%{?dist}
 Summary:        SDLInvaders (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -26,9 +26,9 @@ SDLInvaders for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/sdlinvaders %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-SDLInvaders/dist/sdlinvaders-0.8.0r3-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-SDLInvaders/dist/sdlinvaders-0.8.0r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/sdlinvaders-0.8.0r3/. %{buildroot}%{_prefix}/games/os2/sdlinvaders/
+cp -R stage/sdlinvaders-0.8.0r4/. %{buildroot}%{_prefix}/games/os2/sdlinvaders/
 cat > %{buildroot}%{_datadir}/os2play/games/sdlinvaders.json <<'EOF'
 {"id": "sdlinvaders", "dir": "/@unixroot/usr/games/os2/sdlinvaders", "run": "sdlinvaders.exe"}
 EOF

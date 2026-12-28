@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-kuklomenos
-Version:        0.4.5r3
+Version:        0.4.5r4
 Release:        2%{?dist}
 Summary:        Kuklomenos (SDL3 game for OS/2)
 License:        GPL-3.0
@@ -26,9 +26,9 @@ Kuklomenos for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/kuklomenos %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Kuklomenos/dist/kuklomenos-0.4.5r3-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Kuklomenos/dist/kuklomenos-0.4.5r4-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/kuklomenos-0.4.5r3/. %{buildroot}%{_prefix}/games/os2/kuklomenos/
+cp -R stage/kuklomenos-0.4.5r4/. %{buildroot}%{_prefix}/games/os2/kuklomenos/
 cat > %{buildroot}%{_datadir}/os2play/games/kuklomenos.json <<'EOF'
 {"id": "kuklomenos", "dir": "/@unixroot/usr/games/os2/kuklomenos", "run": "kuklomenos.exe"}
 EOF

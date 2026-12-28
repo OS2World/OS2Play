@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-kobodeluxe
-Version:        0.5.1r2
+Version:        0.5.1r3
 Release:        2%{?dist}
 Summary:        KoboDeluxe (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -26,9 +26,9 @@ KoboDeluxe for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/kobodeluxe %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-KoboDeluxe/dist/kobodl-0.5.1r2-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-KoboDeluxe/dist/kobodl-0.5.1r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/kobodl-0.5.1r2/. %{buildroot}%{_prefix}/games/os2/kobodeluxe/
+cp -R stage/kobodl-0.5.1r3/. %{buildroot}%{_prefix}/games/os2/kobodeluxe/
 cat > %{buildroot}%{_datadir}/os2play/games/kobodeluxe.json <<'EOF'
 {"id": "kobodeluxe", "dir": "/@unixroot/usr/games/os2/kobodeluxe", "run": "kobodl.exe"}
 EOF
