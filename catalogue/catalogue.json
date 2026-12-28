@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "games": [
+  {
+   "id": "2h4u",
+   "title": "2H4U",
+   "category": "Puzzle",
+   "package": "os2game-2h4u",
+   "version": "1.3r3",
+   "description": "An open source game, and a mix between a Tetris-like game and a wall breaker. It requires good reflexes, coordination, and ambidexters should have some advantages.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-2H4U"
+  },
+  {
+   "id": "sdlroids",
+   "title": "SDLRoids",
+   "category": "Action",
+   "package": "os2game-sdlroids",
+   "version": "1.3.4r3",
+   "description": "Asteroids game SDL Clone.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SDLRoids"
+  },
+  {
+   "id": "tinytrispc",
+   "title": "TinyTrisPC",
+   "category": "Puzzle",
+   "package": "os2game-tinytrispc",
+   "version": "2.3r2",
+   "description": "A compact Tetris-style game rendered like a classic 128x64 OLED screen.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-TinyTrisPC"
+  },
+  {
+   "id": "toppler",
+   "title": "Toppler",
+   "category": "Strategy",
+   "package": "os2game-toppler",
+   "version": "1.3.6r2",
+   "description": "",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-Toppler"
+  }
+ ]
+}

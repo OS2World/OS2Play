@@ -1,0 +1,13 @@
+# GENERATED. On ArcaOS: sh build_games.sh [id ...]   (no ids: all games)
+export UNIXROOT=${UNIXROOT:-C:} TZ=UTC0
+P=D:/Projects/Qt/OS2Play
+[ $# -gt 0 ] || set -- airstrike amphetamine blobwars bomberclone donceferino formido gilbert jumpnbump kobodeluxe kuklomenos luola rockdodger sdlinvaders sdlroids sdlzombies xrick abe lopan marryampic2 2h4u 54321 alizarintetris amoebax anagramarama atomiks berusky biniax2 cuyo snakeme syasokoban syasokoban2 tinytrispc 2pong mirrormagic rocksndiamonds toppler yape dd2 caph os2play-catalogue
+fail=0
+for g in "$@"; do
+  if rpmbuild -bb --target=pentium4 --define "_rpmdir $P/repo" --define "_builddir C:/rpmbuild/BUILD" \
+       --define "_buildrootdir C:/rpmbuild/BUILDROOT" $P/packages/$g.spec > $P/packages/$g.log 2>&1
+  then echo "ok   $g"; rm -f $P/packages/$g.log
+  else echo "FAIL $g (packages/$g.log)"; fail=1
+  fi
+done
+exit $fail

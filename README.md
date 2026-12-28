@@ -1,0 +1,42 @@
+# OS2Play
+
+A game library for ArcaOS: browse, install, play and remove open source games. It is a Qt 6
+program on top of `yum` and `rpm`. **Early prototype** ("OS2Play" is a working name).
+
+## Install on ArcaOS (not yet tried over the Internet)
+
+    yum install https://github.com/OS2World/OS2Play/releases/download/packages/os2play-repo-1-1.oc00.noarch.rpm
+    yum install os2play
+
+Then start `os2play.exe` (it is in `\usr\bin`). Installing and removing games needs a normal
+desktop session.
+
+## Games
+
+2H4U, SDLRoids, TinyTrisPC and Toppler, the SDL3 ports of
+[OS2World](https://github.com/OS2World?q=GAME-SDL). Each keeps its own licence; its source is
+in the repository the launcher shows for it.
+
+## How it works
+
+| Where | What |
+|---|---|
+| `main` branch | the program, package specs and the generator of the catalogue |
+| `gh-pages` branch | the `yum` index, served at https://os2world.github.io/OS2Play/repo/ |
+| release `packages` | the RPM files |
+
+The catalogue is itself a package, `os2play-catalogue`, so `yum` delivers new games.
+
+## Build
+
+- `python tools/make_packages.py` writes `catalogue/catalogue.json` and `packages/*.spec`.
+- On ArcaOS: `build.cmd` (the launcher; needs `gcc-c++`, `make`, `qt6-qtbase-devel`) and
+  `sh packages/build_games.sh` (the game packages).
+- Index: `createrepo_c --general-compress-type=gz --baseurl <release download URL> <folder>`.
+  Gzip matters: the `yum` of ArcaOS cannot read the default compression.
+
+Paths in the scripts assume the folder is `D:\Projects\Qt\OS2Play`.
+
+## Licence
+
+BSD 3-Clause for OS2Play itself, see [`LICENSE`](LICENSE).

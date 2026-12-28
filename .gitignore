@@ -1,0 +1,9 @@
+obj/
+bin/
+repo/
+publish/
+*.o
+*.log
+__pycache__/
+# local planning notes
+PLAN.md
