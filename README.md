@@ -3,7 +3,9 @@
 A game library for ArcaOS: browse, install, play and remove open source games. It is a Qt 6
 program on top of `yum` and `rpm`. **Early prototype** ("OS2Play" is a working name).
 
-## Install on ArcaOS (not yet tried over the Internet)
+## Install on ArcaOS
+
+Tried on ArcaOS 5.1.1 in a virtual machine only.
 
     yum install https://github.com/OS2World/OS2Play/releases/download/packages/os2play-repo-1-1.oc00.noarch.rpm
     yum install os2play
