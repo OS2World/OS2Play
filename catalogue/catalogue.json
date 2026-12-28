@@ -12,6 +12,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-2H4U"
   },
   {
+   "id": "2pong",
+   "title": "2Pong",
+   "category": "Strategy",
+   "package": "os2game-2pong",
+   "version": "1.0.1a.r3",
+   "description": "A pong clone. However, there is one visible difference from the regular pong - it is played with two balls instead of one.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-2Pong"
+  },
+  {
    "id": "abe",
    "title": "Abe's Amazing Adventure",
    "category": "Adventure",
