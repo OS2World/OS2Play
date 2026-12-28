@@ -7,7 +7,7 @@ Name:           os2game-cuyo
 Version:        2.1.0r4
 Release:        2%{?dist}
 Summary:        Cuyo (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0-or-later
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Cuyo
 AutoReqProv:    no

@@ -17,6 +17,15 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "airstrike": "GAME-SDL-ACTION-AirStrike/airstrike_icon.png",
+    "amphetamine": "GAME-SDL-ACTION-Amphetamine/amph.xpm",
+    "anagramarama": "GAME-SDL-PUZZLE-Anagramarama/src/ag.ico",
+    "berusky": "GAME-SDL-PUZZLE-Berusky/data/Windows/berusky.ico",
+    "biniax2": "GAME-SDL-PUZZLE-Biniax-2/Biniax2.ico",
+    "blobwars": "GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid/blobwars.ico",
+    "donceferino": "GAME-SDL-ACTION-DonCeferino/data/ima/icono.png",
+    "snakeme": "GAME-SDL-PUZZLE-Snakeme/icons/snakeme.ico",
+    "syasokoban2": "GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2/data/sokoban/icon/application_icon.ico",
     "2h4u": "GAME-SDL-PUZZLE-2H4U/data/images/icone.png",
     "2pong": "GAME-SDL-STRATEGY-2Pong/src/icon.bmp",
     "abe": "GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure/xcode/icon.icns",

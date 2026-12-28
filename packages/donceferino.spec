@@ -7,7 +7,7 @@ Name:           os2game-donceferino
 Version:        0.97.8r3
 Release:        2%{?dist}
 Summary:        DonCeferino (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-ACTION-DonCeferino
 AutoReqProv:    no

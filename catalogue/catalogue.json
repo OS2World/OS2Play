@@ -32,6 +32,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure"
   },
   {
+   "id": "airstrike",
+   "title": "AirStrike",
+   "category": "Action",
+   "package": "os2game-airstrike",
+   "version": "1.0p6r3",
+   "description": "A two-player aerial combat game. Fly biplanes, drop bombs, fire cannons, and dogfight against an opponent or an AI over a scrolling landscape \u2014 first player to 5 points wins.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-AirStrike"
+  },
+  {
    "id": "alizarintetris",
    "title": "Alizarin Tetris",
    "category": "Puzzle",
@@ -52,6 +62,56 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Amoebax"
   },
   {
+   "id": "amphetamine",
+   "title": "Amphetamine",
+   "category": "Action",
+   "package": "os2game-amphetamine",
+   "version": "1.1r3",
+   "description": "Amphetamine is a cool Jump'n Run game offering some unique visual effects.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Amphetamine"
+  },
+  {
+   "id": "anagramarama",
+   "title": "Anagramarama",
+   "category": "Puzzle",
+   "package": "os2game-anagramarama",
+   "version": "0.9r3",
+   "description": "A multi-platform, multi-lingual anagram finding game.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Anagramarama"
+  },
+  {
+   "id": "berusky",
+   "title": "Berusky",
+   "category": "Puzzle",
+   "package": "os2game-berusky",
+   "version": "1.7.2r2",
+   "description": "Advanced sokoban clone with nice graphics",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Berusky"
+  },
+  {
+   "id": "biniax2",
+   "title": "Biniax-2",
+   "category": "Puzzle",
+   "package": "os2game-biniax2",
+   "version": "1.30r3",
+   "description": "Biniax-2 is a game of logic and reaction. The 3 game modes allow you to play against the time, pure tactical play or challenge with a friend in a multiplayer game. Biniax series are also child-friendly games no kills, no violence, no weapons.",
+   "license": "Zlib",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Biniax-2"
+  },
+  {
+   "id": "blobwars",
+   "title": "Blob Wars: Metal Blob Solid",
+   "category": "Action",
+   "package": "os2game-blobwars",
+   "version": "2.00r2",
+   "description": "Metal Blob Solid is a 2D platform game, the first in the Blobwars series. You take on the role of a fearless Blob agent, Bob, who's mission is to infiltrate various enemy bases and rescue as many MIAs as possible, while battling many vicious aliens.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid"
+  },
+  {
    "id": "bomberclone",
    "title": "BomberClone",
    "category": "Action",
@@ -70,6 +130,36 @@
    "description": "It is a sandbox game, based on physics. The game aim is to make contact red object with green object. You can use various objects, solid, wire (rope), and bendable objects. Gravitation will help you.",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph"
+  },
+  {
+   "id": "cuyo",
+   "title": "Cuyo",
+   "category": "Puzzle",
+   "package": "os2game-cuyo",
+   "version": "2.1.0r4",
+   "description": "Cuyo, a Tetris-style puzzle game for up to two players.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Cuyo"
+  },
+  {
+   "id": "dd2",
+   "title": "DD2",
+   "category": "Action",
+   "package": "os2game-dd2",
+   "version": "0.2.2b_r3",
+   "description": "Dodgin Diamonds 2D Vertical Scrolling space shooter.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAMES-SDL-ACTION-DD2"
+  },
+  {
+   "id": "donceferino",
+   "title": "DonCeferino",
+   "category": "Action",
+   "package": "os2game-donceferino",
+   "version": "0.97.8r3",
+   "description": "A game similar to the classic Super Pang. Don Ceferino Haza\u00f1a is a gaucho from Argentina who must rescue his cow from the aliens. In the best Super Pang style, in this game the most important thing is the skill of the player.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-DonCeferino"
   },
   {
    "id": "formido",
@@ -182,6 +272,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-sdlZombies"
   },
   {
+   "id": "snakeme",
+   "title": "Snakeme",
+   "category": "Puzzle",
+   "package": "os2game-snakeme",
+   "version": "1.0.0r3",
+   "description": "Vintage snake game from year 2000",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Snakeme"
+  },
+  {
    "id": "syasokoban",
    "title": "Still Yet Another Sokoban",
    "category": "Puzzle",
@@ -190,6 +290,16 @@
    "description": "An implementation of the popular Sokoban puzzle game. The goal is to push the crates onto the designated squares without getting stuck. Crates can only be pushed forward.",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban"
+  },
+  {
+   "id": "syasokoban2",
+   "title": "Still Yet Another Sokoban 2",
+   "category": "Puzzle",
+   "package": "os2game-syasokoban2",
+   "version": "2.0.2r2",
+   "description": "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares",
+   "license": "GPL-2.0 or BSD",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2"
   },
   {
    "id": "tinytrispc",

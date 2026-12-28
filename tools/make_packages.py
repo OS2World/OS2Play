@@ -30,6 +30,14 @@ NAMES = {
 # categories that do not follow from the repository name
 CATEGORIES = {"yape": "Emulators"}
 
+# Licences GitHub does not recognise, taken from the files of each project.
+LICENSES = {
+    "airstrike": "GPL-2.0", "amphetamine": "GPL-2.0", "anagramarama": "GPL-2.0-or-later",
+    "berusky": "GPL-2.0", "biniax2": "Zlib", "blobwars": "GPL-2.0", "cuyo": "GPL-2.0-or-later",
+    "dd2": "GPL-2.0-or-later", "donceferino": "GPL-2.0", "snakeme": "GPL-2.0",
+    "syasokoban2": "GPL-2.0 or BSD",
+}
+
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
@@ -102,6 +110,7 @@ for folder in folders:
     version = re.sub(r"-(os2|sdl3).*$", "", top)
     version = version[version.index("-") + 1:].replace("-", ".")
     description, licence = repos.get(repo, ("", None))
+    licence = LICENSES.get(gid, licence)
     package = "os2game-" + gid
     games.append({"id": gid, "title": title, "category": CATEGORIES.get(gid, category.title()), "package": package,
                   "version": version, "description": description or "",

@@ -7,7 +7,7 @@ Name:           os2game-syasokoban2
 Version:        2.0.2r2
 Release:        2%{?dist}
 Summary:        Still Yet Another Sokoban 2 (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0 or BSD
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2
 AutoReqProv:    no

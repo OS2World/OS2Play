@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-28",
+   "title": "Eleven more games",
+   "text": "AirStrike, Amphetamine, Anagramarama, Berusky, Biniax-2, Blob Wars, Cuyo, DD2, Don Ceferino, SnakeMe and Still Yet Another Sokoban 2 are in the library now."
+  },
+  {
+   "date": "2026-12-28",
    "title": "Alt+Enter switches full screen in every game",
    "text": "All games now use the same key: Alt+Enter goes to full screen and back.\n13 games were updated. Full screen works in Kobo Deluxe for the first time."
   },

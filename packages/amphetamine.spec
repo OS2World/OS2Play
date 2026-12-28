@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-amphetamine
-Version:        1.1r2
+Version:        1.1r3
 Release:        2%{?dist}
 Summary:        Amphetamine (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-ACTION-Amphetamine
 AutoReqProv:    no
@@ -26,9 +26,9 @@ Amphetamine for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/amphetamine %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Amphetamine/dist/amphetamine-1.1r2-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Amphetamine/dist/amphetamine-1.1r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/amphetamine-1.1r2/. %{buildroot}%{_prefix}/games/os2/amphetamine/
+cp -R stage/amphetamine-1.1r3/. %{buildroot}%{_prefix}/games/os2/amphetamine/
 cat > %{buildroot}%{_datadir}/os2play/games/amphetamine.json <<'EOF'
 {"id": "amphetamine", "dir": "/@unixroot/usr/games/os2/amphetamine", "run": "amph.exe"}
 EOF

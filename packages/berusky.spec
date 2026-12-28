@@ -7,7 +7,7 @@ Name:           os2game-berusky
 Version:        1.7.2r2
 Release:        2%{?dist}
 Summary:        Berusky (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Berusky
 AutoReqProv:    no

@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-snakeme
-Version:        1.0.0r2
+Version:        1.0.0r3
 Release:        2%{?dist}
 Summary:        Snakeme (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Snakeme
 AutoReqProv:    no
@@ -26,9 +26,9 @@ Snakeme for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/snakeme %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Snakeme/dist/snakeme-1.0.0r2-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-Snakeme/dist/snakeme-1.0.0r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/snakeme-1.0.0r2/. %{buildroot}%{_prefix}/games/os2/snakeme/
+cp -R stage/snakeme-1.0.0r3/. %{buildroot}%{_prefix}/games/os2/snakeme/
 cat > %{buildroot}%{_datadir}/os2play/games/snakeme.json <<'EOF'
 {"id": "snakeme", "dir": "/@unixroot/usr/games/os2/snakeme", "run": "snakeme.exe"}
 EOF

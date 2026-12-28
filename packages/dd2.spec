@@ -7,7 +7,7 @@ Name:           os2game-dd2
 Version:        0.2.2b_r3
 Release:        1%{?dist}
 Summary:        DD2 (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0-or-later
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAMES-SDL-ACTION-DD2
 AutoReqProv:    no

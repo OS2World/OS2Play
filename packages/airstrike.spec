@@ -4,10 +4,10 @@
 %global __check_files %{nil}
 
 Name:           os2game-airstrike
-Version:        1.0p6r2
+Version:        1.0p6r3
 Release:        1%{?dist}
 Summary:        AirStrike (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-ACTION-AirStrike
 AutoReqProv:    no
@@ -26,9 +26,9 @@ AirStrike for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/airstrike %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-AirStrike/dist/airstrike-1.0p6r2-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-AirStrike/dist/airstrike-1.0p6r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/airstrike-1.0p6r2/. %{buildroot}%{_prefix}/games/os2/airstrike/
+cp -R stage/airstrike-1.0p6r3/. %{buildroot}%{_prefix}/games/os2/airstrike/
 cat > %{buildroot}%{_datadir}/os2play/games/airstrike.json <<'EOF'
 {"id": "airstrike", "dir": "/@unixroot/usr/games/os2/airstrike", "run": "airstrike.exe"}
 EOF

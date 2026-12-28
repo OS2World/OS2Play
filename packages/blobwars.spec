@@ -7,7 +7,7 @@ Name:           os2game-blobwars
 Version:        2.00r2
 Release:        2%{?dist}
 Summary:        Blob Wars: Metal Blob Solid (SDL3 game for OS/2)
-License:        not declared
+License:        GPL-2.0
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid
 AutoReqProv:    no

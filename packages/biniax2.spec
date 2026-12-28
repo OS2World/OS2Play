@@ -7,7 +7,7 @@ Name:           os2game-biniax2
 Version:        1.30r3
 Release:        1%{?dist}
 Summary:        Biniax-2 (SDL3 game for OS/2)
-License:        not declared
+License:        Zlib
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Biniax-2
 AutoReqProv:    no
