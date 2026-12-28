@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-tinytrispc
-Version:        2.3r2
+Version:        2.3r3
 Release:        1%{?dist}
 Summary:        TinyTrisPC (SDL3 game for OS/2)
 License:        GPL-3.0
@@ -25,9 +25,9 @@ TinyTrisPC for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/tinytrispc %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-TinyTrisPC/dist/tinytris-2.3r2-os2-sdl3-fix1.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-TinyTrisPC/dist/tinytris-2.3r3-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/tinytris-2.3r2/. %{buildroot}%{_prefix}/games/os2/tinytrispc/
+cp -R stage/tinytris-2.3r3/. %{buildroot}%{_prefix}/games/os2/tinytrispc/
 cat > %{buildroot}%{_datadir}/os2play/games/tinytrispc.json <<'EOF'
 {"id": "tinytrispc", "dir": "/@unixroot/usr/games/os2/tinytrispc", "run": "tinytris.exe"}
 EOF

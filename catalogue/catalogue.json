@@ -196,7 +196,7 @@
    "title": "TinyTrisPC",
    "category": "Puzzle",
    "package": "os2game-tinytrispc",
-   "version": "2.3r2",
+   "version": "2.3r3",
    "description": "A compact Tetris-style game rendered like a classic 128x64 OLED screen.",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-TinyTrisPC"
