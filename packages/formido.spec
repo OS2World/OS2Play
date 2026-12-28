@@ -5,7 +5,7 @@
 
 Name:           os2game-formido
 Version:        1.0.1r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Formido (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
 
 %description
 Formido for OS/2 and ArcaOS, from the OS2World release.

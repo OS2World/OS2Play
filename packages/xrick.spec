@@ -5,7 +5,7 @@
 
 Name:           os2game-xrick
 Version:        021212r3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        xrick (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -14,6 +14,7 @@ AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
+Requires:       z1.dll
 
 %description
 xrick for OS/2 and ArcaOS, from the OS2World release.

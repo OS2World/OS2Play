@@ -12,6 +12,146 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-2H4U"
   },
   {
+   "id": "abe",
+   "title": "Abe's Amazing Adventure",
+   "category": "Adventure",
+   "package": "os2game-abe",
+   "version": "1.2r2",
+   "description": "A scrolling, platform-jumping, key-collecting, ancient pyramid exploring game, vaguely in the style of similar games for the Commodore+4. The game is intended to show young people (I'm writing it for my son's birthday) all the cool games they missed.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure"
+  },
+  {
+   "id": "alizarintetris",
+   "title": "Alizarin Tetris",
+   "category": "Puzzle",
+   "package": "os2game-alizarintetris",
+   "version": "1.0.7r3",
+   "description": "Alizarin Tetris is a Tetris-like game with a twist for Unix, Win32 and BeOS systems. It includes multi-player support, user-extensible color, shape and sound styles, can use TCP/IP networking and features a few different AI opponents. It was written using the SDL Library. ",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Alizarin_Tetris"
+  },
+  {
+   "id": "amoebax",
+   "title": "Amoebax",
+   "category": "Puzzle",
+   "package": "os2game-amoebax",
+   "version": "0.2.1r2",
+   "description": "Amoebax is a cute and addictive action-puzzle game.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Amoebax"
+  },
+  {
+   "id": "bomberclone",
+   "title": "BomberClone",
+   "category": "Action",
+   "package": "os2game-bomberclone",
+   "version": "0.12.0",
+   "description": "This is an open source clone of the classic \"Bomber Man\" game.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-BomberClone"
+  },
+  {
+   "id": "caph",
+   "title": "Caph",
+   "category": "Educational",
+   "package": "os2game-caph",
+   "version": "1.1r4",
+   "description": "It is a sandbox game, based on physics. The game aim is to make contact red object with green object. You can use various objects, solid, wire (rope), and bendable objects. Gravitation will help you.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph"
+  },
+  {
+   "id": "formido",
+   "title": "Formido",
+   "category": "Action",
+   "package": "os2game-formido",
+   "version": "1.0.1r2",
+   "description": "Formido is one of those games, where you are loaded with some guns and you go shooting different things.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Formido"
+  },
+  {
+   "id": "gilbert",
+   "title": "Gilbert and the Doors",
+   "category": "Action",
+   "package": "os2game-gilbert",
+   "version": "2.2.3r2",
+   "description": "A 2D Platform game. ",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Gilbert_and_the_Doors"
+  },
+  {
+   "id": "jumpnbump",
+   "title": "JumpnBump",
+   "category": "Action",
+   "package": "os2game-jumpnbump",
+   "version": "1.61",
+   "description": "Game. You're a cute little bunny and you have to avoid the other bunnies from stomping on you and at the same time try to stomp as many opponents as possible. ",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-JumpnBump"
+  },
+  {
+   "id": "kobodeluxe",
+   "title": "KoboDeluxe",
+   "category": "Action",
+   "package": "os2game-kobodeluxe",
+   "version": "0.5.1r2",
+   "description": "Kobo Deluxe is an enhanced version of Akira Higuchi's game XKobo for Un*x systems with X11.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-KoboDeluxe"
+  },
+  {
+   "id": "kuklomenos",
+   "title": "Kuklomenos",
+   "category": "Action",
+   "package": "os2game-kuklomenos",
+   "version": "0.4.5r3",
+   "description": "An abstract shoot-em-up. Minimalistic graphics, short game-length. ",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Kuklomenos"
+  },
+  {
+   "id": "mirrormagic",
+   "title": "MirrorMagic",
+   "category": "Strategy",
+   "package": "os2game-mirrormagic",
+   "version": "3.3.0",
+   "description": "Open source arcade style game in the tradition of Deflektor (C64) or Mindbender (Amiga).",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-MirrorMagic"
+  },
+  {
+   "id": "rockdodger",
+   "title": "RockDodger",
+   "category": "Action",
+   "package": "os2game-rockdodger",
+   "version": "1.1.4r2",
+   "description": "Dodge the rocks for as long as possible until you die. Kill greeblies to make the universe safe for non-greeblie life once again.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-RockDodger"
+  },
+  {
+   "id": "rocksndiamonds",
+   "title": "RocksnDiamonds",
+   "category": "Strategy",
+   "package": "os2game-rocksndiamonds",
+   "version": "4.3.6.0",
+   "description": "Rocks'n'Diamonds is a puzzle video game with elements of Boulder Dash, Supaplex, Emerald Mine, Solomon's Key, and Sokoban clone. ",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-RocksnDiamonds"
+  },
+  {
+   "id": "sdlinvaders",
+   "title": "SDLInvaders",
+   "category": "Action",
+   "package": "os2game-sdlinvaders",
+   "version": "0.8.0r3",
+   "description": "Invaders game created with SDL.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SDLInvaders"
+  },
+  {
    "id": "sdlroids",
    "title": "SDLRoids",
    "category": "Action",
@@ -20,6 +160,26 @@
    "description": "Asteroids game SDL Clone.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SDLRoids"
+  },
+  {
+   "id": "sdlzombies",
+   "title": "sdlZombies",
+   "category": "Action",
+   "package": "os2game-sdlzombies",
+   "version": "1.0.0r4",
+   "description": "\"SdlZombies\" is based on a very old game who run on ZX81 (Sinclair).",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-sdlZombies"
+  },
+  {
+   "id": "syasokoban",
+   "title": "Still Yet Another Sokoban",
+   "category": "Puzzle",
+   "package": "os2game-syasokoban",
+   "version": "1.02r2",
+   "description": "An implementation of the popular Sokoban puzzle game. The goal is to push the crates onto the designated squares without getting stuck. Crates can only be pushed forward.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban"
   },
   {
    "id": "tinytrispc",
@@ -40,6 +200,16 @@
    "description": "",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-Toppler"
+  },
+  {
+   "id": "yape",
+   "title": "YAPE",
+   "category": "Other",
+   "package": "os2game-yape",
+   "version": "0.32.3",
+   "description": "Comodore Emulator?",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-YAPE"
   }
  ]
 }

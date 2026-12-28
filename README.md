@@ -15,9 +15,11 @@ desktop session.
 
 ## Games
 
-2H4U, SDLRoids, TinyTrisPC and Toppler, the SDL3 ports of
-[OS2World](https://github.com/OS2World?q=GAME-SDL). Each keeps its own licence; its source is
-in the repository the launcher shows for it.
+2H4U, Abe's Amazing Adventure, Alizarin Tetris, Amoebax, BomberClone, Caph, Formido, Gilbert and the Doors, JumpnBump, KoboDeluxe, Kuklomenos, MirrorMagic, RockDodger, RocksnDiamonds, SDLInvaders, SDLRoids, sdlZombies, Still Yet Another Sokoban, TinyTrisPC, Toppler, YAPE.
+
+They are the SDL3 ports of [OS2World](https://github.com/OS2World?q=GAME-SDL). Each keeps its own
+licence; its source is in the repository the launcher shows for it. Each has been started once
+from its package on ArcaOS in a virtual machine, not played through.
 
 ## How it works
 

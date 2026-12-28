@@ -5,7 +5,7 @@
 
 Name:           os2game-2h4u
 Version:        1.3r3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        2H4U (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -17,6 +17,7 @@ Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
 Requires:       sdl3ttf.dll
+Requires:       stdcpp6.dll
 
 %description
 2H4U for OS/2 and ArcaOS, from the OS2World release.

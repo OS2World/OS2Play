@@ -5,7 +5,7 @@
 
 Name:           os2game-kuklomenos
 Version:        0.4.5r3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Kuklomenos (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -15,6 +15,7 @@ Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
 
 %description
 Kuklomenos for OS/2 and ArcaOS, from the OS2World release.

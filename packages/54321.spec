@@ -5,7 +5,7 @@
 
 Name:           os2game-54321
 Version:        r3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        54321 (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -15,6 +15,7 @@ Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
+Requires:       stdcpp6.dll
 
 %description
 54321 for OS/2 and ArcaOS, from the OS2World release.

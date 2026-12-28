@@ -5,7 +5,7 @@
 
 Name:           os2game-yape
 Version:        0.32.3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        YAPE (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -14,6 +14,7 @@ AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
+Requires:       stdcpp6.dll
 
 %description
 YAPE for OS/2 and ArcaOS, from the OS2World release.

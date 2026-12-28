@@ -5,7 +5,7 @@
 
 Name:           os2game-syasokoban2
 Version:        2.0.2r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Still Yet Another Sokoban 2 (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -14,6 +14,7 @@ AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
+Requires:       stdcpp6.dll
 
 %description
 Still Yet Another Sokoban 2 for OS/2 and ArcaOS, from the OS2World release.

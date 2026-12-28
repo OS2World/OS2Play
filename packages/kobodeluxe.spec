@@ -5,7 +5,7 @@
 
 Name:           os2game-kobodeluxe
 Version:        0.5.1r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        KoboDeluxe (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -15,6 +15,7 @@ Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
+Requires:       stdcpp6.dll
 
 %description
 KoboDeluxe for OS/2 and ArcaOS, from the OS2World release.

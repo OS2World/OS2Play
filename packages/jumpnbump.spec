@@ -5,7 +5,7 @@
 
 Name:           os2game-jumpnbump
 Version:        1.61
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        JumpnBump (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -15,6 +15,7 @@ Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3mix.dll
+Requires:       z1.dll
 
 %description
 JumpnBump for OS/2 and ArcaOS, from the OS2World release.

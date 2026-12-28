@@ -5,7 +5,7 @@
 
 Name:           os2game-cuyo
 Version:        2.1.0r4
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Cuyo (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -13,8 +13,11 @@ URL:            https://github.com/OS2World/GAME-SDL-PUZZLE-Cuyo
 AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
+Requires:       intl8.dll
 Requires:       sdl3.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
+Requires:       z1.dll
 
 %description
 Cuyo for OS/2 and ArcaOS, from the OS2World release.

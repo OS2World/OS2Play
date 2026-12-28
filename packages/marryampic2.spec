@@ -5,7 +5,7 @@
 
 Name:           os2game-marryampic2
 Version:        0.8r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Marryampic2 (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -13,9 +13,11 @@ URL:            https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Marryampic2
 AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
+Requires:       intl8.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
 
 %description
 Marryampic2 for OS/2 and ArcaOS, from the OS2World release.

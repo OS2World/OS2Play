@@ -5,7 +5,7 @@
 
 Name:           os2game-rocksndiamonds
 Version:        4.3.6.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        RocksnDiamonds (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -13,9 +13,11 @@ URL:            https://github.com/OS2World/GAME-SDL-STRATEGY-RocksnDiamonds
 AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
+Requires:       libcx0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
+Requires:       z1.dll
 
 %description
 RocksnDiamonds for OS/2 and ArcaOS, from the OS2World release.

@@ -5,7 +5,7 @@
 
 Name:           os2game-toppler
 Version:        1.3.6r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Toppler (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -15,6 +15,8 @@ Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
+Requires:       z1.dll
 
 %description
 Toppler for OS/2 and ArcaOS, from the OS2World release.

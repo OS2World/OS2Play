@@ -5,7 +5,7 @@
 
 Name:           os2game-amoebax
 Version:        0.2.1r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Amoebax (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
 
 %description
 Amoebax for OS/2 and ArcaOS, from the OS2World release.

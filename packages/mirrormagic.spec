@@ -5,7 +5,7 @@
 
 Name:           os2game-mirrormagic
 Version:        3.3.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        MirrorMagic (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -13,9 +13,11 @@ URL:            https://github.com/OS2World/GAME-SDL-STRATEGY-MirrorMagic
 AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
+Requires:       libcx0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
+Requires:       z1.dll
 
 %description
 MirrorMagic for OS/2 and ArcaOS, from the OS2World release.

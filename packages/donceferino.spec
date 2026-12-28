@@ -5,7 +5,7 @@
 
 Name:           os2game-donceferino
 Version:        0.97.8r3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        DonCeferino (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
 
 %description
 DonCeferino for OS/2 and ArcaOS, from the OS2World release.

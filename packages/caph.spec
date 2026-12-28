@@ -5,7 +5,7 @@
 
 Name:           os2game-caph
 Version:        1.1r4
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Caph (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -13,6 +13,7 @@ URL:            https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph
 AutoReqProv:    no
 Requires:       gcc1.dll
 Requires:       libcn0.dll
+Requires:       png1616.dll
 Requires:       sdl3.dll
 
 %description

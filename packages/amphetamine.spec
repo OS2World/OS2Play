@@ -5,7 +5,7 @@
 
 Name:           os2game-amphetamine
 Version:        1.1r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Amphetamine (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -15,6 +15,7 @@ Requires:       gcc1.dll
 Requires:       libcn0.dll
 Requires:       sdl3.dll
 Requires:       sdl3mix.dll
+Requires:       stdcpp6.dll
 
 %description
 Amphetamine for OS/2 and ArcaOS, from the OS2World release.

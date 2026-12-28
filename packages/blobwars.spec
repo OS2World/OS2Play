@@ -5,7 +5,7 @@
 
 Name:           os2game-blobwars
 Version:        2.00r2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Blob Wars: Metal Blob Solid (SDL3 game for OS/2)
 License:        not declared
 Group:          Amusements/Games
@@ -17,6 +17,8 @@ Requires:       sdl3.dll
 Requires:       sdl3img.dll
 Requires:       sdl3mix.dll
 Requires:       sdl3ttf.dll
+Requires:       stdcpp6.dll
+Requires:       z1.dll
 
 %description
 Blob Wars: Metal Blob Solid for OS/2 and ArcaOS, from the OS2World release.
