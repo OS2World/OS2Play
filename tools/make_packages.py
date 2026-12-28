@@ -30,7 +30,7 @@ NAMES = {
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
-MINIMUM = ["SDL3 >= 3.4.22-3"]
+MINIMUM = ["SDL3 >= 3.4.22-3", "os2play >= 0.2"]   # 0.2 shows the icons and news
 
 
 def imports(data):
@@ -192,10 +192,14 @@ The list of games OS2Play offers.
 %%install
 rm -rf %%{buildroot}
 mkdir -p %%{buildroot}%%{_datadir}/os2play
-cp %s/Qt/OS2Play/catalogue/catalogue.json %%{buildroot}%%{_datadir}/os2play/
+P=%s/Qt/OS2Play/catalogue
+cp $P/catalogue.json $P/news.json %%{buildroot}%%{_datadir}/os2play/
+cp -R $P/icons %%{buildroot}%%{_datadir}/os2play/
 
 %%files
 %%{_datadir}/os2play/catalogue.json
+%%{_datadir}/os2play/news.json
+%%{_datadir}/os2play/icons
 """ % (time.strftime("%Y%m%d.%H%M"), "".join("Requires:       %s\n" % m for m in MINIMUM), VM_ROOT)
 with open(os.path.join(ROOT, "packages", "os2play-catalogue.spec"), "w", newline="\n") as f:
     f.write(spec)

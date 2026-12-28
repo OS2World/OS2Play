@@ -1,11 +1,15 @@
 // OS2Play - game library for ArcaOS on top of rpm and yum.
-// usage: os2play [--catalogue file] [--shot file.png]
+// usage: os2play [--catalogue file] [--tab games|news|about] [--shot file.png]
 #include <QtWidgets>
+
+#define OS2PLAY_VERSION "0.2"
 
 struct Game {
     QString id, title, category, package, version, description, license, homepage;
     QString installed;              // "version-release" from rpm, empty if not installed
 };
+
+enum { IndexRole = Qt::UserRole, InstalledRole };
 
 // OS/2 has no /usr of its own: the RPM world lives below %UNIXROOT%.
 static QString unixPath(const QString &path)
@@ -19,21 +23,24 @@ static QString tool(const QString &name)
     return QFile::exists(own + ".exe") ? own + ".exe" : name;
 }
 
-static QList<Game> loadCatalogue(const QString &file, QString *error)
+static QJsonDocument readJson(const QString &file, QString *error)
 {
-    QList<Game> games;
     QFile f(file);
     if (!f.open(QIODevice::ReadOnly)) {
         *error = "Cannot open " + file;
-        return games;
+        return QJsonDocument();
     }
     QJsonParseError pe;
     const QJsonDocument doc = QJsonDocument::fromJson(f.readAll(), &pe);
-    if (pe.error != QJsonParseError::NoError) {
+    if (pe.error != QJsonParseError::NoError)
         *error = file + ": " + pe.errorString();
-        return games;
-    }
-    for (const QJsonValue &v : doc.object().value("games").toArray()) {
+    return doc;
+}
+
+static QList<Game> loadCatalogue(const QString &file, QString *error)
+{
+    QList<Game> games;
+    for (const QJsonValue &v : readJson(file, error).object().value("games").toArray()) {
         const QJsonObject o = v.toObject();
         auto s = [&o](const char *key) { return o.value(QLatin1String(key)).toString(); };
         games.append({s("id"), s("title"), s("category"), s("package"), s("version"),
@@ -42,85 +49,112 @@ static QList<Game> loadCatalogue(const QString &file, QString *error)
     return games;
 }
 
-// A tile with the title, used until the games have pictures of their own.
-static QIcon tile(const Game &g)
+static QColor categoryColor(const QString &category)
 {
-    QPixmap pm(180, 110);
-    pm.fill(QColor::fromHsv(qHash(g.category) % 360, 150, g.installed.isEmpty() ? 90 : 170));
+    return QColor::fromHsv(int(qHash(category) % 360), 140, 150);
+}
+
+// The program's own mark: a rounded square with a "play" triangle.
+static QPixmap logo(int size)
+{
+    QPixmap pm(size, size);
+    pm.fill(Qt::transparent);
+    QPainter p(&pm);
+    p.setRenderHint(QPainter::Antialiasing);
+    QLinearGradient g(0, 0, size, size);
+    g.setColorAt(0, QColor(0x4f, 0x9d, 0xff));
+    g.setColorAt(1, QColor(0x6a, 0x3f, 0xd1));
+    p.setBrush(g);
+    p.setPen(Qt::NoPen);
+    p.drawRoundedRect(QRectF(0, 0, size, size), size * 0.22, size * 0.22);
+    p.setBrush(Qt::white);
+    p.drawPolygon(QPolygonF() << QPointF(size * 0.36, size * 0.26) << QPointF(size * 0.76, size * 0.5)
+                              << QPointF(size * 0.36, size * 0.74));
+    return pm;
+}
+
+// The picture of a game, or the first letter of its title if the catalogue has none.
+static QPixmap gameIcon(const QString &folder, const Game &g)
+{
+    QPixmap pm(folder + "/icons/" + g.id + ".png");
+    if (!pm.isNull())
+        return pm;
+    pm = QPixmap(128, 128);
+    pm.fill(categoryColor(g.category));
     QPainter p(&pm);
     QFont font = p.font();
     font.setBold(true);
-    font.setPointSize(font.pointSize() + 2);
+    font.setPixelSize(72);
     p.setFont(font);
     p.setPen(Qt::white);
-    p.drawText(pm.rect().adjusted(8, 8, -8, -8), Qt::AlignCenter | Qt::TextWordWrap, g.title);
-    return QIcon(pm);
+    p.drawText(pm.rect(), Qt::AlignCenter, g.title.left(1));
+    return pm;
 }
+
+// One square of the grid: icon, title, and a tick when the game is installed.
+class CardDelegate : public QStyledItemDelegate {
+public:
+    using QStyledItemDelegate::QStyledItemDelegate;
+
+    QSize sizeHint(const QStyleOptionViewItem &, const QModelIndex &) const override
+    {
+        return QSize(150, 168);
+    }
+
+    void paint(QPainter *p, const QStyleOptionViewItem &option, const QModelIndex &index) const override
+    {
+        p->save();
+        p->setRenderHint(QPainter::Antialiasing);
+        p->setRenderHint(QPainter::SmoothPixmapTransform);
+        const QRectF card = QRectF(option.rect).adjusted(3, 3, -3, -3);
+        const bool selected = option.state & QStyle::State_Selected;
+        const bool hover = option.state & QStyle::State_MouseOver;
+        p->setPen(QPen(selected ? QColor(0x4f, 0x9d, 0xff) : QColor(0x3a, 0x41, 0x4d), selected ? 2 : 1));
+        p->setBrush(selected ? QColor(0x2c, 0x3a, 0x52) : hover ? QColor(0x30, 0x36, 0x42) : QColor(0x28, 0x2d, 0x37));
+        p->drawRoundedRect(card, 10, 10);
+
+        const QRect picture(int(card.center().x()) - 48, int(card.top()) + 12, 96, 96);
+        const QPixmap icon = index.data(Qt::DecorationRole).value<QPixmap>();
+        const bool installed = index.data(InstalledRole).toBool();
+        p->setOpacity(installed ? 1.0 : 0.55);
+        p->drawPixmap(picture, icon);
+        p->setOpacity(1.0);
+
+        p->setPen(installed ? QColor(0xf0, 0xf2, 0xf5) : QColor(0xa8, 0xaf, 0xbb));
+        const QRect text = card.toRect().adjusted(6, 112, -6, -4);
+        p->drawText(text, Qt::AlignHCenter | Qt::AlignTop | Qt::TextWordWrap, index.data(Qt::DisplayRole).toString());
+
+        if (installed) {
+            const QPointF c(card.right() - 14, card.top() + 14);
+            p->setPen(Qt::NoPen);
+            p->setBrush(QColor(0x2f, 0xa8, 0x5a));
+            p->drawEllipse(c, 8, 8);
+            p->setPen(QPen(Qt::white, 2));
+            p->drawPolyline(QPolygonF() << c + QPointF(-4, 0) << c + QPointF(-1, 3) << c + QPointF(4, -3));
+        }
+        p->restore();
+    }
+};
 
 class Library : public QWidget {
 public:
     explicit Library(const QString &catalogue)
     {
         setWindowTitle("OS2Play");
-        resize(960, 640);
-
-        search = new QLineEdit;
-        search->setPlaceholderText("Search");
-        search->setClearButtonEnabled(true);
-        category = new QComboBox;
-        onlyInstalled = new QCheckBox("Installed only");
-        refresh = new QPushButton("New games?");
-
-        grid = new QListWidget;
-        grid->setViewMode(QListView::IconMode);
-        grid->setIconSize(QSize(180, 110));
-        grid->setResizeMode(QListView::Adjust);
-        grid->setMovement(QListView::Static);
-        grid->setSpacing(8);
-
-        title = new QLabel;
-        QFont big = title->font();
-        big.setPointSize(big.pointSize() + 6);
-        title->setFont(big);
-        title->setWordWrap(true);
-        info = new QPlainTextEdit;           // scrolls when the description is long
-        info->setReadOnly(true);
-        info->setFrameShape(QFrame::NoFrame);
-        play = new QPushButton("&Play");
-        install = new QPushButton("&Install");
-        remove = new QPushButton("&Remove");
-
-        log = new QPlainTextEdit;
-        log->setReadOnly(true);
-        log->setMaximumBlockCount(2000);
-        log->setFixedHeight(120);
-
-        auto *top = new QHBoxLayout;
-        top->addWidget(search, 1);
-        top->addWidget(category);
-        top->addWidget(onlyInstalled);
-        top->addWidget(refresh);
-
-        auto *details = new QVBoxLayout;
-        details->addWidget(title);
-        details->addWidget(info, 1);
-        details->addWidget(play);
-        details->addWidget(install);
-        details->addWidget(remove);
-        auto *panel = new QWidget;
-        panel->setLayout(details);
-        panel->setFixedWidth(260);
-
-        auto *middle = new QHBoxLayout;
-        middle->addWidget(grid, 1);
-        middle->addWidget(panel);
-
-        auto *all = new QVBoxLayout(this);
-        all->addLayout(top);
-        all->addLayout(middle, 1);
-        all->addWidget(log);
-
+        setWindowIcon(QIcon(logo(64)));
+        resize(980, 660);
         file = catalogue;
+        folder = QFileInfo(catalogue).absolutePath();
+
+        tabs = new QTabWidget;
+        tabs->setDocumentMode(true);
+        tabs->addTab(gamesPage(), "&Games");
+        tabs->addTab(newsPage(), "&News");
+        tabs->addTab(aboutPage(), "&About");
+        auto *all = new QVBoxLayout(this);
+        all->setContentsMargins(6, 6, 6, 6);
+        all->addWidget(tabs);
+
         reload();
 
         connect(search, &QLineEdit::textChanged, this, [this] { fill(); });
@@ -135,18 +169,168 @@ public:
         connect(install, &QPushButton::clicked, this, [this] { yum("install"); });
         connect(remove, &QPushButton::clicked, this, [this] { yum("remove"); });
         connect(refresh, &QPushButton::clicked, this, [this] { run({"-y", "--setopt=metadata_expire=0", "update", "os2play-catalogue"}); });
+        connect(showLog, &QToolButton::toggled, this, [this](bool on) {
+            log->setVisible(on);
+            showLog->setText(on ? "Hide messages" : "Show messages");
+        });
 
         fill();
         refreshInstalled();
     }
 
+    void openTab(const QString &name)
+    {
+        tabs->setCurrentIndex(qMax(0, QStringList({"games", "news", "about"}).indexOf(name)));
+    }
+
 private:
+    QWidget *gamesPage()
+    {
+        search = new QLineEdit;
+        search->setPlaceholderText("Search games");
+        search->setClearButtonEnabled(true);
+        category = new QComboBox;
+        onlyInstalled = new QCheckBox("Installed only");
+        refresh = new QPushButton("New games?");
+
+        grid = new QListWidget;
+        grid->setViewMode(QListView::IconMode);
+        grid->setItemDelegate(new CardDelegate(grid));
+        grid->setResizeMode(QListView::Adjust);
+        grid->setMovement(QListView::Static);
+        grid->setUniformItemSizes(true);
+        grid->setSpacing(3);
+        grid->setMouseTracking(true);
+        grid->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
+        grid->verticalScrollBar()->setSingleStep(40);
+
+        picture = new QLabel;
+        picture->setAlignment(Qt::AlignCenter);
+        title = new QLabel;
+        QFont big = title->font();
+        big.setPointSize(big.pointSize() + 5);
+        big.setBold(true);
+        title->setFont(big);
+        title->setWordWrap(true);
+        title->setAlignment(Qt::AlignCenter);
+        facts = new QLabel;
+        facts->setObjectName("facts");
+        facts->setWordWrap(true);
+        facts->setAlignment(Qt::AlignCenter);
+        info = new QPlainTextEdit;           // scrolls when the description is long
+        info->setReadOnly(true);
+        info->setFrameShape(QFrame::NoFrame);
+        play = new QPushButton("&Play");
+        play->setObjectName("play");
+        install = new QPushButton("&Install");
+        remove = new QPushButton("&Remove");
+
+        log = new QPlainTextEdit;
+        log->setReadOnly(true);
+        log->setMaximumBlockCount(2000);
+        log->setFixedHeight(120);
+        log->hide();
+        status = new QLabel;
+        status->setObjectName("facts");
+        showLog = new QToolButton;
+        showLog->setText("Show messages");
+        showLog->setCheckable(true);
+
+        auto *top = new QHBoxLayout;
+        top->addWidget(search, 1);
+        top->addWidget(category);
+        top->addWidget(onlyInstalled);
+        top->addWidget(refresh);
+
+        auto *details = new QVBoxLayout;
+        details->addWidget(picture);
+        details->addWidget(title);
+        details->addWidget(facts);
+        details->addWidget(info, 1);
+        details->addWidget(play);
+        details->addWidget(install);
+        details->addWidget(remove);
+        auto *panel = new QWidget;
+        panel->setLayout(details);
+        panel->setFixedWidth(260);
+
+        auto *middle = new QHBoxLayout;
+        middle->addWidget(grid, 1);
+        middle->addWidget(panel);
+
+        auto *bottom = new QHBoxLayout;
+        bottom->addWidget(status, 1);
+        bottom->addWidget(showLog);
+
+        auto *page = new QWidget;
+        auto *all = new QVBoxLayout(page);
+        all->addLayout(top);
+        all->addLayout(middle, 1);
+        all->addLayout(bottom);
+        all->addWidget(log);
+        return page;
+    }
+
+    QWidget *newsPage()
+    {
+        news = new QTextBrowser;
+        news->setFrameShape(QFrame::NoFrame);
+        news->setOpenExternalLinks(true);
+        return news;
+    }
+
+    QWidget *aboutPage()
+    {
+        auto *mark = new QLabel;
+        mark->setPixmap(logo(112));
+        mark->setAlignment(Qt::AlignCenter);
+        auto *text = new QLabel(QString(
+            "<h1>OS2Play</h1>"
+            "<p>Version %1 (early prototype), Qt %2</p>"
+            "<p>A game library for ArcaOS and OS/2: browse, install, play and remove<br>"
+            "open source games. It installs them with <b>yum</b> and <b>rpm</b>.</p>"
+            "<p>Made by the OS2World community.<br>"
+            "<a href=\"https://github.com/OS2World/OS2Play\">github.com/OS2World/OS2Play</a><br>"
+            "<a href=\"https://www.os2world.com\">www.os2world.com</a></p>"
+            "<p>OS2Play is under the BSD 3-Clause licence. The games belong to their authors;<br>"
+            "each keeps its own licence, shown with the game.</p>").arg(OS2PLAY_VERSION, qVersion()));
+        text->setAlignment(Qt::AlignCenter);
+        text->setOpenExternalLinks(true);
+        text->setTextInteractionFlags(Qt::TextBrowserInteraction);
+        auto *page = new QWidget;
+        auto *all = new QVBoxLayout(page);
+        all->addStretch(1);
+        all->addWidget(mark);
+        all->addWidget(text);
+        all->addStretch(2);
+        return page;
+    }
+
+    // News comes with the catalogue package, newest first.
+    void loadNews()
+    {
+        QString error;
+        const QJsonArray items = readJson(folder + "/news.json", &error).object().value("news").toArray();
+        QString html;
+        for (const QJsonValue &v : items) {
+            const QJsonObject o = v.toObject();
+            html += QString("<h2 style=\"color:#7fb6ff; margin-bottom:2px\">%1</h2>"
+                            "<p style=\"color:#8b93a1; margin-top:0\">%2</p><p>%3</p><hr>")
+                        .arg(o.value("title").toString().toHtmlEscaped(), o.value("date").toString().toHtmlEscaped(),
+                             o.value("text").toString().toHtmlEscaped().replace("\n", "<br>"));
+        }
+        news->setHtml(html.isEmpty() ? QString("<p>No news yet. \"New games?\" on the Games tab fetches it.</p>") : html);
+    }
+
     void reload()
     {
         QString error;
         games = loadCatalogue(file, &error);
         if (!error.isEmpty())
-            log->appendPlainText(error);
+            message(error);
+        icons.clear();
+        for (const Game &g : games)
+            icons.insert(g.id, gameIcon(folder, g));
         QStringList categories;
         for (const Game &g : games)
             if (!categories.contains(g.category))
@@ -156,12 +340,18 @@ private:
         category->clear();
         category->addItem("All categories");
         category->addItems(categories);
+        loadNews();
+    }
+
+    void message(const QString &text)
+    {
+        log->appendPlainText(text);
     }
 
     Game *current()
     {
         const QListWidgetItem *item = grid->currentItem();
-        return item ? &games[item->data(Qt::UserRole).toInt()] : nullptr;
+        return item ? &games[item->data(IndexRole).toInt()] : nullptr;
     }
 
     void fill()
@@ -169,8 +359,10 @@ private:
         const QString keep = current() ? current()->id : QString();
         const QString needle = search->text();
         grid->clear();
+        int installed = 0;
         for (int i = 0; i < games.size(); i++) {
             const Game &g = games[i];
+            installed += !g.installed.isEmpty();
             if (!needle.isEmpty() && !g.title.contains(needle, Qt::CaseInsensitive)
                 && !g.description.contains(needle, Qt::CaseInsensitive))
                 continue;
@@ -178,25 +370,29 @@ private:
                 continue;
             if (onlyInstalled->isChecked() && g.installed.isEmpty())
                 continue;
-            auto *item = new QListWidgetItem(tile(g), g.installed.isEmpty() ? g.title : g.title + " *", grid);
-            item->setData(Qt::UserRole, i);
-            item->setSizeHint(QSize(196, 140));
+            auto *item = new QListWidgetItem(g.title, grid);
+            item->setData(Qt::DecorationRole, icons.value(g.id));
+            item->setData(IndexRole, i);
+            item->setData(InstalledRole, !g.installed.isEmpty());
             if (g.id == keep)
                 grid->setCurrentItem(item);
         }
         if (!grid->currentItem() && grid->count())
             grid->setCurrentRow(0);
+        status->setText(QString("%1 games, %2 installed, %3 shown").arg(games.size()).arg(installed).arg(grid->count()));
         show_();
     }
 
     void show_()
     {
         const Game *g = current();
+        picture->setPixmap(g ? icons.value(g->id).scaled(112, 112, Qt::KeepAspectRatio, Qt::SmoothTransformation)
+                             : QPixmap());
         title->setText(g ? g->title : QString());
-        info->setPlainText(g ? QString("%1\n\nCategory: %2\nVersion: %3\nLicence: %4\nPackage: %5\n%6")
-                              .arg(g->description, g->category, g->version, g->license, g->package,
-                                   g->installed.isEmpty() ? QString("Not installed") : "Installed: " + g->installed)
-                        : QString());
+        facts->setText(g ? QString("%1  |  %2  |  %3\n%4").arg(g->category, g->version, g->license,
+                               g->installed.isEmpty() ? QString("Not installed") : "Installed " + g->installed)
+                         : QString());
+        info->setPlainText(g ? g->description : QString());
         play->setEnabled(g && !g->installed.isEmpty());
         install->setEnabled(g && !busy);
         install->setText(g && !g->installed.isEmpty() ? "Check for update (&I)" : "&Install");
@@ -220,14 +416,14 @@ private:
             for (const Game &g : games)
                 if (g.id == expect) {
                     const bool ok = g.installed.isEmpty() != expectInstalled;
-                    log->appendPlainText(g.title + (expectInstalled ? (ok ? " is installed." : " was NOT installed, see above.")
-                                                                    : (ok ? " was removed." : " was NOT removed, see above.")));
+                    message(g.title + (expectInstalled ? (ok ? " is installed." : " was NOT installed, see above.")
+                                                       : (ok ? " was removed." : " was NOT removed, see above.")));
                     expect.clear();
                 }
             rpm->deleteLater();
         });
         connect(rpm, &QProcess::errorOccurred, this, [this, rpm] {
-            log->appendPlainText("rpm: " + rpm->errorString());
+            message("rpm: " + rpm->errorString());
         });
         rpm->start(tool("rpm"), {"-qa", "--qf", "%{NAME} %{VERSION}-%{RELEASE}\\n", "os2game-*"});
     }
@@ -250,20 +446,21 @@ private:
         busy = new QProcess(this);
         busy->setProcessChannelMode(QProcess::MergedChannels);
         connect(busy, &QProcess::readyReadStandardOutput, this, [this] {
-            log->appendPlainText(QString::fromLocal8Bit(busy->readAllStandardOutput()).trimmed());
+            message(QString::fromLocal8Bit(busy->readAllStandardOutput()).trimmed());
         });
         connect(busy, &QProcess::finished, this, [this](int code) {
             if (code)
-                log->appendPlainText(QString("yum failed (%1)").arg(code));
+                message(QString("yum failed (%1)").arg(code));
             done();
         });
         connect(busy, &QProcess::errorOccurred, this, [this](QProcess::ProcessError e) {
             if (e == QProcess::FailedToStart) {
-                log->appendPlainText("yum: " + busy->errorString());
+                message("yum: " + busy->errorString());
                 done();
             }
         });
-        log->appendPlainText("> yum " + arguments.join(' '));
+        showLog->setChecked(true);          // yum takes a while: let people watch it
+        message("> yum " + arguments.join(' '));
         busy->start(tool("yum"), arguments);
         show_();
     }
@@ -273,8 +470,8 @@ private:
         busy->deleteLater();
         busy = nullptr;
         reload();               // the catalogue package may have changed
+        fill();
         refreshInstalled();
-        show_();
     }
 
     // The game package says where the game is and what starts it.
@@ -285,7 +482,8 @@ private:
             return;
         QFile f(unixPath("/usr/share/os2play/games/" + g->id + ".json"));
         if (!f.open(QIODevice::ReadOnly)) {
-            log->appendPlainText("Cannot open " + f.fileName());
+            message("Cannot open " + f.fileName());
+            showLog->setChecked(true);
             return;
         }
         const QJsonObject o = QJsonDocument::fromJson(f.readAll()).object();
@@ -297,25 +495,64 @@ private:
             args << "/c" << QDir::toNativeSeparators(program);
             program = qEnvironmentVariable("COMSPEC", "cmd.exe");
         }
-        if (!QProcess::startDetached(program, args, dir))
-            log->appendPlainText("Could not start " + program);
+        if (!QProcess::startDetached(program, args, dir)) {
+            message("Could not start " + program);
+            showLog->setChecked(true);
+        }
     }
 
     QList<Game> games;
-    QString file;
+    QHash<QString, QPixmap> icons;
+    QString file, folder;
     QString expect;                 // id of the game yum is working on
     bool expectInstalled = false;
-    QPushButton *refresh;
     QProcess *busy = nullptr;
+    QTabWidget *tabs;
+    QTextBrowser *news;
+    QPushButton *refresh;
     QLineEdit *search;
     QComboBox *category;
     QCheckBox *onlyInstalled;
     QListWidget *grid;
-    QLabel *title;
+    QLabel *picture, *title, *facts, *status;
     QPlainTextEdit *info;
     QPushButton *play, *install, *remove;
+    QToolButton *showLog;
     QPlainTextEdit *log;
 };
+
+static void darkTheme(QApplication &app)
+{
+    app.setStyle(QStyleFactory::create("Fusion"));
+    const QColor window(0x1e, 0x22, 0x2a), base(0x23, 0x27, 0x30), button(0x2f, 0x35, 0x41),
+                 text(0xe6, 0xe9, 0xee), accent(0x4f, 0x9d, 0xff), dim(0x74, 0x7c, 0x8a);
+    QPalette p;
+    p.setColor(QPalette::Window, window);
+    p.setColor(QPalette::WindowText, text);
+    p.setColor(QPalette::Base, base);
+    p.setColor(QPalette::AlternateBase, window);
+    p.setColor(QPalette::Text, text);
+    p.setColor(QPalette::Button, button);
+    p.setColor(QPalette::ButtonText, text);
+    p.setColor(QPalette::Highlight, accent);
+    p.setColor(QPalette::HighlightedText, Qt::white);
+    p.setColor(QPalette::Link, accent);
+    p.setColor(QPalette::PlaceholderText, dim);
+    p.setColor(QPalette::ToolTipBase, base);
+    p.setColor(QPalette::ToolTipText, text);
+    for (QPalette::ColorRole role : {QPalette::WindowText, QPalette::Text, QPalette::ButtonText})
+        p.setColor(QPalette::Disabled, role, dim);
+    app.setPalette(p);
+    app.setStyleSheet(
+        "QTabBar::tab { padding: 6px 22px; border: none; border-bottom: 3px solid transparent; color: #a8afbb; }"
+        "QTabBar::tab:selected { color: white; border-bottom: 3px solid #4f9dff; }"
+        "QPushButton, QLineEdit, QComboBox, QToolButton { min-height: 24px; }"
+        "QPushButton#play { background: #2f7de1; color: white; font-weight: bold; min-height: 32px;"
+        "                   border: none; border-radius: 5px; }"
+        "QPushButton#play:hover { background: #4f9dff; }"
+        "QPushButton#play:disabled { background: #343a46; color: #747c8a; }"
+        "QLabel#facts { color: #8b93a1; }");
+}
 
 int main(int argc, char **argv)
 {
@@ -323,22 +560,27 @@ int main(int argc, char **argv)
     if (qEnvironmentVariableIsEmpty("UNIXROOT"))
         qputenv("UNIXROOT", "C:");
     QApplication app(argc, argv);
+    darkTheme(app);
     const QStringList args = app.arguments();
+    auto option = [&args](const char *name) {
+        const int i = args.indexOf(QLatin1String(name));
+        return i > 0 && i + 1 < args.size() ? args[i + 1] : QString();
+    };
     QString catalogue = unixPath("/usr/share/os2play/catalogue.json");
     if (!QFile::exists(catalogue))
         catalogue = app.applicationDirPath() + "/catalogue.json";
-    const int c = args.indexOf("--catalogue");
-    if (c > 0 && c + 1 < args.size())
-        catalogue = args[c + 1];
+    if (!option("--catalogue").isEmpty())
+        catalogue = option("--catalogue");
 
     Library library(catalogue);
+    library.openTab(option("--tab"));
     library.show();
 
     // For testing: save a picture of the window and quit.
-    const int s = args.indexOf("--shot");
-    if (s > 0 && s + 1 < args.size())
+    const QString shot = option("--shot");
+    if (!shot.isEmpty())
         QTimer::singleShot(8000, &library, [&] {
-            library.grab().save(args[s + 1]);
+            library.grab().save(shot);
             app.quit();
         });
     return app.exec();

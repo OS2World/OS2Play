@@ -1,0 +1,24 @@
+{
+ "news": [
+  {
+   "date": "2026-12-28",
+   "title": "Alt+Enter switches full screen in every game",
+   "text": "All games now use the same key: Alt+Enter goes to full screen and back.\n13 games were updated. Full screen works in Kobo Deluxe for the first time."
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Characters no longer move by themselves",
+   "text": "With GAMEPAD.SYS loaded and no game pad connected, games saw a stick held up and left.\nSDL3 release 3 fixes it. \"New games?\" installs it."
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Easier controls",
+   "text": "Formido shoots with Left Ctrl and its movement keys work again.\nTinyTrisPC also starts with Space or Enter.\n2H4U no longer shows a black screen during its intro."
+  },
+  {
+   "date": "2026-12-28",
+   "title": "2Pong joins the library",
+   "text": "The menu of 2Pong appears at start now. There are 22 games."
+  }
+ ]
+}

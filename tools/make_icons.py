@@ -1,0 +1,140 @@
+"""catalogue/icons/<id>.png from each game's own icon, or from a crop of its title screen.
+
+usage: python tools/make_icons.py [screenshot folder]
+
+The icons are committed; run this only to add a game.  Games without an icon of their own
+need a screenshot <folder>/<id>.png (the whole game picture, any size).
+"""
+import os
+import re
+import struct
+import sys
+
+from PIL import Image, ImageColor
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
+SIZE = 128
+
+OWN = {
+    "2h4u": "GAME-SDL-PUZZLE-2H4U/data/images/icone.png",
+    "2pong": "GAME-SDL-STRATEGY-2Pong/src/icon.bmp",
+    "abe": "GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure/xcode/icon.icns",
+    "alizarintetris": "GAME-SDL-PUZZLE-Alizarin_Tetris/icon.xpm",
+    "amoebax": "GAME-SDL-PUZZLE-Amoebax/data/amoebax.ico",
+    "bomberclone": "GAME-SDL-ACTION-BomberClone/data/pixmaps/bomberclone.ico",
+    "caph": "_sdl3work/GAME-SDL-EDUCATIONAL-Caph/icon.png",
+    "formido": "GAME-SDL-ACTION-Formido/macosx/formido.icns",
+    "gilbert": "GAME-SDL-ACTION-Gilbert_and_the_Doors/icone 256x256.png",
+    "jumpnbump": "GAME-SDL-ACTION-JumpnBump/dist/jumpnbump.ico",
+    "kobodeluxe": "GAME-SDL-ACTION-KoboDeluxe/kobodl.ico",
+    "kuklomenos": "GAME-SDL-ACTION-Kuklomenos/icons/kuklomenos.ico",
+    "mirrormagic": "GAME-SDL-STRATEGY-MirrorMagic/MirrorMagic.ico",
+    "rocksndiamonds": "GAME-SDL-STRATEGY-RocksnDiamonds/graphics/gfx_classic/icons/icon.png",
+    "sdlroids": "GAME-SDL-ACTION-SDLRoids/icons/sdlroids-48x48.xpm",
+    "tinytrispc": "GAME-SDL-PUZZLE-TinyTrisPC/Tinytris.ico",
+    "toppler": "GAME-SDL-STRATEGY-Toppler/dist/toppler40.xpm",
+}
+
+
+def os2_icon(data):
+    """The first picture of an OS/2 .ico: a 'CI' colour icon, possibly inside a 'BA' array."""
+    start = 14 if data[:2] == b"BA" else 0
+    assert data[start:start + 2] == b"CI", "not an OS/2 colour icon"
+
+    def part(pos):
+        off = struct.unpack_from("<I", data, pos + 10)[0]
+        fix = struct.unpack_from("<I", data, pos + 14)[0]
+        if fix == 12:
+            w, h, _, bits = struct.unpack_from("<4H", data, pos + 18)
+            entry = 3
+        else:
+            w, h = struct.unpack_from("<2I", data, pos + 18)
+            _, bits = struct.unpack_from("<2H", data, pos + 26)
+            entry = 4
+        table = pos + 14 + fix
+        colours = [(data[table + i * entry + 2], data[table + i * entry + 1], data[table + i * entry])
+                   for i in range(1 << bits)] if bits <= 8 else []
+        return off, w, h, bits, colours, table + len(colours) * entry
+
+    def value(off, w, bits, colours, x, row):
+        line = off + row * ((w * bits + 31) // 32 * 4)
+        if bits == 24:
+            b, g, r = data[line + 3 * x:line + 3 * x + 3]
+            return (r, g, b)
+        byte = data[line + x * bits // 8]
+        return colours[(byte >> (8 - bits - x * bits % 8)) & ((1 << bits) - 1)]
+
+    moff, mw, mh, mbits, mcolours, second = part(start)
+    off, w, h, bits, colours, _ = part(second)
+    image = Image.new("RGBA", (w, h))
+    for y in range(h):          # rows are stored bottom up; the AND mask follows the XOR mask
+        row = h - 1 - y
+        for x in range(w):
+            hidden = value(moff, mw, mbits, mcolours, x, row + h) != (0, 0, 0)
+            image.putpixel((x, y), (0, 0, 0, 0) if hidden else value(off, w, bits, colours, x, row) + (255,))
+    return image
+
+
+def xpm(text):
+    """XPM 3, any number of characters per pixel."""
+    lines = re.findall(r'"((?:[^"\\]|\\.)*)"', text)
+    w, h, n, size = (int(v) for v in lines[0].split()[:4])
+    colours = {}
+    for line in lines[1:n + 1]:
+        key, spec = line[:size], line[size:].split()
+        name = spec[spec.index("c") + 1]
+        if name.lower() == "none":
+            colours[key] = (0, 0, 0, 0)
+        elif name.startswith("#"):
+            step = (len(name) - 1) // 3
+            colours[key] = tuple(int(name[1 + i * step:3 + i * step], 16) for i in range(3)) + (255,)
+        else:
+            colours[key] = ImageColor.getrgb(name) + (255,)
+    image = Image.new("RGBA", (w, h))
+    for y, line in enumerate(lines[n + 1:n + 1 + h]):
+        for x in range(w):
+            image.putpixel((x, y), colours[line[x * size:(x + 1) * size]])
+    return image
+
+
+def load(path):
+    if path.lower().endswith(".xpm"):
+        return xpm(open(path, encoding="latin-1").read())
+    data = open(path, "rb").read()
+    if data[:2] in (b"CI", b"BA"):
+        return os2_icon(data)
+    return Image.open(path)
+
+
+def square(image):
+    """The picture centred on a transparent SIZE x SIZE canvas; small pixel art stays sharp."""
+    image = image.convert("RGBA")
+    scale = SIZE / max(image.size)
+    how = Image.NEAREST if scale >= 2 else Image.LANCZOS
+    size = (max(1, round(image.width * scale)), max(1, round(image.height * scale)))
+    canvas = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
+    canvas.paste(image.resize(size, how), ((SIZE - size[0]) // 2, (SIZE - size[1]) // 2))
+    return canvas
+
+
+shots = sys.argv[1] if len(sys.argv) > 1 else None
+out = os.path.join(ROOT, "catalogue", "icons")
+os.makedirs(out, exist_ok=True)
+for gid in open(os.path.join(ROOT, "catalogue", "published.txt")).read().split():
+    target = os.path.join(out, gid + ".png")
+    try:
+        if gid in OWN:
+            picture = load(os.path.join(GAMES, OWN[gid]))
+        elif shots and os.path.exists(os.path.join(shots, gid + ".png")):
+            picture = Image.open(os.path.join(shots, gid + ".png"))
+            side = min(picture.size)
+            left, top = (picture.width - side) // 2, (picture.height - side) // 2
+            picture = picture.crop((left, top, left + side, top + side))
+        else:
+            if not os.path.exists(target):
+                print("no icon for", gid)
+            continue
+        square(picture).save(target)
+    except Exception as e:
+        print(gid, "failed:", e)

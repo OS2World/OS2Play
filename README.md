@@ -13,6 +13,12 @@ Tried on ArcaOS 5.1.1 in a virtual machine only.
 Then start `os2play.exe` (it is in `\usr\bin`). Installing and removing games needs a normal
 desktop session.
 
+## The window
+
+Three tabs: **Games** (a square with an icon for each game, a tick when it is installed),
+**News** (recent changes, delivered with the game catalogue) and **About**. Every game switches
+between full screen and window with Alt+Enter.
+
 ## Games
 
 2H4U, 2Pong, Abe's Amazing Adventure, Alizarin Tetris, Amoebax, BomberClone, Caph, Formido, Gilbert and the Doors, JumpnBump, KoboDeluxe, Kuklomenos, MirrorMagic, RockDodger, RocksnDiamonds, SDLInvaders, SDLRoids, sdlZombies, Still Yet Another Sokoban, TinyTrisPC, Toppler, YAPE.
@@ -47,3 +53,6 @@ Paths in the scripts assume the folder is `D:\Projects\Qt\OS2Play`.
 ## Licence
 
 BSD 3-Clause for OS2Play itself, see [`LICENSE`](LICENSE).
+
+Game icons live in `catalogue/icons` (made by `python tools/make_icons.py`), the news in
+`catalogue/news.json`.
