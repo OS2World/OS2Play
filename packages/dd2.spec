@@ -5,7 +5,7 @@
 
 Name:           os2game-dd2
 Version:        0.2.2b_r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        DD2 (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
 Group:          Amusements/Games
@@ -33,5 +33,34 @@ cat > %{buildroot}%{_datadir}/os2play/games/dd2.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/dd2
+%dir "%{_prefix}/games/os2/dd2"
+%dir "%{_prefix}/games/os2/dd2/data"
+%dir "%{_prefix}/games/os2/dd2/doc"
+%dir "%{_prefix}/games/os2/dd2/licenses"
+%config(noreplace) "%{_prefix}/games/os2/dd2/README.md"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/bgm1.xm"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/bgm2.xm"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/dd2-hiscore"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/dd2.cfg"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/dd2.log"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx1.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx2.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx3.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx4.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx5.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx6.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx7.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/efx8.wav"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/game.act"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/gfx original.bmp"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/gfx original2.bmp"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/gfx original3RLE.bmp"
+%config(noreplace) "%{_prefix}/games/os2/dd2/data/gfx.bmp"
+"%{_prefix}/games/os2/dd2/dd2.exe"
+%config(noreplace) "%{_prefix}/games/os2/dd2/doc/AUTHORS"
+%config(noreplace) "%{_prefix}/games/os2/dd2/doc/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/dd2/doc/readme.os2"
+%config(noreplace) "%{_prefix}/games/os2/dd2/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/dd2/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/dd2/licenses/libxmp.txt"
 %{_datadir}/os2play/games/dd2.json

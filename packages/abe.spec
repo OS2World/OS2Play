@@ -5,7 +5,7 @@
 
 Name:           os2game-abe
 Version:        1.2r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Abe's Amazing Adventure (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -33,5 +33,32 @@ cat > %{buildroot}%{_datadir}/os2play/games/abe.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/abe
+%dir "%{_prefix}/games/os2/abe"
+%dir "%{_prefix}/games/os2/abe/images"
+%dir "%{_prefix}/games/os2/abe/licenses"
+%dir "%{_prefix}/games/os2/abe/maps"
+%dir "%{_prefix}/games/os2/abe/sounds"
+%config(noreplace) "%{_prefix}/games/os2/abe/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/abe/README.md"
+"%{_prefix}/games/os2/abe/abe.exe"
+%config(noreplace) "%{_prefix}/games/os2/abe/images/images.tar"
+%config(noreplace) "%{_prefix}/games/os2/abe/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/abe/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/abe/licenses/libxmp.txt"
+%config(noreplace) "%{_prefix}/games/os2/abe/maps/default.dat"
+%config(noreplace) "%{_prefix}/games/os2/abe/maps/intro.dat"
+%config(noreplace) "%{_prefix}/games/os2/abe/run-abe.cmd"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/bubble.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/closed.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/death.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/door.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/game.ogg"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/gem.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/intro.ogg"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/jump.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/menu.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/object.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/platform.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/pop.wav"
+%config(noreplace) "%{_prefix}/games/os2/abe/sounds/spring.wav"
 %{_datadir}/os2play/games/abe.json

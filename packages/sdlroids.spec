@@ -5,7 +5,7 @@
 
 Name:           os2game-sdlroids
 Version:        1.3.4r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        SDLRoids (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -33,5 +33,45 @@ cat > %{buildroot}%{_datadir}/os2play/games/sdlroids.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/sdlroids
+%dir "%{_prefix}/games/os2/sdlroids"
+%dir "%{_prefix}/games/os2/sdlroids/bmp"
+%dir "%{_prefix}/games/os2/sdlroids/licenses"
+%dir "%{_prefix}/games/os2/sdlroids/sounds"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/README"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/README.md"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/blank.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/bomb.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/icon.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/level.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/life.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num0.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num1.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num2.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num3.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num4.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num5.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num6.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num7.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num8.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/num9.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/plus.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/score.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/bmp/shield.bmp"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/licenses/libxmp.txt"
+"%{_prefix}/games/os2/sdlroids/sdlroids.exe"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/bonusgot.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/bshot.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/bwound.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/explode.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/explode2.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/newbad.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/newbonus.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/phit.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/pshot.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/swarmsplit.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/thrust.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlroids/sounds/title.wav"
 %{_datadir}/os2play/games/sdlroids.json

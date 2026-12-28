@@ -5,7 +5,7 @@
 
 Name:           os2game-syasokoban
 Version:        1.02r3
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Still Yet Another Sokoban (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -33,5 +33,31 @@ cat > %{buildroot}%{_datadir}/os2play/games/syasokoban.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/syasokoban
+%dir "%{_prefix}/games/os2/syasokoban"
+%dir "%{_prefix}/games/os2/syasokoban/data"
+%dir "%{_prefix}/games/os2/syasokoban/data/sokoban"
+%dir "%{_prefix}/games/os2/syasokoban/data/sokoban/levels"
+%dir "%{_prefix}/games/os2/syasokoban/data/sokoban/themes"
+%dir "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default"
+%dir "%{_prefix}/games/os2/syasokoban/licenses"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/README.md"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/cursor.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/font.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/font8x13.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/font8x13bold.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/about.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/levels/default.desc"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/levels/default.txt"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/borders16.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/borders24.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/borders32.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/borders48.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/sokoban.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/sprites16.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/sprites24.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/sprites32.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/data/sokoban/themes/default/sprites48.bmp"
+%config(noreplace) "%{_prefix}/games/os2/syasokoban/licenses/SDL3.txt"
+"%{_prefix}/games/os2/syasokoban/syasokoban.exe"
 %{_datadir}/os2play/games/syasokoban.json

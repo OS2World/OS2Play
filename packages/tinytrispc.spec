@@ -5,7 +5,7 @@
 
 Name:           os2game-tinytrispc
 Version:        2.3r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        TinyTrisPC (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -33,5 +33,24 @@ cat > %{buildroot}%{_datadir}/os2play/games/tinytrispc.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/tinytrispc
+%dir "%{_prefix}/games/os2/tinytrispc"
+%dir "%{_prefix}/games/os2/tinytrispc/SND"
+%dir "%{_prefix}/games/os2/tinytrispc/doc"
+%dir "%{_prefix}/games/os2/tinytrispc/licenses"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/CONTROL.bmp"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/DROP.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/END.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/Eternam2.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/LINE.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/MOVE.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/NEXT_LEVEL.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/ROTATE.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/SND/START.wav"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/doc/COPYING.txt"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/licenses/libxmp.txt"
+%config(noreplace) "%{_prefix}/games/os2/tinytrispc/readme.md"
+"%{_prefix}/games/os2/tinytrispc/tinytris.exe"
 %{_datadir}/os2play/games/tinytrispc.json

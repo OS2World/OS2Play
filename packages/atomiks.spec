@@ -5,7 +5,7 @@
 
 Name:           os2game-atomiks
 Version:        1.0.4.1r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Atomiks (SDL3 game for OS/2)
 License:        GPL program; Atomix artwork used with permission
 Group:          Amusements/Games
@@ -33,5 +33,18 @@ cat > %{buildroot}%{_datadir}/os2play/games/atomiks.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/atomiks
+%dir "%{_prefix}/games/os2/atomiks"
+%dir "%{_prefix}/games/os2/atomiks/doc"
+%dir "%{_prefix}/games/os2/atomiks/licenses"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/README.md"
+"%{_prefix}/games/os2/atomiks/atomiks.exe"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/doc/Atomiks.png"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/doc/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/doc/atomiks-softtouch agreement.png"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/doc/history.txt"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/doc/license.txt"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/doc/readme.txt"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/atomiks/licenses/libxmp.txt"
 %{_datadir}/os2play/games/atomiks.json

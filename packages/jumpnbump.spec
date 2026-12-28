@@ -5,7 +5,7 @@
 
 Name:           os2game-jumpnbump
 Version:        1.61r3
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        JumpnBump (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -34,5 +34,15 @@ cat > %{buildroot}%{_datadir}/os2play/games/jumpnbump.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/jumpnbump
+%dir "%{_prefix}/games/os2/jumpnbump"
+%dir "%{_prefix}/games/os2/jumpnbump/data"
+%dir "%{_prefix}/games/os2/jumpnbump/licenses"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/AUTHORS"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/README.md"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/data/jumpbump.dat"
+"%{_prefix}/games/os2/jumpnbump/jumpnbump.exe"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/jumpnbump/licenses/libxmp.txt"
 %{_datadir}/os2play/games/jumpnbump.json

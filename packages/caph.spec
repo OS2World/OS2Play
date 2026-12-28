@@ -5,7 +5,7 @@
 
 Name:           os2game-caph
 Version:        1.1r5
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Caph (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -33,5 +33,44 @@ cat > %{buildroot}%{_datadir}/os2play/games/caph.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/caph
+%dir "%{_prefix}/games/os2/caph"
+%dir "%{_prefix}/games/os2/caph/doc"
+%dir "%{_prefix}/games/os2/caph/licenses"
+%dir "%{_prefix}/games/os2/caph/maps"
+%config(noreplace) "%{_prefix}/games/os2/caph/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/caph/README.md"
+%config(noreplace) "%{_prefix}/games/os2/caph/brush.png"
+%config(noreplace) "%{_prefix}/games/os2/caph/caph.conf"
+"%{_prefix}/games/os2/caph/caph.exe"
+%config(noreplace) "%{_prefix}/games/os2/caph/doc/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/caph/doc/README"
+%config(noreplace) "%{_prefix}/games/os2/caph/icon.png"
+%config(noreplace) "%{_prefix}/games/os2/caph/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/bend.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/car.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/cave.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/cave2.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/door.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/downfall.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/fire.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/infinity.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/jump.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/loop.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/loop2.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/maps.list"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/move.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/push.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/roll.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/start.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/supermassive.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/tear.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/tech.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/temple.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/tube.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/up.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/wall.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/wind.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/winter.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/maps/wire.map"
+%config(noreplace) "%{_prefix}/games/os2/caph/paper.png"
 %{_datadir}/os2play/games/caph.json

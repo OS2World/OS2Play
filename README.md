@@ -39,6 +39,13 @@ The catalogue is itself a package, `os2play-catalogue`, so `yum` delivers new ga
 It also requires the oldest library versions the games should run with, so the same update
 brings in a fixed SDL3.
 
+## Updates keep your files
+
+The game packages mark every file except programs and DLLs as `config(noreplace)`. A file that
+was changed on your computer (high scores, settings, saved games) is kept by an update, and the
+new version of it, when there is one, is written next to it as `.rpmnew`. Removing a game saves
+changed files as `.rpmsave`.
+
 ## Build
 
 - `python tools/make_packages.py` writes `catalogue/catalogue.json` and `packages/*.spec`.

@@ -5,7 +5,7 @@
 
 Name:           os2game-luola
 Version:        1.3.2r2
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Luola (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -36,5 +36,27 @@ cat > %{buildroot}%{_datadir}/os2play/games/luola.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/luola
+%dir "%{_prefix}/games/os2/luola"
+%dir "%{_prefix}/games/os2/luola/data"
+%dir "%{_prefix}/games/os2/luola/data/font"
+%dir "%{_prefix}/games/os2/luola/data/levels"
+%dir "%{_prefix}/games/os2/luola/licenses"
+%config(noreplace) "%{_prefix}/games/os2/luola/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/luola/LEVELFILE"
+%config(noreplace) "%{_prefix}/games/os2/luola/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/luola/README"
+%config(noreplace) "%{_prefix}/games/os2/luola/README.md"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/font/font1.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/font/font2.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/font/fonts.cfg"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/font/freesans.ttf"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/gfx.ldat"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/LEVELS"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/sfx.ldat"
+%config(noreplace) "%{_prefix}/games/os2/luola/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/luola/licenses/SDL3_image.txt"
+%config(noreplace) "%{_prefix}/games/os2/luola/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/luola/licenses/SDL3_ttf.txt"
+%config(noreplace) "%{_prefix}/games/os2/luola/licenses/libxmp.txt"
+"%{_prefix}/games/os2/luola/luola.exe"
 %{_datadir}/os2play/games/luola.json

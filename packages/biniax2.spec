@@ -5,7 +5,7 @@
 
 Name:           os2game-biniax2
 Version:        1.30r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Biniax-2 (SDL3 game for OS/2)
 License:        Zlib
 Group:          Amusements/Games
@@ -34,5 +34,57 @@ cat > %{buildroot}%{_datadir}/os2play/games/biniax2.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/biniax2
+%dir "%{_prefix}/games/os2/biniax2"
+%dir "%{_prefix}/games/os2/biniax2/data"
+%dir "%{_prefix}/games/os2/biniax2/data/graphics"
+%dir "%{_prefix}/games/os2/biniax2/data/music"
+%dir "%{_prefix}/games/os2/biniax2/data/sound"
+%dir "%{_prefix}/games/os2/biniax2/data/text"
+%dir "%{_prefix}/games/os2/biniax2/doc"
+%dir "%{_prefix}/games/os2/biniax2/licenses"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/README.md"
+"%{_prefix}/games/os2/biniax2/biniax2.exe"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/background0.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/background1.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/background2.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/cursor0.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/cursor1.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/element0.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/element1.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/element2.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/element3.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/elementB.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/font.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/help.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/keyboard.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/logo.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/marker0.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/marker1.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/movecount.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/particle0.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/particle1.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/particle2.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/roadmap.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/splash.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/sweep.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/graphics/window.png"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common00.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common01.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common02.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common03.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common04.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common05.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common06.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/music/biniax_common07.it"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/sound/sfx1.wav"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/sound/sfx2.wav"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/sound/sfx3.wav"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/sound/sfx4.wav"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/sound/sfx5.wav"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/data/text/help.txt"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/doc/LICENSE.txt"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/licenses/SDL3_image.txt"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/biniax2/licenses/libxmp.txt"
 %{_datadir}/os2play/games/biniax2.json

@@ -5,7 +5,7 @@
 
 Name:           os2game-anagramarama
 Version:        0.9r4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Anagramarama (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
 Group:          Amusements/Games
@@ -34,5 +34,56 @@ cat > %{buildroot}%{_datadir}/os2play/games/anagramarama.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/anagramarama
+%dir "%{_prefix}/games/os2/anagramarama"
+%dir "%{_prefix}/games/os2/anagramarama/audio"
+%dir "%{_prefix}/games/os2/anagramarama/doc"
+%dir "%{_prefix}/games/os2/anagramarama/i18n"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/en_GB"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/en_GB/images"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/fr"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/fr/images"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/it"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/it/images"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/pt_BR"
+%dir "%{_prefix}/games/os2/anagramarama/i18n/pt_BR/images"
+%dir "%{_prefix}/games/os2/anagramarama/licenses"
+"%{_prefix}/games/os2/anagramarama/anagramarama.exe"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/badword.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/clearword.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/click-answer.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/click-shuffle.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/clock-tick.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/duplicate.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/found.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/foundbig.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/audio/shuffle.wav"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/doc/anagramarama.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/doc/gpl.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/en_GB/images/background.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/en_GB/images/letterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/en_GB/images/numberBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/en_GB/images/smallLetterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/en_GB/wordlist.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/fr/config.ini"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/fr/images/background.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/fr/images/letterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/fr/images/numberBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/fr/images/smallLetterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/fr/wordlist.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/it/config.ini"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/it/images/background.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/it/images/letterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/it/images/numberBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/it/images/smallLetterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/it/wordlist.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/pt_BR/images/background.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/pt_BR/images/letterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/pt_BR/images/numberBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/pt_BR/images/smallLetterBank.png"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/i18n/pt_BR/wordlist.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/licenses/SDL3_image.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/licenses/libxmp.txt"
+%config(noreplace) "%{_prefix}/games/os2/anagramarama/readme.md"
 %{_datadir}/os2play/games/anagramarama.json

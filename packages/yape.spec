@@ -5,7 +5,7 @@
 
 Name:           os2game-yape
 Version:        0.32.3r3
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        YAPE (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -33,5 +33,15 @@ cat > %{buildroot}%{_datadir}/os2play/games/yape.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/yape
+%dir "%{_prefix}/games/os2/yape"
+%dir "%{_prefix}/games/os2/yape/licenses"
+%config(noreplace) "%{_prefix}/games/os2/yape/Irresistible.prg"
+%config(noreplace) "%{_prefix}/games/os2/yape/README.md"
+%config(noreplace) "%{_prefix}/games/os2/yape/Yape.txt"
+%config(noreplace) "%{_prefix}/games/os2/yape/Yapelin.bmp"
+%config(noreplace) "%{_prefix}/games/os2/yape/changes"
+%config(noreplace) "%{_prefix}/games/os2/yape/copying"
+%config(noreplace) "%{_prefix}/games/os2/yape/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/yape/ooops.prg"
+"%{_prefix}/games/os2/yape/yape.exe"
 %{_datadir}/os2play/games/yape.json

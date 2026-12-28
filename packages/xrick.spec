@@ -5,7 +5,7 @@
 
 Name:           os2game-xrick
 Version:        021212r4
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        xrick (SDL3 game for OS/2)
 License:        Freeware; game data from Rick Dangerous
 Group:          Amusements/Games
@@ -33,5 +33,12 @@ cat > %{buildroot}%{_datadir}/os2play/games/xrick.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/xrick
+%dir "%{_prefix}/games/os2/xrick"
+%dir "%{_prefix}/games/os2/xrick/licenses"
+%config(noreplace) "%{_prefix}/games/os2/xrick/KeyCodes"
+%config(noreplace) "%{_prefix}/games/os2/xrick/README"
+%config(noreplace) "%{_prefix}/games/os2/xrick/README.md"
+%config(noreplace) "%{_prefix}/games/os2/xrick/data.zip"
+%config(noreplace) "%{_prefix}/games/os2/xrick/licenses/SDL3.txt"
+"%{_prefix}/games/os2/xrick/xrick.exe"
 %{_datadir}/os2play/games/xrick.json

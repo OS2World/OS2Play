@@ -5,7 +5,7 @@
 
 Name:           os2game-lopan
 Version:        0.9r3
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Lopan (SDL3 game for OS/2)
 License:        Freeware, no licence stated
 Group:          Amusements/Games
@@ -32,5 +32,48 @@ cat > %{buildroot}%{_datadir}/os2play/games/lopan.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/lopan
+%dir "%{_prefix}/games/os2/lopan"
+%dir "%{_prefix}/games/os2/lopan/data"
+%dir "%{_prefix}/games/os2/lopan/licenses"
+%config(noreplace) "%{_prefix}/games/os2/lopan/Changelog"
+%config(noreplace) "%{_prefix}/games/os2/lopan/README"
+%config(noreplace) "%{_prefix}/games/os2/lopan/README.md"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg0.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg1.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg10.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg11.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg12.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg13.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg14.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg15.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg16.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg17.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg18.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg19.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg2.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg20.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg21.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg22.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg23.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg24.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg25.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg26.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg27.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg28.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg29.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg3.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg30.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg31.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg32.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg33.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg4.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg5.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg6.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg7.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg8.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/bg9.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/tiles0.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/data/tiles1.pcx"
+%config(noreplace) "%{_prefix}/games/os2/lopan/licenses/SDL3.txt"
+"%{_prefix}/games/os2/lopan/lopan.exe"
 %{_datadir}/os2play/games/lopan.json

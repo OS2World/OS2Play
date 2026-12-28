@@ -5,7 +5,7 @@
 
 Name:           os2game-sdlinvaders
 Version:        0.8.0r5
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        SDLInvaders (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -34,5 +34,45 @@ cat > %{buildroot}%{_datadir}/os2play/games/sdlinvaders.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/sdlinvaders
+%dir "%{_prefix}/games/os2/sdlinvaders"
+%dir "%{_prefix}/games/os2/sdlinvaders/data"
+%dir "%{_prefix}/games/os2/sdlinvaders/licenses"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/AUTHORS"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/README"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/README.md"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/NeonFont.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien.jpg"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien_top0.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien_top1.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien_top2.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien_top3.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien_top4.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alien_top5.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/alienshot.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/background.jpg"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/blockade.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/bomb.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/bombexplosion.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/explosion.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/explosion1.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/fighter.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/highscores"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/invader.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/invader2.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/night-city.jpg"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/pennight.mod"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/rocket.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/seekrocket.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/shot.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/shot.wav"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/shot2.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/siegbild.jpg"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/startbild.jpg"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/data/stonefont.png"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/licenses/SDL3_image.txt"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/sdlinvaders/licenses/libxmp.txt"
+"%{_prefix}/games/os2/sdlinvaders/sdlinvaders.exe"
 %{_datadir}/os2play/games/sdlinvaders.json

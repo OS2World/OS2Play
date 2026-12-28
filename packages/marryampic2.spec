@@ -5,7 +5,7 @@
 
 Name:           os2game-marryampic2
 Version:        0.8r2
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Marryampic2 (SDL3 game for OS/2)
 License:        GPL-2.0
 Group:          Amusements/Games
@@ -36,5 +36,31 @@ cat > %{buildroot}%{_datadir}/os2play/games/marryampic2.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/marryampic2
+%dir "%{_prefix}/games/os2/marryampic2"
+%dir "%{_prefix}/games/os2/marryampic2/cards"
+%dir "%{_prefix}/games/os2/marryampic2/datas"
+%dir "%{_prefix}/games/os2/marryampic2/docs"
+%dir "%{_prefix}/games/os2/marryampic2/docs/ILBM_24bits"
+%dir "%{_prefix}/games/os2/marryampic2/docs/old_docs_marryampic1"
+%dir "%{_prefix}/games/os2/marryampic2/licenses"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/HISTORY"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/README"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/README.md"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/cards/Note.txt"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/datas/NeonFont.png"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/datas/SmallNeon.png"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/ILBM_24bits/IMG_lbm.c"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/MakingCardsets.txt"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/UtilisationDeGimpPourMarryampic"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/old_docs_marryampic1/CreatingGraphics.txt"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/old_docs_marryampic1/Marryampic_E.guide"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/old_docs_marryampic1/Marryampic_Fr.guide"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/docs/old_docs_marryampic1/NouveauCardset.guide"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/licenses/SDL3_image.txt"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/marryampic2/licenses/libxmp.txt"
+"%{_prefix}/games/os2/marryampic2/marryampic2.exe"
 %{_datadir}/os2play/games/marryampic2.json

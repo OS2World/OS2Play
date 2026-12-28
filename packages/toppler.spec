@@ -5,7 +5,7 @@
 
 Name:           os2game-toppler
 Version:        1.3.6r4
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Toppler (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -35,5 +35,15 @@ cat > %{buildroot}%{_datadir}/os2play/games/toppler.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/toppler
+%dir "%{_prefix}/games/os2/toppler"
+%dir "%{_prefix}/games/os2/toppler/licenses"
+%config(noreplace) "%{_prefix}/games/os2/toppler/AUTHORS"
+%config(noreplace) "%{_prefix}/games/os2/toppler/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/toppler/README.md"
+%config(noreplace) "%{_prefix}/games/os2/toppler/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/toppler/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/toppler/licenses/libxmp.txt"
+%config(noreplace) "%{_prefix}/games/os2/toppler/toppler.dat"
+"%{_prefix}/games/os2/toppler/toppler.exe"
+%config(noreplace) "%{_prefix}/games/os2/toppler/toppler.ogg"
 %{_datadir}/os2play/games/toppler.json

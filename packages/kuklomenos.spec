@@ -5,7 +5,7 @@
 
 Name:           os2game-kuklomenos
 Version:        0.4.5r5
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Kuklomenos (SDL3 game for OS/2)
 License:        GPL-3.0
 Group:          Amusements/Games
@@ -34,5 +34,25 @@ cat > %{buildroot}%{_datadir}/os2play/games/kuklomenos.json <<'EOF'
 EOF
 
 %files
-%{_prefix}/games/os2/kuklomenos
+%dir "%{_prefix}/games/os2/kuklomenos"
+%dir "%{_prefix}/games/os2/kuklomenos/fonts"
+%dir "%{_prefix}/games/os2/kuklomenos/licenses"
+%dir "%{_prefix}/games/os2/kuklomenos/sounds"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/LICENSE"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/README.md"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/fonts/10x20.fnt"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/fonts/7x13.fnt"
+"%{_prefix}/games/os2/kuklomenos/kuklomenos.exe"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/licenses/SDL3.txt"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/licenses/SDL3_mixer.txt"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/licenses/libxmp.txt"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/COPYING"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/hum.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/invdie.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/invhit.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/mutilation.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/primed.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/shield.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/shot.ogg"
+%config(noreplace) "%{_prefix}/games/os2/kuklomenos/sounds/spark.ogg"
 %{_datadir}/os2play/games/kuklomenos.json
