@@ -352,6 +352,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-LTris"
   },
   {
+   "id": "luola",
+   "title": "Luola",
+   "category": "Action",
+   "package": "os2game-luola",
+   "version": "1.3.2r3",
+   "description": "Luola is a 2D arcade game where you fly a small V shaped ship in different kinds of levels.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Luola"
+  },
+  {
    "id": "meritous",
    "title": "Meritous",
    "category": "Adventure",

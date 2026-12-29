@@ -17,6 +17,7 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "luola": "GAME-SDL-ACTION-Luola/luola.png",
     "zatacka": "GAME-SDL-ACTION-Zatacka/data/icons/zatackax.png",
     "rili": "GAME-SDL-PUZZLE-Ri-li/data/Li-ri-icon-128x128.png",
     "hexahop": "GAME-SDL-PUZZLE-Hex-a-Hop/data/hex-a-hop.png",

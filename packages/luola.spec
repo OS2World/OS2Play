@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-luola
-Version:        1.3.2r2
+Version:        1.3.2r3
 Release:        3%{?dist}
 Summary:        Luola (SDL3 game for OS/2)
 License:        GPL-2.0
@@ -28,9 +28,9 @@ Luola for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/luola %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Luola/dist/luola-1.3.2r2-sdl3-os2.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Luola/dist/luola-1.3.2r3-sdl3-os2.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/luola-1.3.2r2/. %{buildroot}%{_prefix}/games/os2/luola/
+cp -R stage/luola-1.3.2r3/. %{buildroot}%{_prefix}/games/os2/luola/
 cat > %{buildroot}%{_datadir}/os2play/games/luola.json <<'EOF'
 {"id": "luola", "dir": "/@unixroot/usr/games/os2/luola", "run": "luola.exe"}
 EOF
@@ -52,6 +52,31 @@ EOF
 %config(noreplace) "%{_prefix}/games/os2/luola/data/font/freesans.ttf"
 %config(noreplace) "%{_prefix}/games/os2/luola/data/gfx.ldat"
 %config(noreplace) "%{_prefix}/games/os2/luola/data/levels/LEVELS"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/README-levelpack.txt"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/bunker.lev"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/bunker.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/bunker.thumb.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/bunker_col.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/cottages.lev"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/cottages.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/cottages.thumb.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/cottagesc.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/outpost.lev"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/outpost.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/outpost.thumb.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/outpostc.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/urban.lev"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/urban.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/urban.thumb.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/urbanc.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/valley.lev"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/valley.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/valley.thumb.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/valleyc.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/winter.lev"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/winter.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/winter.thumb.png"
+%config(noreplace) "%{_prefix}/games/os2/luola/data/levels/winterc.png"
 %config(noreplace) "%{_prefix}/games/os2/luola/data/sfx.ldat"
 %config(noreplace) "%{_prefix}/games/os2/luola/licenses/SDL3.txt"
 %config(noreplace) "%{_prefix}/games/os2/luola/licenses/SDL3_image.txt"

@@ -33,6 +33,7 @@ kuklomenos
 lbreakouthd
 lopan
 ltris
+luola
 meritous
 mirrormagic
 passage
