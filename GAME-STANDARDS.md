@@ -84,9 +84,21 @@ Today: Alt+Enter and Ctrl+X are in all games.
 
 ## 6. Saving: scores, settings, saved games
 
-- They **should** be written to a folder of the user's own (`SDL_GetPrefPath("OS2World", game)`),
-  not into the program folder, so that updating or removing the game never touches them.
-- A game **should** read an old file from the program folder once and move it over.
+- They **should** be written to a folder of the user's own, not into the program folder, so that
+  updating or removing the game never touches them.
+- A new or updated game **should** use the Linux-style (XDG) folders:
+
+  | What | Folder |
+  |---|---|
+  | Settings | `%HOME%\.config\<game>` |
+  | High scores and saved games | `%HOME%\.local\share\<game>` |
+  | Files that can be thrown away | `%HOME%\.cache\<game>` |
+
+  If `XDG_CONFIG_HOME`, `XDG_DATA_HOME` or `XDG_CACHE_HOME` is set, it replaces the folder
+  named above. Qt games get this from `QStandardPaths` and `QSettings`. SDL games must build the
+  path themselves: `SDL_GetPrefPath` of the current OS/2 port puts its folder directly in `HOME`.
+- A game **should** read an old file (from the program folder, a dot folder or a folder directly
+  in `HOME`) once and move it over, so that nobody loses scores or settings.
 - A missing or damaged settings file **must** give the defaults, not a crash.
 - The game **must not** depend on an entry in the password file or on `HOME` being set
   (IceBreaker crashed on that).
