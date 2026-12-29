@@ -828,5 +828,10 @@
   "GAME-SDL-OTHER-Gravitation",
   "A short game about inspiration, work and family, by Jason Rohrer.",
   "Public domain"
+ ],
+ [
+  "GAME-QT-BOARD-Same_Game",
+  "Remove groups of balls of one colour: a Qt 6 version of the classic SameGame puzzle.",
+  "GPL-3.0-or-later"
  ]
 ]

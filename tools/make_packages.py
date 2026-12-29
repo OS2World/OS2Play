@@ -1,4 +1,4 @@
-"""Catalogue and RPM specs for the SDL3 games whose release zips are in Projects\\Games.
+"""Catalogue and RPM specs for the SDL3 and Qt 6 games whose release zips are in Projects\\Games.
 
 usage: python tools/make_packages.py        (from the project folder, on the development PC)
 
@@ -20,6 +20,7 @@ SDL_PACKAGES = {"sdl3.dll": "sdl3.dll", "sdl3img.dll": "sdl3img.dll", "sdl3mix.d
                 "sdl3ttf.dll": "sdl3ttf.dll", "sdl3net.dll": "sdl3net.dll"}
 # ids and titles that do not follow from the repository name
 NAMES = {
+    "Same_Game": ("samegame", "Same Game"),
     "Blobwars_Metal_Blob_Solid": ("blobwars", "Blob Wars: Metal Blob Solid"),
     "Abe-s_Amazing_Adventure": ("abe", "Abe's Amazing Adventure"),
     "Gilbert_and_the_Doors": ("gilbert", "Gilbert and the Doors"),
@@ -43,6 +44,9 @@ LICENSES = {
     "lopan": "Freeware, no licence stated",
 }
 
+# libraries of Qt games and the packages that bring them
+QT_PACKAGES = {"qt6core.dll": "qt6-qtbase", "qt6gui.dll": "qt6-qtbase-gui", "qt6widge.dll": "qt6-qtbase-gui",
+               "libcx0.dll": "libcx"}
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
@@ -73,14 +77,16 @@ def zips_of(folder):
 
 
 games, build = [], []
-folders = sorted(glob.glob(os.path.join(GAMES, "GAME*SDL*")) + glob.glob(os.path.join(GAMES, "_sdl3work", "GAME*SDL*")))
+folders = sorted(glob.glob(os.path.join(GAMES, "GAME*SDL*")) + glob.glob(os.path.join(GAMES, "_sdl3work", "GAME*SDL*")) +
+                 glob.glob(os.path.join(GAMES, "GAME-QT-*")))
 os.makedirs(os.path.join(ROOT, "packages"), exist_ok=True)
 for folder in folders:
     zips = zips_of(folder)
     repo = os.path.basename(folder)
     if not zips:
         continue
-    short = repo.split("-SDL-", 1)[1]
+    qt = "-QT-" in repo
+    short = re.split("-(?:SDL|QT)-", repo, maxsplit=1)[1]
     category, _, name = short.partition("-")
     if not name:  # GAME-SDL-YAPE
         category, name = "OTHER", category
@@ -109,7 +115,7 @@ for folder in folders:
                     needed.update(imports(zf.read(n)))
     extra = sorted(needed - bundled - SYSTEM_DLLS - set(dlls) - {"gcc1.dll", "libcn0.dll"})
     release = 3     # 3: data files are kept when an update finds them changed
-    dlls = sorted(set(dlls) | set(extra))
+    dlls = sorted({QT_PACKAGES.get(d, d) if qt else d for d in set(dlls) | set(extra)})
 
     # "airstrike-1.0p6r2-os2-sdl3.zip", "2pong-1.0.1a-r2-sdl3-os2.zip"
     version = re.sub(r"-(os2|sdl3).*$", "", top)
@@ -152,7 +158,7 @@ for folder in folders:
 Name:           %(package)s
 Version:        %(version)s
 Release:        %(release)s%%{?dist}
-Summary:        %(title)s (SDL3 game for OS/2)
+Summary:        %(title)s (%(kind)s game for OS/2)
 License:        %(license)s
 Group:          Amusements/Games
 URL:            https://github.com/OS2World/%(repo)s
@@ -180,7 +186,7 @@ EOF
 %(files)s
 %%{_datadir}/os2play/games/%(gid)s.json
 """ % dict(package=package, version=version, title=title, repo=repo, gid=gid, top=top, unzip=unzip,
-           manifest=manifest, requires=requires, files=files, release=release, license=games[-1]["license"])
+           manifest=manifest, requires=requires, files=files, kind="Qt 6" if qt else "SDL3", release=release, license=games[-1]["license"])
     with open(os.path.join(ROOT, "packages", gid + ".spec"), "w", newline="\n") as f:
         f.write(spec)
     build.append(gid)

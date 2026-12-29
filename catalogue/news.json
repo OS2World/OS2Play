@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-29",
+   "title": "The first Qt game",
+   "text": "New: Same Game, ported to Qt 6."
+  },
+  {
+   "date": "2026-12-29",
    "title": "Luola",
    "text": "New: Luola, a cave-flying game for up to four players, with its basic level pack."
   },

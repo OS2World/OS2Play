@@ -40,6 +40,7 @@ passage
 rili
 rockdodger
 rocksndiamonds
+samegame
 sdlinvaders
 sdlroids
 sdlzombies

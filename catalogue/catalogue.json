@@ -422,6 +422,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-RocksnDiamonds"
   },
   {
+   "id": "samegame",
+   "title": "Same Game",
+   "category": "Board",
+   "package": "os2game-samegame",
+   "version": "1.1.0r2",
+   "description": "Remove groups of balls of one colour: a Qt 6 version of the classic SameGame puzzle.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Same_Game"
+  },
+  {
    "id": "sdlinvaders",
    "title": "SDLInvaders",
    "category": "Action",
