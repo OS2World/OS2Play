@@ -46,7 +46,7 @@ LICENSES = {
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
-MINIMUM = ["SDL3 >= 3.4.22-3", "os2play >= 0.3"]
+MINIMUM = ["SDL3 >= 3.4.22-3", "os2play >= 0.4"]
 
 
 def imports(data):

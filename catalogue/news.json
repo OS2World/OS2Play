@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-28",
+   "title": "Eight more games, and OS2Play 0.4",
+   "text": "New: Anarch, Barrage, Circus Linux!, Gem Drop X, IceBreaker, LBreakoutHD, LTris and SDL Sopwith.\nThe About tab now says when a newer OS2Play exists and updates it for you."
+  },
+  {
+   "date": "2026-12-28",
    "title": "Ctrl+X quits, and four more games",
    "text": "Every game now closes with Ctrl+X, and switches full screen with Alt+Enter.\nAtomiks, xrick, 54321 and Lopan are in the library. The catalogue holds freeware and open source games."
   },

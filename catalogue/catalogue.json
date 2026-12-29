@@ -92,6 +92,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Anagramarama"
   },
   {
+   "id": "anarch",
+   "title": "Anarch",
+   "category": "Action",
+   "package": "os2game-anarch",
+   "version": "1.1d",
+   "description": "A very small public domain 1990s style first person shooter.",
+   "license": "CC0-1.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Anarch"
+  },
+  {
    "id": "atomiks",
    "title": "Atomiks",
    "category": "Puzzle",
@@ -100,6 +110,16 @@
    "description": "Atomiks port to OS/2. Atomiks is a faithful remake of, and a tribute to, Atomix, a classic puzzle game",
    "license": "GPL program; Atomix artwork used with permission",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Atomiks"
+  },
+  {
+   "id": "barrage",
+   "title": "Barrage",
+   "category": "Action",
+   "package": "os2game-barrage",
+   "version": "1.0.8",
+   "description": "An artillery shooting range: hit as many targets as you can in three minutes. Played with the mouse.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Barrage"
   },
   {
    "id": "berusky",
@@ -152,6 +172,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph"
   },
   {
+   "id": "circuslinux",
+   "title": "CircusLinux",
+   "category": "Action",
+   "package": "os2game-circuslinux",
+   "version": "1.0.3",
+   "description": "Bounce circus clowns off a teeter-totter to pop rows of balloons; one or two players.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-CircusLinux"
+  },
+  {
    "id": "cuyo",
    "title": "Cuyo",
    "category": "Puzzle",
@@ -192,6 +222,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Formido"
   },
   {
+   "id": "gemdropx",
+   "title": "GemDropX",
+   "category": "Puzzle",
+   "package": "os2game-gemdropx",
+   "version": "0.9",
+   "description": "A match-three puzzle: catch falling gems and throw them back to make columns of three or more.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-GemDropX"
+  },
+  {
    "id": "gilbert",
    "title": "Gilbert and the Doors",
    "category": "Action",
@@ -200,6 +240,16 @@
    "description": "A 2D Platform game. ",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Gilbert_and_the_Doors"
+  },
+  {
+   "id": "icebreaker",
+   "title": "IceBreaker",
+   "category": "Action",
+   "package": "os2game-icebreaker",
+   "version": "2.2.1",
+   "description": "Catch penguins on an iceberg by drawing lines that fence them into ever smaller areas. Played with the mouse.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-IceBreaker"
   },
   {
    "id": "jumpnbump",
@@ -232,6 +282,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Kuklomenos"
   },
   {
+   "id": "lbreakouthd",
+   "title": "LBreakoutHD",
+   "category": "Action",
+   "package": "os2game-lbreakouthd",
+   "version": "1.2.4",
+   "description": "A polished breakout game: steer the paddle with mouse or keys, with many level sets, bonuses and a level editor.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-LBreakoutHD"
+  },
+  {
    "id": "lopan",
    "title": "Lopan",
    "category": "Board",
@@ -240,6 +300,16 @@
    "description": "Lopan is a game similar to Mahjong. It is a game when you have to unload all the titles to clean up the board.",
    "license": "Freeware, no licence stated",
    "homepage": "https://github.com/OS2World/GAME-SDL-BOARD-Lopan"
+  },
+  {
+   "id": "ltris",
+   "title": "LTris",
+   "category": "Puzzle",
+   "package": "os2game-ltris",
+   "version": "2.0.4",
+   "description": "A falling-blocks puzzle game with several modes, multiplayer on one keyboard and computer opponents.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-LTris"
   },
   {
    "id": "mirrormagic",
@@ -310,6 +380,16 @@
    "description": "Vintage snake game from year 2000",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Snakeme"
+  },
+  {
+   "id": "sopwith",
+   "title": "Sopwith",
+   "category": "Action",
+   "package": "os2game-sopwith",
+   "version": "2.9.0",
+   "description": "The classic 1984 biplane shoot-em-up: fly, bomb and dogfight over a scrolling landscape.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Sopwith"
   },
   {
    "id": "syasokoban",

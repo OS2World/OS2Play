@@ -1,1 +1,792 @@
-[["GAME-ACTION-MakMan", "Makman is Pacman clone for OS/2", null], ["GAME-ACTION-Asteroids", "Asteroids game clone for OS/2. Black & White and linear shapes.", null], ["GAME-ACTION-BallsBall", "BallsBall is a really simple and addictive game for OS/2. The game objective is to \u201cjail\u201d every ball that\u2019s on the loose. To do that you control the green ball to start making walls between the red balls.", null], ["GAME-ACTION-Rollball", "Little game with the goal to earn points with a rolling ball while preventing it from falling into holes.", null], ["GAME-ACTION-Aquanaut", "A fast-paced submarine arcade game", "GPL-3.0"], ["GAME-TOYS-Neko98", "Neko98 is a implementation of the cat chasing the desktop mouse. ", "NOASSERTION"], ["GAME-STRATEGY-BoulderDash-2", "A remake of the classic C64 game.", null], ["GAME-WORDS-Anagram2", "Anagram program by Raymond Chen", null], ["GAME-BattleTech", "BattleTech/2 Game.  The Ultimate OS/2 Game, by Timur Tabi  Volume 1, Number 11 - Objects of Desire", null], ["GAME-ACTION-Hexen2", "Hexen game port to OS/2-eCS", null], ["GAME-TOYS-HumanNeko", "Human Neko is based on \"Neko\", cat chase, but with a human. ", null], ["GAME-ACTION-Quake2", "This is the port of Quake 2 to OS/2-eCS", "GPL-2.0"], ["GAME-ACTION-Drift", "It is a kind of Asteroids game.", null], ["GAME-ACTION-os2doom", "OS/2 Doom 1 port.", null], ["GAME-ACTION-DodginDiamondII-", "This is a little shot'em up arcade game for one or two players. It aims to be an 'old school' arcade game with low resolution graphics, top-down scroll action, energy based gameplay and different weapons with several levels of power.  ", null], ["GAME-CARDS-Canabis", " Open Source Canasta card-game for OS/2 Warp.", null], ["GAME-TOYS-Eyecon", "A very silly pointer tracking program for OS/2 Presentation Manager. ", null], ["GAME-ACTION-Fabother_World", "an Another World (Out Of This World in North America) interpreter codebase.", "GPL-2.0"], ["GAME-TOYS-Fractint", "FRACTINT plots and manipulates images of \"objects\" -- actually, sets of mathematical points -- that have fractal dimension.", null], ["GAME-STRATEGY-Digger-Remastered", "A Digger game. ", "GPL-2.0"], ["GAME-SDL-ACTION-Formido_old", "Formido is one of those games, where you are loaded with some guns and you go shooting different things. '", "GPL-2.0"], ["GAME-ACTION-DaveGnukem", "Dave Gnukem is a 2D scrolling platform shooter. It is inspired by and similar to Duke Nukem 1. ", "LGPL-2.1"], ["GAME-ACTION-Barrage", "Barrage is a rather violent action game with the objective to kill and destroy as many targets as possible within 3 minutes.", "GPL-2.0"], ["GAME-PUZZLE-JigSaw", "Jigsaw puzzle game to illustrate the use of Gpi.", null], ["GAME-SDL-STRATEGY-2Pong", "A pong clone. However, there is one visible difference from the regular pong - it is played with two balls instead of one.", "GPL-2.0"], ["GAME-MGL-BOARD-4DTicTacToe", "4D Tic-Tac-Toe - An MGL Test App.", "BSD-3-Clause"], ["GAME-ADVENTURE-Angband", "Angband is a \"graphical\" dungeon adventure game using textual characters to represent the walls and floors of a dungeon and the inhabitants therein, in the vein of \"rogue\", \"hack\", \"nethack\", and \"moria\".", "GPL-2.0"], ["GAME-STRATEGY-Battle_Ship", "Battle Ship for OS/2.", null], ["GAME-EDUCATIONAL-BinarX", "A Console-Based game to learn Binary number systems by playing.", "GPL-2.0"], ["GAME-CARDS-DICE-Bingo2", "Bingo/2 for OS/2 is a 32-bit, multi-threaded, multi-media OS/2 2.x Presentation Manager software program which allows you to play many different types of bingo games on your computer.", null], ["GAME-OTHERS-Birdman", "A simple game of Shooting down the flying birds. Your objective is stop the birds from getting to the left of the screen.", "BSD-3-Clause"], ["GAME-EDUCATIONAL-Boggle", "The Boggle computer game is based on the board game of the same name. The game consists of a game board, 16 dice, and a timer. The object of the game is to roll the dice and create as many words as possible using the letters that show up on the die face.", null], ["GAME-BOARD-Checkers", "Checkers -- Part 4 (Microsoft Systems Journal, 9/90). Includes Source Code  The \"Advanced\" level is currently not working very well. ", null], ["GAME-CARDS-Cribbage", "Card game ", "GPL-2.0"], ["GAME-ADVENTURE-DinKum", "DinKum the Australian adventure text game.", "BSD-3-Clause"], ["GAME-SPORTS-DiveRace", "A little 3D Car-Driving game utilizin  DIVE, Real-Time soundmixing, Joystick- support and Palette-Management.", "BSD-3-Clause"], ["GAME-STRATEGY-Elan", "Elan is a portable simulation game written by the author on a Commodore Amiga, made available on Linux and OS/2 thanks to the contributions listed in section \\ref{credits} (p. \\pageref{credits}).", "GPL-2.0"], ["GAME-BOARD-FIBS", "Tinyfugue Backgammon Server Client", null], ["GAME-SDL-ACTION-Gilbert_and_the_Doors", "A 2D Platform game. ", "GPL-3.0"], ["GAME-BOARD-Gomoku", "Board Game. Try to put 5 pieces in a ron on the board, this may be done in any direction.", null], ["GAME-ADVENTURE-Gross", "This is a text adventure game. A Classic following the style of the first Zorks adventures.", "GPL-3.0"], ["GAME-CARDS-Compulsive_Gambler", "The Compulsive Gambler's Toolkit are::  Blackjack,  Caribbean Poker,  Caribbean Stud Poker, Multi Poker", null], ["GAME-PUZZLE-HalfWorm", "A classic game like snake.", null], ["GAME-PUZZLE-hTetris", "Tetris game clone. ", null], ["GAME-EDUCATIONAL-Slackware_Hangman", "Hangman is a simple word guessing game that allows a player the chance to guess letters of a hidden word (or the word itself). ", null], ["GAME-PUZZLE-Jeu_de_Taquin", "A classic game of putting the number on the correct order. It has the source code, so we can learn about it.", null], ["GAME-PUZZLE-Kaboooom", "A simple game similar to other games like minesweeper", null], ["GAME-BOARD-LifePM", "The game of life. ", "GPL-3.0"], ["GAME-PUZZLE-Lines2", "Lines/2 - another clone of well-known game LINES", "GPL-2.0"], ["GAME-PUZZLE-Lites_Out", "Lites Out is a clone of the Electronic game Lights Out, but with an optional twist to make it harder. ", "BSD-3-Clause"], ["GAME-PUZZLE-Lites_Out_CMD", "Command line game Lites Out!", "BSD-3-Clause"], ["GAME-ADVENTURE-Losing_Grip", "Losing Your Grip, a Journey in Five Fits. Text adventure games. ", null], ["GAME-PUZZLE-MCube", "4x4x4 Rubik's Cube Solver", null], ["GAME-CARDS-Milestone", "Milestone is a card game known by many different names (for instance Milebones, Miles Bournes, etc.).", "BSD-3-Clause"], ["GAME-PUZZLE-Mine-2", "Mine/2 is a minesweeper clone. ", null], ["GAME-PUZZLE-MineSweeper-2", "A Mine Sweeper for OS/2. ", null], ["GAME-PUZZLE-Mirrors", "Playing this game you must control flying objects and arrange them in a mirrored formation.", "BSD-3-Clause"], ["GAME-PUZZLE-Music-Memory", "MUSICMEM is a tiny game, where you have to remember tunes of four possible notes.", "GPL-3.0"], ["GAME-EDUCATIONAL-Game_of_Numbers", "The goal of this game is simply to combine six given numbers using +,-,* and / to produce a given result. Each number may only be used once. ", null], ["GAME-STRATEGY-MasterMind2", "A nice game. You will have to find the correct combination of colors on less that 10 tried. Really addictive.", null], ["GAME-ADVENTURE-Omega", "\"Omega for OS/2\" is a rogue-like multi-dungeon game which runs on IBM OS/2 platform.", null], ["GAME-ADVENTURE-OS2Moria", "OS2Moria is a port of the UMoria game for Unix. Moria is an text adventure game based on the famous \u201cLord of the Rings\u201d saga.", null], ["GAME-BOARD-Othello", "Its simple, plain and strong version for OS/2. Author Peter Wansch.", "BSD-3-Clause"], ["GAME-PUZZLE-Overload_2", "This game is played player (red stones) against computer (blue stones). Place your stones either on free fields or on your own stones.", "GPL-2.0"], ["GAME-EDUCATIONAL-PM_Equator", "Educational game. You had to discover the right value of the letter and complete the equation.", null], ["GAME-TOYS-PMLife", "Conway's Game of Life. VPascal source code. ", "GPL-3.0"], ["GAME-PUZZLE-PM_Maze", "A PM Maze Game. ", null], ["GAME-PUZZLE-PM_Robots", "A version of the classic UN*X game \"robots\" for  the OS/2 Presentation Manager.", "GPL-3.0"], ["GAME-ACTION-QIX2", "The objective of Qix is to fence off, or claim, a supermajority of the playfield.", "GPL-2.0"], ["GAME-ACTION-Quake", "Quake game port to OS/2. ", "GPL-2.0"], ["GAME-ACTION-QuakeWorld", "QuakeWorld game port to OS/2. ", "GPL-2.0"], ["GAME-SPORTS-Racer", "A text-based racing car game.", "GPL-3.0"], ["GAME-PUZZLE-Ribble", "Ribble is an advanced hand-eye-coordination tutor. Using only a small green reptile (duct-tape optional), you will find that your ability to dodge rocks and monsters will improve beyond belief.", null], ["GAME-ADVENTURE-Rogue_jp", "This game is a clone of the original Rogue 5.3 listed on Berkeley UNIX.", null], ["GAME-QT-BOARD-Same_Game", "Qt implementation of SameGame.", "GPL-2.0"], ["GAME-ADVENTURE-SAngband", "SAngband is a \"graphical\" dungeon adventure game using textual characters to represent the walls and floors of a dungeon and the inhabitants therein, in the vein of \"rogue\", \"hack\", \"nethack\", and \"moria\".  There are no character \"classes\" in SAngband; characters become more powerful by using experience to advance \"skills.\"", null], ["GAME-ADVENTURE-SlashEM", "SLASH'EM (SuperLotsaAddedStuffHack - Extended Magic) is a variant of Nethack. It is a roguelike, single-player role-playing game where the hero must venture through the depths of the Dungeon of Doom to retrieve the Amulet of Yendor.", null], ["GAME-STRATEGY-SimBlob", "SimBlob started out as a strategy game for OS/2 with simulation of the environment and economy affecting your quest to conquer neighboring towns. The setting is an early (green) Mars, with blobs being the most intelligent life form on the planet.", null], ["GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban", "An implementation of the popular Sokoban puzzle game. The goal is to push the crates onto the designated squares without getting stuck. Crates can only be pushed forward.", "GPL-3.0"], ["GAME-PUZZLE-STris", "A nice version of Tetris for OS/2.", null], ["GAME-ADVENTURE-Super_Star_Trek", "Adventure text game. ", "GPL-3.0"], ["GAME-PUZZLE-Bastisoft_Tetris", "A tetris game clone. ", "GPL-2.0"], ["GAME-PUZZLE-Tetris-2", "Tetris/2 a Tetris clone", "GPL-3.0"], ["GAME-ADVENTURE-Trek", "Text adventure game", "GPL-3.0"], ["GAME-ACTION-Tunnel_Wars", "TunnelWars is a OS/2 side scrolling, shoot-em-up action game.", "GPL-3.0"], ["GAME-CARDS-TwentyOne", "Blackjack / Twenty one cards game. ", null], ["GAME-EDUCATIONAL-Type_Fast", "The game consists to type the word while it is falling before it gets to the botton of the screen.", null], ["GAME-PUZZLE-Tiny_16-bit_Tetris", "Tetris game clone.", "GPL-3.0"], ["GAME-ACTION-The_Ultimate_OS2_Game", "The Ultimate OS2 Game. The program accompanies Timur Tabi's column \"The Ultimate OS/2 Game\", which appears in \"OS/2 Monthly\".  It is a computer representation of the BattleTech and Mechwarrior board games, as produced and distributed by the Fasa Coporation.", "BSD-3-Clause"], ["GAME-ADVENTURE-Utumno", "Utumno is a single-player roleplaying dungeon adventure.", null], ["GAME-EDUCATIONAL-WordFootball", "Language game for OS/2 to check words.", "GPL-3.0"], ["GAME-SDL-YAPE", "Comodore Emulator?", "GPL-2.0"], ["GAME-TOYS-Trap", "It is a trap joke message that makes you think your system trapped. ", "BSD-3-Clause"], ["GAME-NETWORK-CircleMUD", "CircleMUD is a multi-user dungeon game system (MUD) ", null], ["GAME-ADVENTURE-UTIL-SpellBookControl", "SPL, a program for handling spells and spellbooks from various fantasy role-playing (FRP) games. ", "GPL-2.0"], ["GAME-TOYS-Kaboom", "Kaboom! - an april's fools practical joke.", "BSD-3-Clause"], ["GAME-ACTION-0verkill", "0verkill game patches", "NOASSERTION"], ["GAME-SDL-PUZZLE-Atomiks", "Atomiks port to OS/2. Atomiks is a faithful remake of, and a tribute to, Atomix, a classic puzzle game", null], ["GAME-STRATEGY-OpenDUNE-os2", "DUNE, REINVENTED", "GPL-2.0"], ["GAME-ACTION-hocoslamfy", "Cave flying game similar to Flappy Bird. SDL 1.2, PC or OpenDingux.", "NOASSERTION"], ["GAME-ACTION-Kuklomenos", "Kuklomenos is an abstract shoot-em-up with minimalistic graphics, short game-length and very challenging at the higher difficulty levels.", "GPL-3.0"], ["GAME-ACTION-Alien_Blaster", "Action game. Your mission is simple: stop the invasion of the aliens and blast them!", "GPL-2.0"], ["GAME-SDL-STRATEGY-RocksnDiamonds", "Rocks'n'Diamonds is a puzzle video game with elements of Boulder Dash, Supaplex, Emerald Mine, Solomon's Key, and Sokoban clone. ", "GPL-2.0"], ["GAME-SDL-STRATEGY-MirrorMagic", "Open source arcade style game in the tradition of Deflektor (C64) or Mindbender (Amiga).", "GPL-2.0"], ["GAME-BOARD-PMGNUChess", "A PM version of GNU Chess", "GPL-3.0"], ["GAME-SDL-BOARD-Lopan", "Lopan is a game similar to Mahjong. It is a game when you have to unload all the titles to clean up the board.", null], ["GAMES-SDL-ACTION-DD2", "Dodgin Diamonds 2D Vertical Scrolling space shooter.", null], ["GAME-SDL-STRATEGY-Toppler", "", "GPL-3.0"], ["GAME-SDL-ACTION-RockDodger", "Dodge the rocks for as long as possible until you die. Kill greeblies to make the universe safe for non-greeblie life once again.", "GPL-2.0"], ["GAME-SDL-PUZZLE-Alizarin_Tetris", "Alizarin Tetris is a Tetris-like game with a twist for Unix, Win32 and BeOS systems. It includes multi-player support, user-extensible color, shape and sound styles, can use TCP/IP networking and features a few different AI opponents. It was written using the SDL Library. ", "GPL-2.0"], ["GAME-STRATEGY-ClassiCube", "Custom Minecraft Classic / ClassiCube client written in C  from scratch (formerly ClassicalSharp in C#)", "NOASSERTION"], ["GAME-SDL-PUZZLE-Cuyo", "Cuyo, a Tetris-style puzzle game for up to two players.", null], ["GAME-SDL-STRATEGY-openttd-os2", "", "NOASSERTION"], ["GAME-SDL-ACTION-Formido", "Formido is one of those games, where you are loaded with some guns and you go shooting different things.", "GPL-2.0"], ["GAME-SDL-ACTION-uHexen2", "Hexen II: Hammer of Thyrion -- A cross-platform port of Hexen II game.", null], ["GAME-SDL-ACTION-Luola", "Luola is a 2D arcade game where you fly a small V shaped ship in different kinds of levels.", "GPL-2.0"], ["GAME-SDL-EDUCATIONAL-Marryampic2", "This is a matching game. You have to remeber the position of the cards and found its match. ", "GPL-2.0"], ["GAME-SDL-ACTION-SDLInvaders", "Invaders game created with SDL.", "GPL-2.0"], ["GAME-SDL-ACTION-SDLRoids", "Asteroids game SDL Clone.", "GPL-2.0"], ["GAME-SDL-ACTION-sdlZombies", "\"SdlZombies\" is based on a very old game who run on ZX81 (Sinclair).", "GPL-2.0"], ["GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2", "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares", null], ["GAME-SDL-PUZZLE-Tile-World-2", "A Chip's Challenge clone", "GPL-2.0"], ["GAME-SDL-ACTION-xrick", "xrick is a clone of Rick Dangerous game. ", null], ["GAME-SDL-ACTION-JumpnBump", "Game. You're a cute little bunny and you have to avoid the other bunnies from stomping on you and at the same time try to stomp as many opponents as possible. ", "GPL-2.0"], ["GAME-SDL-PUZZLE-54321", "54321 is five games in four-, three-, or two-dimensions for one player. 54321 takes five classic two-dimensional puzzle games and extends them into three and four dimensions. For more information, see the help within the game.", null], ["GAME-SDL-ACTION-Dave_Gnukem", "Dave Gnukem is a cross-platform 2D scrolling platform shooter inspired by Duke Nukem 1", "GPL-2.0"], ["GAME-ADVENTURE-Angband_4", "Angband is a classic roguelike dungeon-exploration game. ", null], ["GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure", "A scrolling, platform-jumping, key-collecting, ancient pyramid exploring game, vaguely in the style of similar games for the Commodore+4. The game is intended to show young people (I'm writing it for my son's birthday) all the cool games they missed.", "GPL-2.0"], ["GAME-SDL-ACTION-AirStrike", "A two-player aerial combat game. Fly biplanes, drop bombs, fire cannons, and dogfight against an opponent or an AI over a scrolling landscape \u2014 first player to 5 points wins.", "NOASSERTION"], ["GAME-SDL-PUZZLE-Amoebax", "Amoebax is a cute and addictive action-puzzle game.", "GPL-2.0"], ["GAME-SDL-PUZZLE-Anagramarama", "A multi-platform, multi-lingual anagram finding game.", null], ["GAME-SDL-ACTION-Kuklomenos", "An abstract shoot-em-up. Minimalistic graphics, short game-length. ", "GPL-3.0"], ["GAME-SDL-ACTION-KoboDeluxe", "Kobo Deluxe is an enhanced version of Akira Higuchi's game XKobo for Un*x systems with X11.", "GPL-2.0"], ["GAME-SDL-PUZZLE-Snakeme", "Vintage snake game from year 2000", null], ["GAME-SDL-PUZZLE-2H4U", "An open source game, and a mix between a Tetris-like game and a wall breaker. It requires good reflexes, coordination, and ambidexters should have some advantages.", "GPL-2.0"], ["GAME-SDL-PUZZLE-Berusky", "Advanced sokoban clone with nice graphics", null], ["GAME-SDL-ACTION-Amphetamine", "Amphetamine is a cool Jump'n Run game offering some unique visual effects.", null], ["GAME-SDL-PUZZLE-Biniax-2", "Biniax-2 is a game of logic and reaction. The 3 game modes allow you to play against the time, pure tactical play or challenge with a friend in a multiplayer game. Biniax series are also child-friendly games no kills, no violence, no weapons.", null], ["GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid", "Metal Blob Solid is a 2D platform game, the first in the Blobwars series. You take on the role of a fearless Blob agent, Bob, who's mission is to infiltrate various enemy bases and rescue as many MIAs as possible, while battling many vicious aliens.", null], ["GAME-SDL-ACTION-BomberClone", "This is an open source clone of the classic \"Bomber Man\" game.", "GPL-2.0"], ["GAME-SDL-EDUCATIONAL-Caph", "It is a sandbox game, based on physics. The game aim is to make contact red object with green object. You can use various objects, solid, wire (rope), and bendable objects. Gravitation will help you.", "GPL-3.0"], ["GAME-SDL-ACTION-DonCeferino", "A game similar to the classic Super Pang. Don Ceferino Haza\u00f1a is a gaucho from Argentina who must rescue his cow from the aliens. In the best Super Pang style, in this game the most important thing is the skill of the player.", null], ["GAME-SDL-PUZZLE-Enigma", "Enigma is a puzzle game inspired by Oxyd on the Atari ST and Rock'n'Roll on the Amiga. The object of the game is to find uncover pairs of identically colored Oxyd stones. Simple? Yes. Easy? Certainly not! Hidden traps, vast mazes, laser beams, and, most of all, countless hairy puzzles usually block your direct way to the Oxyd stones \u2026", "GPL-2.0"], ["GAME-SDL-STRATEGY-BosWars", "Bos Wars is a futuristic real time strategy game (RTS). In a RTS game, the player has to combat his enemies while developing his war economy.", "GPL-3.0"], ["GAME-SDL-PUZZLE-TinyTrisPC", "A compact Tetris-style game rendered like a classic 128x64 OLED screen.", "GPL-3.0"], ["GAME-STRATEGY-ZeroPoint", "Zero Point is a simple but addictive video game which involves slowing and stopping a bouncing line or polygon using the arrow keys on the keyboard to change the motion of the line(s). It is simple in concept, but it seems to be quite difficult to actually play.", null], ["GAME-ACTION-XBill", "The goal is to prevent Bill's legions of clones, referred to as \"micro-Bills\",[3] from installing \"Wingdows\", a virus \"cleverly designed to resemble a popular operating system\" (a parody of Windows), on a variety of computers running other operating systems.", null], ["GAME-PUZZLE-WarpTris", "Tetris game for OS/2", null], ["GAME-CASINO-Kniffel", "KNIFFEL (german for \"YAHTZEE\").", null], ["GAME-CASINO-Lotto", "Lotto is a Lotto Generator.  It allows combinations between 1/1 and 99/99. Program can generate 999 combinations. 5 numbers can be fixed, to appear in every combination. Result can be saved to file.", null]]
+[
+ [
+  "GAME-ACTION-MakMan",
+  "Makman is Pacman clone for OS/2",
+  null
+ ],
+ [
+  "GAME-ACTION-Asteroids",
+  "Asteroids game clone for OS/2. Black & White and linear shapes.",
+  null
+ ],
+ [
+  "GAME-ACTION-BallsBall",
+  "BallsBall is a really simple and addictive game for OS/2. The game objective is to \u201cjail\u201d every ball that\u2019s on the loose. To do that you control the green ball to start making walls between the red balls.",
+  null
+ ],
+ [
+  "GAME-ACTION-Rollball",
+  "Little game with the goal to earn points with a rolling ball while preventing it from falling into holes.",
+  null
+ ],
+ [
+  "GAME-ACTION-Aquanaut",
+  "A fast-paced submarine arcade game",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-TOYS-Neko98",
+  "Neko98 is a implementation of the cat chasing the desktop mouse. ",
+  "NOASSERTION"
+ ],
+ [
+  "GAME-STRATEGY-BoulderDash-2",
+  "A remake of the classic C64 game.",
+  null
+ ],
+ [
+  "GAME-WORDS-Anagram2",
+  "Anagram program by Raymond Chen",
+  null
+ ],
+ [
+  "GAME-BattleTech",
+  "BattleTech/2 Game.  The Ultimate OS/2 Game, by Timur Tabi  Volume 1, Number 11 - Objects of Desire",
+  null
+ ],
+ [
+  "GAME-ACTION-Hexen2",
+  "Hexen game port to OS/2-eCS",
+  null
+ ],
+ [
+  "GAME-TOYS-HumanNeko",
+  "Human Neko is based on \"Neko\", cat chase, but with a human. ",
+  null
+ ],
+ [
+  "GAME-ACTION-Quake2",
+  "This is the port of Quake 2 to OS/2-eCS",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ACTION-Drift",
+  "It is a kind of Asteroids game.",
+  null
+ ],
+ [
+  "GAME-ACTION-os2doom",
+  "OS/2 Doom 1 port.",
+  null
+ ],
+ [
+  "GAME-ACTION-DodginDiamondII-",
+  "This is a little shot'em up arcade game for one or two players. It aims to be an 'old school' arcade game with low resolution graphics, top-down scroll action, energy based gameplay and different weapons with several levels of power.  ",
+  null
+ ],
+ [
+  "GAME-CARDS-Canabis",
+  " Open Source Canasta card-game for OS/2 Warp.",
+  null
+ ],
+ [
+  "GAME-TOYS-Eyecon",
+  "A very silly pointer tracking program for OS/2 Presentation Manager. ",
+  null
+ ],
+ [
+  "GAME-ACTION-Fabother_World",
+  "an Another World (Out Of This World in North America) interpreter codebase.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-TOYS-Fractint",
+  "FRACTINT plots and manipulates images of \"objects\" -- actually, sets of mathematical points -- that have fractal dimension.",
+  null
+ ],
+ [
+  "GAME-STRATEGY-Digger-Remastered",
+  "A Digger game. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-Formido_old",
+  "Formido is one of those games, where you are loaded with some guns and you go shooting different things. '",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ACTION-DaveGnukem",
+  "Dave Gnukem is a 2D scrolling platform shooter. It is inspired by and similar to Duke Nukem 1. ",
+  "LGPL-2.1"
+ ],
+ [
+  "GAME-ACTION-Barrage",
+  "Barrage is a rather violent action game with the objective to kill and destroy as many targets as possible within 3 minutes.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-PUZZLE-JigSaw",
+  "Jigsaw puzzle game to illustrate the use of Gpi.",
+  null
+ ],
+ [
+  "GAME-SDL-STRATEGY-2Pong",
+  "A pong clone. However, there is one visible difference from the regular pong - it is played with two balls instead of one.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-MGL-BOARD-4DTicTacToe",
+  "4D Tic-Tac-Toe - An MGL Test App.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-ADVENTURE-Angband",
+  "Angband is a \"graphical\" dungeon adventure game using textual characters to represent the walls and floors of a dungeon and the inhabitants therein, in the vein of \"rogue\", \"hack\", \"nethack\", and \"moria\".",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-STRATEGY-Battle_Ship",
+  "Battle Ship for OS/2.",
+  null
+ ],
+ [
+  "GAME-EDUCATIONAL-BinarX",
+  "A Console-Based game to learn Binary number systems by playing.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-CARDS-DICE-Bingo2",
+  "Bingo/2 for OS/2 is a 32-bit, multi-threaded, multi-media OS/2 2.x Presentation Manager software program which allows you to play many different types of bingo games on your computer.",
+  null
+ ],
+ [
+  "GAME-OTHERS-Birdman",
+  "A simple game of Shooting down the flying birds. Your objective is stop the birds from getting to the left of the screen.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-EDUCATIONAL-Boggle",
+  "The Boggle computer game is based on the board game of the same name. The game consists of a game board, 16 dice, and a timer. The object of the game is to roll the dice and create as many words as possible using the letters that show up on the die face.",
+  null
+ ],
+ [
+  "GAME-BOARD-Checkers",
+  "Checkers -- Part 4 (Microsoft Systems Journal, 9/90). Includes Source Code  The \"Advanced\" level is currently not working very well. ",
+  null
+ ],
+ [
+  "GAME-CARDS-Cribbage",
+  "Card game ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ADVENTURE-DinKum",
+  "DinKum the Australian adventure text game.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-SPORTS-DiveRace",
+  "A little 3D Car-Driving game utilizin  DIVE, Real-Time soundmixing, Joystick- support and Palette-Management.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-STRATEGY-Elan",
+  "Elan is a portable simulation game written by the author on a Commodore Amiga, made available on Linux and OS/2 thanks to the contributions listed in section \\ref{credits} (p. \\pageref{credits}).",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-BOARD-FIBS",
+  "Tinyfugue Backgammon Server Client",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Gilbert_and_the_Doors",
+  "A 2D Platform game. ",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-BOARD-Gomoku",
+  "Board Game. Try to put 5 pieces in a ron on the board, this may be done in any direction.",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-Gross",
+  "This is a text adventure game. A Classic following the style of the first Zorks adventures.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-CARDS-Compulsive_Gambler",
+  "The Compulsive Gambler's Toolkit are::  Blackjack,  Caribbean Poker,  Caribbean Stud Poker, Multi Poker",
+  null
+ ],
+ [
+  "GAME-PUZZLE-HalfWorm",
+  "A classic game like snake.",
+  null
+ ],
+ [
+  "GAME-PUZZLE-hTetris",
+  "Tetris game clone. ",
+  null
+ ],
+ [
+  "GAME-EDUCATIONAL-Slackware_Hangman",
+  "Hangman is a simple word guessing game that allows a player the chance to guess letters of a hidden word (or the word itself). ",
+  null
+ ],
+ [
+  "GAME-PUZZLE-Jeu_de_Taquin",
+  "A classic game of putting the number on the correct order. It has the source code, so we can learn about it.",
+  null
+ ],
+ [
+  "GAME-PUZZLE-Kaboooom",
+  "A simple game similar to other games like minesweeper",
+  null
+ ],
+ [
+  "GAME-BOARD-LifePM",
+  "The game of life. ",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-PUZZLE-Lines2",
+  "Lines/2 - another clone of well-known game LINES",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-PUZZLE-Lites_Out",
+  "Lites Out is a clone of the Electronic game Lights Out, but with an optional twist to make it harder. ",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-PUZZLE-Lites_Out_CMD",
+  "Command line game Lites Out!",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-ADVENTURE-Losing_Grip",
+  "Losing Your Grip, a Journey in Five Fits. Text adventure games. ",
+  null
+ ],
+ [
+  "GAME-PUZZLE-MCube",
+  "4x4x4 Rubik's Cube Solver",
+  null
+ ],
+ [
+  "GAME-CARDS-Milestone",
+  "Milestone is a card game known by many different names (for instance Milebones, Miles Bournes, etc.).",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-PUZZLE-Mine-2",
+  "Mine/2 is a minesweeper clone. ",
+  null
+ ],
+ [
+  "GAME-PUZZLE-MineSweeper-2",
+  "A Mine Sweeper for OS/2. ",
+  null
+ ],
+ [
+  "GAME-PUZZLE-Mirrors",
+  "Playing this game you must control flying objects and arrange them in a mirrored formation.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-PUZZLE-Music-Memory",
+  "MUSICMEM is a tiny game, where you have to remember tunes of four possible notes.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-EDUCATIONAL-Game_of_Numbers",
+  "The goal of this game is simply to combine six given numbers using +,-,* and / to produce a given result. Each number may only be used once. ",
+  null
+ ],
+ [
+  "GAME-STRATEGY-MasterMind2",
+  "A nice game. You will have to find the correct combination of colors on less that 10 tried. Really addictive.",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-Omega",
+  "\"Omega for OS/2\" is a rogue-like multi-dungeon game which runs on IBM OS/2 platform.",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-OS2Moria",
+  "OS2Moria is a port of the UMoria game for Unix. Moria is an text adventure game based on the famous \u201cLord of the Rings\u201d saga.",
+  null
+ ],
+ [
+  "GAME-BOARD-Othello",
+  "Its simple, plain and strong version for OS/2. Author Peter Wansch.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-PUZZLE-Overload_2",
+  "This game is played player (red stones) against computer (blue stones). Place your stones either on free fields or on your own stones.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-EDUCATIONAL-PM_Equator",
+  "Educational game. You had to discover the right value of the letter and complete the equation.",
+  null
+ ],
+ [
+  "GAME-TOYS-PMLife",
+  "Conway's Game of Life. VPascal source code. ",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-PUZZLE-PM_Maze",
+  "A PM Maze Game. ",
+  null
+ ],
+ [
+  "GAME-PUZZLE-PM_Robots",
+  "A version of the classic UN*X game \"robots\" for  the OS/2 Presentation Manager.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-ACTION-QIX2",
+  "The objective of Qix is to fence off, or claim, a supermajority of the playfield.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ACTION-Quake",
+  "Quake game port to OS/2. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ACTION-QuakeWorld",
+  "QuakeWorld game port to OS/2. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SPORTS-Racer",
+  "A text-based racing car game.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-PUZZLE-Ribble",
+  "Ribble is an advanced hand-eye-coordination tutor. Using only a small green reptile (duct-tape optional), you will find that your ability to dodge rocks and monsters will improve beyond belief.",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-Rogue_jp",
+  "This game is a clone of the original Rogue 5.3 listed on Berkeley UNIX.",
+  null
+ ],
+ [
+  "GAME-QT-BOARD-Same_Game",
+  "Qt implementation of SameGame.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ADVENTURE-SAngband",
+  "SAngband is a \"graphical\" dungeon adventure game using textual characters to represent the walls and floors of a dungeon and the inhabitants therein, in the vein of \"rogue\", \"hack\", \"nethack\", and \"moria\".  There are no character \"classes\" in SAngband; characters become more powerful by using experience to advance \"skills.\"",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-SlashEM",
+  "SLASH'EM (SuperLotsaAddedStuffHack - Extended Magic) is a variant of Nethack. It is a roguelike, single-player role-playing game where the hero must venture through the depths of the Dungeon of Doom to retrieve the Amulet of Yendor.",
+  null
+ ],
+ [
+  "GAME-STRATEGY-SimBlob",
+  "SimBlob started out as a strategy game for OS/2 with simulation of the environment and economy affecting your quest to conquer neighboring towns. The setting is an early (green) Mars, with blobs being the most intelligent life form on the planet.",
+  null
+ ],
+ [
+  "GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban",
+  "An implementation of the popular Sokoban puzzle game. The goal is to push the crates onto the designated squares without getting stuck. Crates can only be pushed forward.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-PUZZLE-STris",
+  "A nice version of Tetris for OS/2.",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-Super_Star_Trek",
+  "Adventure text game. ",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-PUZZLE-Bastisoft_Tetris",
+  "A tetris game clone. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-PUZZLE-Tetris-2",
+  "Tetris/2 a Tetris clone",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-ADVENTURE-Trek",
+  "Text adventure game",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-ACTION-Tunnel_Wars",
+  "TunnelWars is a OS/2 side scrolling, shoot-em-up action game.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-CARDS-TwentyOne",
+  "Blackjack / Twenty one cards game. ",
+  null
+ ],
+ [
+  "GAME-EDUCATIONAL-Type_Fast",
+  "The game consists to type the word while it is falling before it gets to the botton of the screen.",
+  null
+ ],
+ [
+  "GAME-PUZZLE-Tiny_16-bit_Tetris",
+  "Tetris game clone.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-ACTION-The_Ultimate_OS2_Game",
+  "The Ultimate OS2 Game. The program accompanies Timur Tabi's column \"The Ultimate OS/2 Game\", which appears in \"OS/2 Monthly\".  It is a computer representation of the BattleTech and Mechwarrior board games, as produced and distributed by the Fasa Coporation.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-ADVENTURE-Utumno",
+  "Utumno is a single-player roleplaying dungeon adventure.",
+  null
+ ],
+ [
+  "GAME-EDUCATIONAL-WordFootball",
+  "Language game for OS/2 to check words.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-YAPE",
+  "Comodore Emulator?",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-TOYS-Trap",
+  "It is a trap joke message that makes you think your system trapped. ",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-NETWORK-CircleMUD",
+  "CircleMUD is a multi-user dungeon game system (MUD) ",
+  null
+ ],
+ [
+  "GAME-ADVENTURE-UTIL-SpellBookControl",
+  "SPL, a program for handling spells and spellbooks from various fantasy role-playing (FRP) games. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-TOYS-Kaboom",
+  "Kaboom! - an april's fools practical joke.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-ACTION-0verkill",
+  "0verkill game patches",
+  "NOASSERTION"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Atomiks",
+  "Atomiks port to OS/2. Atomiks is a faithful remake of, and a tribute to, Atomix, a classic puzzle game",
+  null
+ ],
+ [
+  "GAME-STRATEGY-OpenDUNE-os2",
+  "DUNE, REINVENTED",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ACTION-hocoslamfy",
+  "Cave flying game similar to Flappy Bird. SDL 1.2, PC or OpenDingux.",
+  "NOASSERTION"
+ ],
+ [
+  "GAME-ACTION-Kuklomenos",
+  "Kuklomenos is an abstract shoot-em-up with minimalistic graphics, short game-length and very challenging at the higher difficulty levels.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-ACTION-Alien_Blaster",
+  "Action game. Your mission is simple: stop the invasion of the aliens and blast them!",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-STRATEGY-RocksnDiamonds",
+  "Rocks'n'Diamonds is a puzzle video game with elements of Boulder Dash, Supaplex, Emerald Mine, Solomon's Key, and Sokoban clone. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-STRATEGY-MirrorMagic",
+  "Open source arcade style game in the tradition of Deflektor (C64) or Mindbender (Amiga).",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-BOARD-PMGNUChess",
+  "A PM version of GNU Chess",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-BOARD-Lopan",
+  "Lopan is a game similar to Mahjong. It is a game when you have to unload all the titles to clean up the board.",
+  null
+ ],
+ [
+  "GAMES-SDL-ACTION-DD2",
+  "Dodgin Diamonds 2D Vertical Scrolling space shooter.",
+  null
+ ],
+ [
+  "GAME-SDL-STRATEGY-Toppler",
+  "",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-ACTION-RockDodger",
+  "Dodge the rocks for as long as possible until you die. Kill greeblies to make the universe safe for non-greeblie life once again.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Alizarin_Tetris",
+  "Alizarin Tetris is a Tetris-like game with a twist for Unix, Win32 and BeOS systems. It includes multi-player support, user-extensible color, shape and sound styles, can use TCP/IP networking and features a few different AI opponents. It was written using the SDL Library. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-STRATEGY-ClassiCube",
+  "Custom Minecraft Classic / ClassiCube client written in C  from scratch (formerly ClassicalSharp in C#)",
+  "NOASSERTION"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Cuyo",
+  "Cuyo, a Tetris-style puzzle game for up to two players.",
+  null
+ ],
+ [
+  "GAME-SDL-STRATEGY-openttd-os2",
+  "",
+  "NOASSERTION"
+ ],
+ [
+  "GAME-SDL-ACTION-Formido",
+  "Formido is one of those games, where you are loaded with some guns and you go shooting different things.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-uHexen2",
+  "Hexen II: Hammer of Thyrion -- A cross-platform port of Hexen II game.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Luola",
+  "Luola is a 2D arcade game where you fly a small V shaped ship in different kinds of levels.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-EDUCATIONAL-Marryampic2",
+  "This is a matching game. You have to remeber the position of the cards and found its match. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-SDLInvaders",
+  "Invaders game created with SDL.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-SDLRoids",
+  "Asteroids game SDL Clone.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-sdlZombies",
+  "\"SdlZombies\" is based on a very old game who run on ZX81 (Sinclair).",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2",
+  "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares",
+  null
+ ],
+ [
+  "GAME-SDL-PUZZLE-Tile-World-2",
+  "A Chip's Challenge clone",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-xrick",
+  "xrick is a clone of Rick Dangerous game. ",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-JumpnBump",
+  "Game. You're a cute little bunny and you have to avoid the other bunnies from stomping on you and at the same time try to stomp as many opponents as possible. ",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-54321",
+  "54321 is five games in four-, three-, or two-dimensions for one player. 54321 takes five classic two-dimensional puzzle games and extends them into three and four dimensions. For more information, see the help within the game.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Dave_Gnukem",
+  "Dave Gnukem is a cross-platform 2D scrolling platform shooter inspired by Duke Nukem 1",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ADVENTURE-Angband_4",
+  "Angband is a classic roguelike dungeon-exploration game. ",
+  null
+ ],
+ [
+  "GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure",
+  "A scrolling, platform-jumping, key-collecting, ancient pyramid exploring game, vaguely in the style of similar games for the Commodore+4. The game is intended to show young people (I'm writing it for my son's birthday) all the cool games they missed.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-ACTION-AirStrike",
+  "A two-player aerial combat game. Fly biplanes, drop bombs, fire cannons, and dogfight against an opponent or an AI over a scrolling landscape \u2014 first player to 5 points wins.",
+  "NOASSERTION"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Amoebax",
+  "Amoebax is a cute and addictive action-puzzle game.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Anagramarama",
+  "A multi-platform, multi-lingual anagram finding game.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Kuklomenos",
+  "An abstract shoot-em-up. Minimalistic graphics, short game-length. ",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-ACTION-KoboDeluxe",
+  "Kobo Deluxe is an enhanced version of Akira Higuchi's game XKobo for Un*x systems with X11.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Snakeme",
+  "Vintage snake game from year 2000",
+  null
+ ],
+ [
+  "GAME-SDL-PUZZLE-2H4U",
+  "An open source game, and a mix between a Tetris-like game and a wall breaker. It requires good reflexes, coordination, and ambidexters should have some advantages.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Berusky",
+  "Advanced sokoban clone with nice graphics",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Amphetamine",
+  "Amphetamine is a cool Jump'n Run game offering some unique visual effects.",
+  null
+ ],
+ [
+  "GAME-SDL-PUZZLE-Biniax-2",
+  "Biniax-2 is a game of logic and reaction. The 3 game modes allow you to play against the time, pure tactical play or challenge with a friend in a multiplayer game. Biniax series are also child-friendly games no kills, no violence, no weapons.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid",
+  "Metal Blob Solid is a 2D platform game, the first in the Blobwars series. You take on the role of a fearless Blob agent, Bob, who's mission is to infiltrate various enemy bases and rescue as many MIAs as possible, while battling many vicious aliens.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-BomberClone",
+  "This is an open source clone of the classic \"Bomber Man\" game.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-EDUCATIONAL-Caph",
+  "It is a sandbox game, based on physics. The game aim is to make contact red object with green object. You can use various objects, solid, wire (rope), and bendable objects. Gravitation will help you.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-ACTION-DonCeferino",
+  "A game similar to the classic Super Pang. Don Ceferino Haza\u00f1a is a gaucho from Argentina who must rescue his cow from the aliens. In the best Super Pang style, in this game the most important thing is the skill of the player.",
+  null
+ ],
+ [
+  "GAME-SDL-PUZZLE-Enigma",
+  "Enigma is a puzzle game inspired by Oxyd on the Atari ST and Rock'n'Roll on the Amiga. The object of the game is to find uncover pairs of identically colored Oxyd stones. Simple? Yes. Easy? Certainly not! Hidden traps, vast mazes, laser beams, and, most of all, countless hairy puzzles usually block your direct way to the Oxyd stones \u2026",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-SDL-STRATEGY-BosWars",
+  "Bos Wars is a futuristic real time strategy game (RTS). In a RTS game, the player has to combat his enemies while developing his war economy.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-TinyTrisPC",
+  "A compact Tetris-style game rendered like a classic 128x64 OLED screen.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-STRATEGY-ZeroPoint",
+  "Zero Point is a simple but addictive video game which involves slowing and stopping a bouncing line or polygon using the arrow keys on the keyboard to change the motion of the line(s). It is simple in concept, but it seems to be quite difficult to actually play.",
+  null
+ ],
+ [
+  "GAME-ACTION-XBill",
+  "The goal is to prevent Bill's legions of clones, referred to as \"micro-Bills\",[3] from installing \"Wingdows\", a virus \"cleverly designed to resemble a popular operating system\" (a parody of Windows), on a variety of computers running other operating systems.",
+  null
+ ],
+ [
+  "GAME-PUZZLE-WarpTris",
+  "Tetris game for OS/2",
+  null
+ ],
+ [
+  "GAME-CASINO-Kniffel",
+  "KNIFFEL (german for \"YAHTZEE\").",
+  null
+ ],
+ [
+  "GAME-CASINO-Lotto",
+  "Lotto is a Lotto Generator.  It allows combinations between 1/1 and 99/99. Program can generate 999 combinations. 5 numbers can be fixed, to appear in every combination. Result can be saved to file.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-Anarch",
+  "A very small public domain 1990s style first person shooter.",
+  "CC0-1.0"
+ ],
+ [
+  "GAME-SDL-ACTION-Sopwith",
+  "The classic 1984 biplane shoot-em-up: fly, bomb and dogfight over a scrolling landscape.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-LBreakoutHD",
+  "A polished breakout game: steer the paddle with mouse or keys, with many level sets, bonuses and a level editor.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-SDL-PUZZLE-LTris",
+  "A falling-blocks puzzle game with several modes, multiplayer on one keyboard and computer opponents.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-Barrage",
+  "An artillery shooting range: hit as many targets as you can in three minutes. Played with the mouse.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-IceBreaker",
+  "Catch penguins on an iceberg by drawing lines that fence them into ever smaller areas. Played with the mouse.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-PUZZLE-GemDropX",
+  "A match-three puzzle: catch falling gems and throw them back to make columns of three or more.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-CircusLinux",
+  "Bounce circus clowns off a teeter-totter to pop rows of balloons; one or two players.",
+  "GPL-2.0-or-later"
+ ]
+]
