@@ -833,5 +833,40 @@
   "GAME-QT-BOARD-Same_Game",
   "Remove groups of balls of one colour: a Qt 6 version of the classic SameGame puzzle.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Gottet",
+  "A falling-blocks game.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Hexalate",
+  "A colour matching puzzle: turn and swap discs until the colours of neighbours agree.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-Peg-E",
+  "Peg solitaire with random boards: jump pegs until only one is left.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Simsu",
+  "A Sudoku game with a puzzle generator.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Connectagram",
+  "A word puzzle: unscramble crossing words.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-CuteMaze",
+  "A maze game seen from above: find all the targets. Needs the qt6-qtsvg package.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Tanglet",
+  "A word finding game on a grid of letters. Needs the zlib package.",
+  "GPL-3.0-or-later"
  ]
 ]

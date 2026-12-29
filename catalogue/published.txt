@@ -16,6 +16,8 @@ blobwars
 bomberclone
 caph
 circuslinux
+connectagram
+cutemaze
 cuyo
 davegnukem
 dd2
@@ -24,8 +26,10 @@ einstein
 formido
 gemdropx
 gilbert
+gottet
 gravitation
 hexahop
+hexalate
 icebreaker
 jumpnbump
 kobodeluxe
@@ -37,6 +41,7 @@ luola
 meritous
 mirrormagic
 passage
+pege
 rili
 rockdodger
 rocksndiamonds
@@ -44,10 +49,12 @@ samegame
 sdlinvaders
 sdlroids
 sdlzombies
+simsu
 snakeme
 sopwith
 syasokoban
 syasokoban2
+tanglet
 tennix
 tinytrispc
 toppler

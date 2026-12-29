@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-29",
+   "title": "Seven Qt 6 games",
+   "text": "New: Connectagram, CuteMaze, Gottet, Hexalate, Peg-E, Simsu and Tanglet by Graeme Gott."
+  },
+  {
+   "date": "2026-12-29",
    "title": "The first Qt game",
    "text": "New: Same Game, ported to Qt 6."
   },

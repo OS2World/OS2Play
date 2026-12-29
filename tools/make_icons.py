@@ -17,6 +17,13 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "gottet": "GAME-QT-PUZZLE-Gottet/icons/hicolor/128x128/apps/gottet.png",
+    "hexalate": "GAME-QT-PUZZLE-Hexalate/icons/hicolor/128x128/apps/hexalate.png",
+    "pege": "GAME-QT-BOARD-Peg-E/icons/hicolor/128x128/apps/peg-e.png",
+    "simsu": "GAME-QT-PUZZLE-Simsu/icons/hicolor/128x128/apps/simsu.png",
+    "connectagram": "GAME-QT-PUZZLE-Connectagram/icons/hicolor/128x128/apps/connectagram.png",
+    "cutemaze": "GAME-QT-PUZZLE-CuteMaze/icons/hicolor/128x128/apps/cutemaze.png",
+    "tanglet": "GAME-QT-PUZZLE-Tanglet/icons/hicolor/128x128/apps/tanglet.png",
     "samegame": "GAME-QT-BOARD-Same_Game/Source/samegame.png",
     "luola": "GAME-SDL-ACTION-Luola/luola.png",
     "zatacka": "GAME-SDL-ACTION-Zatacka/data/icons/zatackax.png",
