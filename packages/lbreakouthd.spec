@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-lbreakouthd
-Version:        1.2.4
+Version:        1.2.4r2
 Release:        3%{?dist}
 Summary:        LBreakoutHD (SDL3 game for OS/2)
 License:        GPL-3.0-or-later
@@ -28,9 +28,9 @@ LBreakoutHD for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/lbreakouthd %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-LBreakoutHD/dist/lbreakouthd-1.2.4-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-LBreakoutHD/dist/lbreakouthd-1.2.4r2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/lbreakouthd-1.2.4/. %{buildroot}%{_prefix}/games/os2/lbreakouthd/
+cp -R stage/lbreakouthd-1.2.4r2/. %{buildroot}%{_prefix}/games/os2/lbreakouthd/
 cat > %{buildroot}%{_datadir}/os2play/games/lbreakouthd.json <<'EOF'
 {"id": "lbreakouthd", "dir": "/@unixroot/usr/games/os2/lbreakouthd", "run": "lbreakouthd.exe"}
 EOF

@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-29",
+   "title": "Safer scores and settings",
+   "text": "2H4U, Anarch, Barrage, Gilbert and the Doors, Kobo Deluxe, LBreakoutHD, LTris, SDLInvaders, Snakeme and Tennix now keep your settings, scores and saves in your own folders, not in the game folder."
+  },
+  {
+   "date": "2026-12-29",
    "title": "Four more Qt games",
    "text": "New: ColorCode, iQPuzzle, OpenPref and QCheckers."
   },

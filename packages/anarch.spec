@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-anarch
-Version:        1.1d
+Version:        1.1dr2
 Release:        3%{?dist}
 Summary:        Anarch (SDL3 game for OS/2)
 License:        CC0-1.0
@@ -24,9 +24,9 @@ Anarch for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/anarch %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Anarch/dist/anarch-1.1d-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Anarch/dist/anarch-1.1dr2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/anarch-1.1d/. %{buildroot}%{_prefix}/games/os2/anarch/
+cp -R stage/anarch-1.1dr2/. %{buildroot}%{_prefix}/games/os2/anarch/
 cat > %{buildroot}%{_datadir}/os2play/games/anarch.json <<'EOF'
 {"id": "anarch", "dir": "/@unixroot/usr/games/os2/anarch", "run": "anarch.exe"}
 EOF

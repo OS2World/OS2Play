@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-tennix
-Version:        1.3.4
+Version:        1.3.4r2
 Release:        3%{?dist}
 Summary:        Tennix (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
@@ -28,9 +28,9 @@ Tennix for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/tennix %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Tennix/dist/tennix-1.3.4-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Tennix/dist/tennix-1.3.4r2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/tennix-1.3.4/. %{buildroot}%{_prefix}/games/os2/tennix/
+cp -R stage/tennix-1.3.4r2/. %{buildroot}%{_prefix}/games/os2/tennix/
 cat > %{buildroot}%{_datadir}/os2play/games/tennix.json <<'EOF'
 {"id": "tennix", "dir": "/@unixroot/usr/games/os2/tennix", "run": "tennix.exe"}
 EOF

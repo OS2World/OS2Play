@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-ltris
-Version:        2.0.4
+Version:        2.0.4r2
 Release:        3%{?dist}
 Summary:        LTris (SDL3 game for OS/2)
 License:        GPL-3.0-or-later
@@ -28,9 +28,9 @@ LTris for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/ltris %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-LTris/dist/ltris-2.0.4-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-PUZZLE-LTris/dist/ltris-2.0.4r2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/ltris-2.0.4/. %{buildroot}%{_prefix}/games/os2/ltris/
+cp -R stage/ltris-2.0.4r2/. %{buildroot}%{_prefix}/games/os2/ltris/
 cat > %{buildroot}%{_datadir}/os2play/games/ltris.json <<'EOF'
 {"id": "ltris", "dir": "/@unixroot/usr/games/os2/ltris", "run": "ltris.exe"}
 EOF

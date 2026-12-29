@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-barrage
-Version:        1.0.8
+Version:        1.0.8r2
 Release:        3%{?dist}
 Summary:        Barrage (SDL3 game for OS/2)
 License:        GPL-2.0-or-later
@@ -25,9 +25,9 @@ Barrage for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/barrage %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Barrage/dist/barrage-1.0.8-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Barrage/dist/barrage-1.0.8r2-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/barrage-1.0.8/. %{buildroot}%{_prefix}/games/os2/barrage/
+cp -R stage/barrage-1.0.8r2/. %{buildroot}%{_prefix}/games/os2/barrage/
 cat > %{buildroot}%{_datadir}/os2play/games/barrage.json <<'EOF'
 {"id": "barrage", "dir": "/@unixroot/usr/games/os2/barrage", "run": "barrage.exe"}
 EOF
