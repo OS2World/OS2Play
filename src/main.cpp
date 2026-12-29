@@ -1,8 +1,9 @@
 // OS2Play - game library for ArcaOS on top of rpm and yum.
 // usage: os2play [--catalogue file] [--tab games|news|about] [--shot file.png]
 #include <QtWidgets>
+#include <functional>
 
-#define OS2PLAY_VERSION "0.3"
+#define OS2PLAY_VERSION "0.4"
 
 struct Game {
     QString id, title, category, package, version, description, license, homepage;
@@ -169,6 +170,12 @@ public:
         connect(install, &QPushButton::clicked, this, [this] { yum("install"); });
         connect(remove, &QPushButton::clicked, this, [this] { yum("remove"); });
         connect(refresh, &QPushButton::clicked, this, [this] { run({"-y", "--setopt=metadata_expire=0", "update", "os2play-catalogue"}); });
+        connect(check, &QPushButton::clicked, this, [this] { checkVersion(); });
+        connect(upgrade, &QPushButton::clicked, this, [this] { upgradeSelf(); });
+        connect(tabs, &QTabWidget::currentChanged, this, [this](int tab) {
+            if (tab == 2 && !checked)       // look once, the first time About is opened
+                checkVersion();
+        });
         connect(showLog, &QToolButton::toggled, this, [this](bool on) {
             log->setVisible(on);
             showLog->setText(on ? "Hide messages" : "Show messages");
@@ -297,11 +304,25 @@ private:
         text->setAlignment(Qt::AlignCenter);
         text->setOpenExternalLinks(true);
         text->setTextInteractionFlags(Qt::TextBrowserInteraction);
+        newer = new QLabel;
+        newer->setAlignment(Qt::AlignCenter);
+        newer->setWordWrap(true);
+        check = new QPushButton("&Check for a new version");
+        upgrade = new QPushButton;
+        upgrade->setObjectName("play");
+        upgrade->hide();
+        auto *buttons = new QHBoxLayout;
+        buttons->addStretch(1);
+        buttons->addWidget(check);
+        buttons->addWidget(upgrade);
+        buttons->addStretch(1);
         auto *page = new QWidget;
         auto *all = new QVBoxLayout(page);
         all->addStretch(1);
         all->addWidget(mark);
         all->addWidget(text);
+        all->addWidget(newer);
+        all->addLayout(buttons);
         all->addStretch(2);
         return page;
     }
@@ -397,6 +418,108 @@ private:
         install->setEnabled(g && !busy);
         install->setText(g && !g->installed.isEmpty() ? "Check for update (&I)" : "&Install");
         remove->setEnabled(g && !g->installed.isEmpty() && !busy);
+        showVersion();
+    }
+
+    // The buttons and the line under the About text.
+    void showVersion()
+    {
+        const QVersionNumber running = QVersionNumber::fromString(OS2PLAY_VERSION);
+        const bool restart = QVersionNumber::fromString(installedSelf) > running;
+        const bool update = !restart && QVersionNumber::fromString(available) > running;
+        if (restart)
+            newer->setText("Version " + installedSelf + " is installed. Restart OS2Play to use it.");
+        else if (update)
+            newer->setText("Version " + available + " is available.");
+        else
+            newer->setText(checkResult);
+        upgrade->setText(restart ? "&Restart now" : "&Update and restart");
+        upgrade->setVisible(restart || update);
+        upgrade->setEnabled(!busy);
+        check->setEnabled(!busy);
+    }
+
+    void checkVersion()
+    {
+        if (busy) {
+            checkResult = "yum is busy. Check again when it has finished.";
+            showVersion();
+            return;
+        }
+        checked = true;
+        checkResult = "Looking for a new version...";
+        available.clear();
+        // Only what yum lists counts: its exit code does not always get through, and a
+        // failed run may list nothing.
+        run({"--setopt=metadata_expire=0", "list", "os2play"}, [this](int code, const QString &output) {
+            QVersionNumber best;
+            const QStringList lines = output.split('\n');
+            for (const QString &line : lines) {
+                const QStringList f = line.simplified().split(' ');
+                if (f.size() >= 2 && f[0].startsWith("os2play.")) {
+                    const QVersionNumber v = QVersionNumber::fromString(f[1].section('-', 0, 0));
+                    if (v > best) {
+                        best = v;
+                        available = v.toString();
+                    }
+                }
+            }
+            if (best.isNull()) {
+                checkResult = "Could not check. See the messages on the Games tab.";
+                message(QString("yum failed (%1)").arg(code));
+            } else {
+                checkResult = "You have the newest version.";
+            }
+        }, false);
+    }
+
+    static bool newerThanRunning(const QString &version)
+    {
+        return QVersionNumber::fromString(version) > QVersionNumber::fromString(OS2PLAY_VERSION);
+    }
+
+    static QString installedVersion()
+    {
+        QProcess rpm;
+        rpm.start(tool("rpm"), {"-q", "--qf", "%{VERSION}", "os2play"});
+        rpm.waitForFinished(60000);
+        return QString::fromLocal8Bit(rpm.readAllStandardOutput()).trimmed();
+    }
+
+    void upgradeSelf()
+    {
+        if (newerThanRunning(installedSelf)) {
+            restartSelf();
+            return;
+        }
+        checkResult = "Updating...";
+        available.clear();
+        run({"-y", "--setopt=metadata_expire=0", "update", "os2play", "os2play-catalogue"},
+            [this](int code, const QString &) {
+                if (newerThanRunning(installedVersion())) {
+                    restartSelf();
+                } else {
+                    checkResult = "The update failed. See the messages on the Games tab.";
+                    message(QString("yum failed (%1)").arg(code));
+                }
+            });
+    }
+
+    // OS/2 would hand a new process the program still in memory, so a shell waits until this
+    // one has gone, then starts it in a session of its own and ends.
+    void restartSelf()
+    {
+        const QString program = QDir::toNativeSeparators(QCoreApplication::applicationFilePath());
+        const QString script = "while kill -0 $1 2>/dev/null; do sleep 1; done; sleep 2; "
+                               "\"${COMSPEC:-cmd.exe}\" /c start \"$2\" --tab about";
+        if (QProcess::startDetached(tool("sh"), {"-c", script, "sh",
+                                    QString::number(QCoreApplication::applicationPid()), program})) {
+            quitting = true;
+            qApp->quit();
+        } else {
+            checkResult = "Please close OS2Play and start it again.";
+            showVersion();
+        }
     }
 
     void refreshInstalled()
@@ -412,6 +535,7 @@ private:
             }
             for (Game &g : games)
                 g.installed = have.value(g.package);
+            installedSelf = have.value("os2play").section('-', 0, 0);
             fill();
             for (const Game &g : games)
                 if (g.id == expect) {
@@ -425,7 +549,7 @@ private:
         connect(rpm, &QProcess::errorOccurred, this, [this, rpm] {
             message("rpm: " + rpm->errorString());
         });
-        rpm->start(tool("rpm"), {"-qa", "--qf", "%{NAME} %{VERSION}-%{RELEASE}\\n", "os2game-*"});
+        rpm->start(tool("rpm"), {"-qa", "--qf", "%{NAME} %{VERSION}-%{RELEASE}\\n", "os2*"});
     }
 
     void yum(const QString &action)
@@ -439,27 +563,37 @@ private:
         run({"-y", verb, g->package});
     }
 
-    void run(const QStringList &arguments)
+    using Result = std::function<void(int code, const QString &output)>;
+
+    void run(const QStringList &arguments, const Result &after = Result(), bool showMessages = true)
     {
         if (busy)
             return;
         busy = new QProcess(this);
         busy->setProcessChannelMode(QProcess::MergedChannels);
+        output.clear();
         connect(busy, &QProcess::readyReadStandardOutput, this, [this] {
-            message(QString::fromLocal8Bit(busy->readAllStandardOutput()).trimmed());
+            const QString text = QString::fromLocal8Bit(busy->readAllStandardOutput());
+            output += text;
+            message(text.trimmed());
         });
-        connect(busy, &QProcess::finished, this, [this](int code) {
-            if (code)
+        connect(busy, &QProcess::finished, this, [this, after](int code) {
+            output += QString::fromLocal8Bit(busy->readAllStandardOutput());
+            if (after)
+                after(code, output);
+            else if (code)
                 message(QString("yum failed (%1)").arg(code));
             done();
         });
         connect(busy, &QProcess::errorOccurred, this, [this](QProcess::ProcessError e) {
             if (e == QProcess::FailedToStart) {
                 message("yum: " + busy->errorString());
+                checkResult = "Could not run yum.";
                 done();
             }
         });
-        showLog->setChecked(true);          // yum takes a while: let people watch it
+        if (showMessages)
+            showLog->setChecked(true);      // yum takes a while: let people watch it
         message("> yum " + arguments.join(' '));
         busy->start(tool("yum"), arguments);
         show_();
@@ -469,6 +603,8 @@ private:
     {
         busy->deleteLater();
         busy = nullptr;
+        if (quitting)           // nothing new to show, and it would delay the restart
+            return;
         reload();               // the catalogue package may have changed
         fill();
         refreshInstalled();
@@ -506,6 +642,11 @@ private:
     QString file, folder;
     QString expect;                 // id of the game yum is working on
     bool expectInstalled = false;
+    QString output;                 // what the running yum has printed
+    QString installedSelf, available, checkResult;
+    bool checked = false, quitting = false;
+    QLabel *newer;
+    QPushButton *check, *upgrade;
     QProcess *busy = nullptr;
     QTabWidget *tabs;
     QTextBrowser *news;

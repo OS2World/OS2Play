@@ -13,6 +13,25 @@ Tried on ArcaOS 5.1.1 in a virtual machine only.
 Then start `os2play.exe` (it is in `\usr\bin`). Installing and removing games needs a normal
 desktop session.
 
+## Update
+
+**From OS2Play 0.4 on:** open the **About** tab. It says when a newer version exists; press
+**Update and restart**.
+
+**From OS2Play 0.2 or 0.3:** press **New games?** on the Games tab, wait until it finishes, then
+close OS2Play and start it again. From a command prompt the same is:
+
+    yum --setopt=metadata_expire=0 update os2play os2play-catalogue
+
+**The games** are updated separately: **Check for update** on a game, or all of them at once, with
+OS2Play closed:
+
+    yum update os2game-*
+
+High scores, settings and saved games are kept (see below). If `yum` reports a conflict over SDL3,
+the likely cause is an older `SDL3-devel`: the OS2Play repository only has the runtime library, so
+update or remove `SDL3-devel` first.
+
 ## The window
 
 Three tabs: **Games** (a square with an icon for each game, a tick when it is installed),

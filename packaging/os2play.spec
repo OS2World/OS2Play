@@ -1,5 +1,5 @@
 Name:           os2play
-Version:        0.3
+Version:        0.4
 Release:        1%{?dist}
 Summary:        Game library for ArcaOS on top of rpm and yum
 License:        BSD-3-Clause
