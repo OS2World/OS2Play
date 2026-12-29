@@ -96,7 +96,7 @@
    "title": "Anarch",
    "category": "Action",
    "package": "os2game-anarch",
-   "version": "1.1dr2",
+   "version": "1.1dr3",
    "description": "A very small public domain 1990s style first person shooter.",
    "license": "CC0-1.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Anarch"
