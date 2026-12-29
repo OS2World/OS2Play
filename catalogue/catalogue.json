@@ -222,6 +222,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-DonCeferino"
   },
   {
+   "id": "einstein",
+   "title": "Einstein",
+   "category": "Puzzle",
+   "package": "os2game-einstein",
+   "version": "2.0",
+   "description": "A logic puzzle after the riddle attributed to Einstein: work out where each symbol goes from the clues. Played with the mouse. Needs the zlib package (z.dll).",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Einstein"
+  },
+  {
    "id": "formido",
    "title": "Formido",
    "category": "Action",
@@ -250,6 +260,26 @@
    "description": "A 2D Platform game. ",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Gilbert_and_the_Doors"
+  },
+  {
+   "id": "gravitation",
+   "title": "Gravitation",
+   "category": "Other",
+   "package": "os2game-gravitation",
+   "version": "3",
+   "description": "A short game about inspiration, work and family, by Jason Rohrer.",
+   "license": "Public domain",
+   "homepage": "https://github.com/OS2World/GAME-SDL-OTHER-Gravitation"
+  },
+  {
+   "id": "hexahop",
+   "title": "Hex-a-Hop",
+   "category": "Puzzle",
+   "package": "os2game-hexahop",
+   "version": "1.1.0",
+   "description": "A puzzle game on hexagonal tiles: jump so as to break all the green ones without stranding yourself.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Hex-a-Hop"
   },
   {
    "id": "icebreaker",
@@ -340,6 +370,26 @@
    "description": "Open source arcade style game in the tradition of Deflektor (C64) or Mindbender (Amiga).",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-MirrorMagic"
+  },
+  {
+   "id": "passage",
+   "title": "Passage",
+   "category": "Other",
+   "package": "os2game-passage",
+   "version": "4",
+   "description": "A very short game about a life, by Jason Rohrer.",
+   "license": "Public domain",
+   "homepage": "https://github.com/OS2World/GAME-SDL-OTHER-Passage"
+  },
+  {
+   "id": "rili",
+   "title": "Ri-li",
+   "category": "Puzzle",
+   "package": "os2game-rili",
+   "version": "3.1.6",
+   "description": "Drive a wooden toy train around the track and collect all the wagons.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Ri-li"
   },
   {
    "id": "rockdodger",
@@ -480,6 +530,16 @@
    "description": "Comodore Emulator?",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-YAPE"
+  },
+  {
+   "id": "zatacka",
+   "title": "Zatacka",
+   "category": "Action",
+   "package": "os2game-zatacka",
+   "version": "1.1.0",
+   "description": "Steer your growing line and do not crash: a multiplayer game on one keyboard, with weapons.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Zatacka"
   }
  ]
 }

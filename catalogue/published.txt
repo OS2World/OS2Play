@@ -20,9 +20,12 @@ cuyo
 davegnukem
 dd2
 donceferino
+einstein
 formido
 gemdropx
 gilbert
+gravitation
+hexahop
 icebreaker
 jumpnbump
 kobodeluxe
@@ -32,6 +35,8 @@ lopan
 ltris
 meritous
 mirrormagic
+passage
+rili
 rockdodger
 rocksndiamonds
 sdlinvaders
@@ -46,3 +51,4 @@ tinytrispc
 toppler
 xrick
 yape
+zatacka

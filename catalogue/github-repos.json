@@ -798,5 +798,35 @@
   "GAME-SDL-ACTION-Dave_Gnukem",
   "A retro 2D platform shooter in the style of the first Duke Nukem.",
   "MIT (data: MIT or GPL)"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Ri-li",
+  "Drive a wooden toy train around the track and collect all the wagons.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Hex-a-Hop",
+  "A puzzle game on hexagonal tiles: jump so as to break all the green ones without stranding yourself.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-Zatacka",
+  "Steer your growing line and do not crash: a multiplayer game on one keyboard, with weapons.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Einstein",
+  "A logic puzzle after the riddle attributed to Einstein: work out where each symbol goes from the clues. Played with the mouse. Needs the zlib package (z.dll).",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-OTHER-Passage",
+  "A very short game about a life, by Jason Rohrer.",
+  "Public domain"
+ ],
+ [
+  "GAME-SDL-OTHER-Gravitation",
+  "A short game about inspiration, work and family, by Jason Rohrer.",
+  "Public domain"
  ]
 ]

@@ -40,7 +40,7 @@ between full screen and window with Alt+Enter.
 
 ## Games
 
-2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, Cuyo, Dave Gnukem, DD2, DonCeferino, Formido, GemDropX, Gilbert and the Doors, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Meritous, MirrorMagic, RockDodger, RocksnDiamonds, SDLInvaders, SDLRoids, sdlZombies, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tennix, TinyTrisPC, Toppler, xrick, YAPE.
+2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, Cuyo, Dave Gnukem, DD2, DonCeferino, Einstein, Formido, GemDropX, Gilbert and the Doors, Gravitation, Hex-a-Hop, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Meritous, MirrorMagic, Passage, Ri-li, RockDodger, RocksnDiamonds, SDLInvaders, SDLRoids, sdlZombies, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tennix, TinyTrisPC, Toppler, xrick, YAPE, Zatacka X.
 
 They are the SDL3 ports of [OS2World](https://github.com/OS2World?q=GAME-SDL). Each keeps its own
 licence; its source is in the repository the launcher shows for it. Each has been started once
