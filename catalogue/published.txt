@@ -17,6 +17,7 @@ bomberclone
 caph
 circuslinux
 cuyo
+davegnukem
 dd2
 donceferino
 formido
@@ -29,6 +30,7 @@ kuklomenos
 lbreakouthd
 lopan
 ltris
+meritous
 mirrormagic
 rockdodger
 rocksndiamonds
@@ -39,6 +41,7 @@ snakeme
 sopwith
 syasokoban
 syasokoban2
+tennix
 tinytrispc
 toppler
 xrick

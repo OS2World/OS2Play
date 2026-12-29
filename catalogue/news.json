@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-28",
+   "title": "Three more games",
+   "text": "New: Dave Gnukem, Meritous and Tennix."
+  },
+  {
+   "date": "2026-12-28",
    "title": "Eight more games, and OS2Play 0.4",
    "text": "New: Anarch, Barrage, Circus Linux!, Gem Drop X, IceBreaker, LBreakoutHD, LTris and SDL Sopwith.\nThe About tab now says when a newer OS2Play exists and updates it for you."
   },

@@ -625,11 +625,6 @@
   null
  ],
  [
-  "GAME-SDL-ACTION-Dave_Gnukem",
-  "Dave Gnukem is a cross-platform 2D scrolling platform shooter inspired by Duke Nukem 1",
-  "GPL-2.0"
- ],
- [
   "GAME-ADVENTURE-Angband_4",
   "Angband is a classic roguelike dungeon-exploration game. ",
   null
@@ -787,6 +782,21 @@
  [
   "GAME-SDL-ACTION-CircusLinux",
   "Bounce circus clowns off a teeter-totter to pop rows of balloons; one or two players.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ADVENTURE-Meritous",
+  "An action-adventure dungeon crawl: explore thousands of rooms and fight monsters with a charged energy circuit.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-Dave_Gnukem",
+  "A retro 2D platform shooter in the style of the first Duke Nukem.",
+  "MIT (data: MIT or GPL)"
+ ],
+ [
+  "GAME-SDL-ACTION-Tennix",
+  "A simple 2D tennis game for one or two players, against the computer or on one keyboard.",
   "GPL-2.0-or-later"
  ]
 ]

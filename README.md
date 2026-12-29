@@ -40,7 +40,7 @@ between full screen and window with Alt+Enter.
 
 ## Games
 
-2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, Cuyo, DD2, DonCeferino, Formido, GemDropX, Gilbert and the Doors, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, MirrorMagic, RockDodger, RocksnDiamonds, SDLInvaders, SDLRoids, sdlZombies, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, TinyTrisPC, Toppler, xrick, YAPE.
+2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, Cuyo, Dave Gnukem, DD2, DonCeferino, Formido, GemDropX, Gilbert and the Doors, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Meritous, MirrorMagic, RockDodger, RocksnDiamonds, SDLInvaders, SDLRoids, sdlZombies, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tennix, TinyTrisPC, Toppler, xrick, YAPE.
 
 They are the SDL3 ports of [OS2World](https://github.com/OS2World?q=GAME-SDL). Each keeps its own
 licence; its source is in the repository the launcher shows for it. Each has been started once
@@ -75,6 +75,10 @@ changed files as `.rpmsave`.
   Run it without `TZ` set: a wrong index timestamp makes `yum` reject the new index as older.
 
 Paths in the scripts assume the folder is `D:\Projects\Qt\OS2Play`.
+
+## Game standards
+
+A proposal for what the games should have in common: [GAME-STANDARDS.md](GAME-STANDARDS.md).
 
 ## Licence
 
