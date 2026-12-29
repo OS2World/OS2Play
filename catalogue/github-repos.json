@@ -790,13 +790,13 @@
   "GPL-3.0-or-later"
  ],
  [
-  "GAME-SDL-ACTION-Dave_Gnukem",
-  "A retro 2D platform shooter in the style of the first Duke Nukem.",
-  "MIT (data: MIT or GPL)"
- ],
- [
   "GAME-SDL-ACTION-Tennix",
   "A simple 2D tennis game for one or two players, against the computer or on one keyboard.",
   "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-Dave_Gnukem",
+  "A retro 2D platform shooter in the style of the first Duke Nukem.",
+  "MIT (data: MIT or GPL)"
  ]
 ]

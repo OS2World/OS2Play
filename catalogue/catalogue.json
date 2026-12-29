@@ -196,7 +196,7 @@
    "title": "Dave Gnukem",
    "category": "Action",
    "package": "os2game-davegnukem",
-   "version": "1.0.3r3",
+   "version": "1.0.3r4",
    "description": "A retro 2D platform shooter in the style of the first Duke Nukem.",
    "license": "MIT (data: MIT or GPL)",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Dave_Gnukem"

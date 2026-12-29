@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-davegnukem
-Version:        1.0.3r3
+Version:        1.0.3r4
 Release:        3%{?dist}
 Summary:        Dave Gnukem (SDL3 game for OS/2)
 License:        MIT (data: MIT or GPL)
@@ -27,9 +27,9 @@ Dave Gnukem for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/davegnukem %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Dave_Gnukem/dist/davegnukem-1.0.3r3-os2-sdl3.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-SDL-ACTION-Dave_Gnukem/dist/davegnukem-1.0.3r4-os2-sdl3.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/davegnukem-1.0.3r3/. %{buildroot}%{_prefix}/games/os2/davegnukem/
+cp -R stage/davegnukem-1.0.3r4/. %{buildroot}%{_prefix}/games/os2/davegnukem/
 cat > %{buildroot}%{_datadir}/os2play/games/davegnukem.json <<'EOF'
 {"id": "davegnukem", "dir": "/@unixroot/usr/games/os2/davegnukem", "run": "davegnukem.exe"}
 EOF
