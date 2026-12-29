@@ -16,6 +16,7 @@ blobwars
 bomberclone
 caph
 circuslinux
+colorcode
 connectagram
 cutemaze
 cuyo
@@ -31,6 +32,7 @@ gravitation
 hexahop
 hexalate
 icebreaker
+iqpuzzle
 jumpnbump
 kobodeluxe
 kuklomenos
@@ -40,8 +42,10 @@ ltris
 luola
 meritous
 mirrormagic
+openpref
 passage
 pege
+qcheckers
 rili
 rockdodger
 rocksndiamonds

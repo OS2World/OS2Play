@@ -182,6 +182,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-CircusLinux"
   },
   {
+   "id": "colorcode",
+   "title": "ColorCode",
+   "category": "Puzzle",
+   "package": "os2game-colorcode",
+   "version": "0.8.7r1",
+   "description": "Guess the hidden row of colours, like Mastermind.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-ColorCode"
+  },
+  {
    "id": "connectagram",
    "title": "Connectagram",
    "category": "Puzzle",
@@ -332,6 +342,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-IceBreaker"
   },
   {
+   "id": "iqpuzzle",
+   "title": "iQPuzzle",
+   "category": "Puzzle",
+   "package": "os2game-iqpuzzle",
+   "version": "1.5.1r1",
+   "description": "A pentomino puzzle: fit all the pieces onto the board.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-iQPuzzle"
+  },
+  {
    "id": "jumpnbump",
    "title": "JumpnBump",
    "category": "Action",
@@ -422,6 +442,16 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-MirrorMagic"
   },
   {
+   "id": "openpref",
+   "title": "OpenPref",
+   "category": "Cards",
+   "package": "os2game-openpref",
+   "version": "0.1.3r1",
+   "description": "The card game Preferans against two computer players.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-OpenPref"
+  },
+  {
    "id": "passage",
    "title": "Passage",
    "category": "Other",
@@ -440,6 +470,16 @@
    "description": "Peg solitaire with random boards: jump pegs until only one is left.",
    "license": "GPL-3.0-or-later",
    "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Peg-E"
+  },
+  {
+   "id": "qcheckers",
+   "title": "QCheckers",
+   "category": "Board",
+   "package": "os2game-qcheckers",
+   "version": "0.9.0r1",
+   "description": "Checkers (draughts) against the computer or another player.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-QCheckers"
   },
   {
    "id": "rili",

@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-29",
+   "title": "Four more Qt games",
+   "text": "New: ColorCode, iQPuzzle, OpenPref and QCheckers."
+  },
+  {
+   "date": "2026-12-29",
    "title": "Seven Qt 6 games",
    "text": "New: Connectagram, CuteMaze, Gottet, Hexalate, Peg-E, Simsu and Tanglet by Graeme Gott."
   },

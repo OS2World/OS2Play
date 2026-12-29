@@ -868,5 +868,25 @@
   "GAME-QT-PUZZLE-Tanglet",
   "A word finding game on a grid of letters. Needs the zlib package.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-iQPuzzle",
+  "A pentomino puzzle: fit all the pieces onto the board.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-ColorCode",
+  "Guess the hidden row of colours, like Mastermind.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-QCheckers",
+  "Checkers (draughts) against the computer or another player.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-CARDS-OpenPref",
+  "The card game Preferans against two computer players.",
+  "GPL-3.0-or-later"
  ]
 ]
