@@ -903,5 +903,15 @@
   "GAME-QT-PUZZLE-Tubularix",
   "A falling-blocks game seen from above, down a tube.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-Peg-Solitaire",
+  "The classic peg solitaire board puzzle with hundreds of boards and their solutions.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Glpeces",
+  "Tangram and similar puzzles with thousands of figures to build.",
+  "GPL-2.0-or-later"
  ]
 ]

@@ -198,6 +198,11 @@ assert len(ids) == len(set(ids)), "duplicate ids"
 # declared in its repository and has been started from its package.
 published = open(os.path.join(ROOT, "catalogue", "published.txt")).read().split()
 offered = [g for g in games if g["id"] in published]
+# catalogue/controls.json: {id: [[keys, what they do], ...]}, read from each game's own source or help.
+controls = json.load(open(os.path.join(ROOT, "catalogue", "controls.json"), encoding="utf-8"))
+for g in offered:
+    if g["id"] in controls:
+        g["controls"] = controls[g["id"]]
 assert len(offered) == len(published) and all(g["license"] != "not declared" for g in offered)
 with open(os.path.join(ROOT, "catalogue", "catalogue.json"), "w", newline="\n", encoding="utf-8") as f:
     json.dump({"format": 1, "games": sorted(offered, key=lambda g: g["title"].lower())}, f, indent=1)

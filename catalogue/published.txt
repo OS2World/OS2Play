@@ -27,6 +27,7 @@ einstein
 formido
 gemdropx
 gilbert
+glpeces
 gottet
 gravitation
 hexahop
@@ -46,6 +47,7 @@ mirrormagic
 openpref
 passage
 pege
+pegsolitaire
 qcheckers
 qnetwalk
 rili

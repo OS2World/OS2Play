@@ -18,6 +18,8 @@ SIZE = 128
 
 OWN = {
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
+    "pegsolitaire": "GAME-QT-BOARD-Peg-Solitaire/images/peg-solitaire.png",
+    "glpeces": "GAME-QT-PUZZLE-Glpeces/glpeces.xpm",
     "iqpuzzle": "GAME-QT-PUZZLE-iQPuzzle/icons/hicolor/128x128/apps/page.codeberg.elth0r0.iqpuzzle.png",
     "gottet": "GAME-QT-PUZZLE-Gottet/icons/hicolor/128x128/apps/gottet.png",
     "hexalate": "GAME-QT-PUZZLE-Hexalate/icons/hicolor/128x128/apps/hexalate.png",
