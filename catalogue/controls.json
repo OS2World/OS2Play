@@ -53,5 +53,13 @@
  "minefield": [["Left / right click", "Uncover / flag"]],
  "qball": [["Left / Right or mouse", "Move the bat"], ["Esc", "Back to the menu"]],
  "multilotek": [["Mouse", "Choose numbers and draw"]],
- "gameoflife": [["Mouse", "Set and clear cells"]]
+ "gameoflife": [["Mouse", "Set and clear cells"]],
+ "blubbels": [["Mouse", "Click a group of bubbles"]],
+ "npuzzle": [["Mouse", "Move the pieces"]],
+ "suqoku": [["1 - 9 or mouse", "Enter a number"]],
+ "nemnem": [["Mouse", "Roll and keep dice"]],
+ "qsolocards": [["Mouse", "Move the cards"]],
+ "qeodart": [["Mouse", "Click the place on the map"]],
+ "qtwister": [["Mouse", "Press Twist!"]],
+ "qtmind": [["Mouse", "Place the pegs"]]
 }

@@ -943,5 +943,45 @@
   "GAME-QT-PUZZLE-Glpeces",
   "Tangram and similar puzzles with thousands of figures to build.",
   "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Blubbels",
+  "Remove groups of bubbles of the same colour. No sound in this build.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-nPuzzle",
+  "A sliding picture puzzle and jigsaw that uses your own pictures.",
+  "BSD-3-Clause"
+ ],
+ [
+  "GAME-QT-PUZZLE-Suqoku",
+  "A Sudoku game with a puzzle generator.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-DICE-Nem-Nem",
+  "A dice game like Yahtzee against the computer. In French and English; no sound in this build.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-CARDS-QSoloCards",
+  "A collection of solitaire card games: Spider, FreeCell, Klondike, Yukon and more.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-EDUCATIONAL-QeoDart",
+  "A geography game: find places on the map.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-qTwister",
+  "The spinner for a game of Twister. No sound in this build.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-PUZZLE-QtMind",
+  "Mastermind with a built-in solver. No sound in this build.",
+  "GPL-3.0-or-later"
  ]
 ]

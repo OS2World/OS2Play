@@ -117,6 +117,9 @@ for folder in folders:
     extra = sorted(needed - bundled - SYSTEM_DLLS - set(dlls) - {"gcc1.dll", "libcn0.dll"})
     release = 3     # 3: data files are kept when an update finds them changed
     dlls = sorted({QT_PACKAGES.get(d, d) if qt else d for d in set(dlls) | set(extra)})
+    # qTwister draws SVG pictures through the Qt image plugin, which no import shows
+    if gid == "qtwister":
+        dlls = sorted(set(dlls) | {"qt6-qtsvg"})
 
     # "airstrike-1.0p6r2-os2-sdl3.zip", "2pong-1.0.1a-r2-sdl3-os2.zip"
     version = re.sub(r"-(os2|sdl3).*$", "", top)

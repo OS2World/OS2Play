@@ -18,6 +18,12 @@ SIZE = 128
 
 OWN = {
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
+    "blubbels": "GAME-QT-PUZZLE-Blubbels/icons/logo100x100.png",
+    "npuzzle": "GAME-QT-PUZZLE-nPuzzle/sourceCode/client/icon.ico",
+    "suqoku": "GAME-QT-PUZZLE-Suqoku/icon.ico",
+    "qsolocards": "GAME-QT-CARDS-QSoloCards/images/sol128x128.png",
+    "qtwister": "GAME-QT-BOARD-qTwister/icons/qtwister_logo_256.png",
+    "qtmind": "GAME-QT-PUZZLE-QtMind/android/res/drawable-hdpi/icon.png",
     "bloqus": "GAME-QT-PUZZLE-Bloqus/images/bloqus_icon_64.png",
     "cutegomoku": "GAME-QT-BOARD-CuteGomoku/gomokub.png",
     "minefield": "GAME-QT-PUZZLE-Minefield/icon.ico",

@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-30",
+   "title": "Eight more Qt games",
+   "text": "New: Blubbels, N-puzzle, Nem-Nem, QeoDart, QSoloCards, qtmind, qTwister and Suqoku."
+  },
+  {
+   "date": "2026-12-30",
    "title": "Six more Qt games",
    "text": "New: Bloqus, CuteGomoku, Game of Life, Minefield, Multilotek and QBall."
   },

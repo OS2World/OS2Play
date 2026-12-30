@@ -388,6 +388,22 @@
    ]
   },
   {
+   "id": "blubbels",
+   "title": "Blubbels",
+   "category": "Puzzle",
+   "package": "os2game-blubbels",
+   "version": "1.0r1",
+   "description": "Remove groups of bubbles of the same colour. No sound in this build.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Blubbels",
+   "controls": [
+    [
+     "Mouse",
+     "Click a group of bubbles"
+    ]
+   ]
+  },
+  {
    "id": "bomberclone",
    "title": "BomberClone",
    "category": "Action",
@@ -1090,6 +1106,38 @@
    ]
   },
   {
+   "id": "nemnem",
+   "title": "Nem-Nem",
+   "category": "Dice",
+   "package": "os2game-nemnem",
+   "version": "2011.03.2r1",
+   "description": "A dice game like Yahtzee against the computer. In French and English; no sound in this build.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-DICE-Nem-Nem",
+   "controls": [
+    [
+     "Mouse",
+     "Roll and keep dice"
+    ]
+   ]
+  },
+  {
+   "id": "npuzzle",
+   "title": "nPuzzle",
+   "category": "Puzzle",
+   "package": "os2game-npuzzle",
+   "version": "1.0.3r1",
+   "description": "A sliding picture puzzle and jigsaw that uses your own pictures.",
+   "license": "BSD-3-Clause",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-nPuzzle",
+   "controls": [
+    [
+     "Mouse",
+     "Move the pieces"
+    ]
+   ]
+  },
+  {
    "id": "openpref",
    "title": "OpenPref",
    "category": "Cards",
@@ -1200,6 +1248,22 @@
    ]
   },
   {
+   "id": "qeodart",
+   "title": "QeoDart",
+   "category": "Educational",
+   "package": "os2game-qeodart",
+   "version": "2.0ar1",
+   "description": "A geography game: find places on the map.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-EDUCATIONAL-QeoDart",
+   "controls": [
+    [
+     "Mouse",
+     "Click the place on the map"
+    ]
+   ]
+  },
+  {
    "id": "qnetwalk",
    "title": "QNetWalk",
    "category": "Puzzle",
@@ -1228,6 +1292,54 @@
     [
      "N",
      "New game"
+    ]
+   ]
+  },
+  {
+   "id": "qsolocards",
+   "title": "QSoloCards",
+   "category": "Cards",
+   "package": "os2game-qsolocards",
+   "version": "0.99.1r1",
+   "description": "A collection of solitaire card games: Spider, FreeCell, Klondike, Yukon and more.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-QSoloCards",
+   "controls": [
+    [
+     "Mouse",
+     "Move the cards"
+    ]
+   ]
+  },
+  {
+   "id": "qtmind",
+   "title": "QtMind",
+   "category": "Puzzle",
+   "package": "os2game-qtmind",
+   "version": "0.8.2r1",
+   "description": "Mastermind with a built-in solver. No sound in this build.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-QtMind",
+   "controls": [
+    [
+     "Mouse",
+     "Place the pegs"
+    ]
+   ]
+  },
+  {
+   "id": "qtwister",
+   "title": "qTwister",
+   "category": "Board",
+   "package": "os2game-qtwister",
+   "version": "1.02r1",
+   "description": "The spinner for a game of Twister. No sound in this build.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-qTwister",
+   "controls": [
+    [
+     "Mouse",
+     "Press Twist!"
     ]
    ]
   },
@@ -1460,6 +1572,22 @@
    "description": "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares",
    "license": "GPL-2.0 or BSD",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2"
+  },
+  {
+   "id": "suqoku",
+   "title": "Suqoku",
+   "category": "Puzzle",
+   "package": "os2game-suqoku",
+   "version": "0.68er1",
+   "description": "A Sudoku game with a puzzle generator.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Suqoku",
+   "controls": [
+    [
+     "1 - 9 or mouse",
+     "Enter a number"
+    ]
+   ]
   },
   {
    "id": "tanglet",
