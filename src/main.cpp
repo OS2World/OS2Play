@@ -3,7 +3,7 @@
 #include <QtWidgets>
 #include <functional>
 
-#define OS2PLAY_VERSION "0.4"
+#define OS2PLAY_VERSION "0.5"
 
 struct Game {
     QString id, title, category, package, version, description, license, homepage;
