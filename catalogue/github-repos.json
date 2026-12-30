@@ -998,5 +998,10 @@
   "GAME-QT-PUZZLE-Tetzle",
   "A jigsaw puzzle that uses four-square pieces, made from your own pictures.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-LibreMines",
+  "A minesweeper with themes, difficulty levels and high scores. No sound in this build.",
+  "GPL-3.0-or-later"
  ]
 ]

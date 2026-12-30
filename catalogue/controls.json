@@ -64,5 +64,6 @@
  "qtmind": [["Mouse", "Place the pegs"]],
  "fairseabattle": [["Mouse", "Place ships and fire"], ["Ctrl+U", "Auto setup"]],
  "serptrain": [["Mouse", "Click the switches"]],
- "tetzle": [["Mouse", "Drag pieces together"]]
+ "tetzle": [["Mouse", "Drag pieces together"]],
+ "libremines": [["Left / right click", "Uncover / flag"]]
 }

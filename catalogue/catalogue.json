@@ -1026,6 +1026,22 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-LBreakoutHD"
   },
   {
+   "id": "libremines",
+   "title": "LibreMines",
+   "category": "Board",
+   "package": "os2game-libremines",
+   "version": "3.1.0r1",
+   "description": "A minesweeper with themes, difficulty levels and high scores. No sound in this build.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-LibreMines",
+   "controls": [
+    [
+     "Left / right click",
+     "Uncover / flag"
+    ]
+   ]
+  },
+  {
    "id": "lopan",
    "title": "Lopan",
    "category": "Board",
