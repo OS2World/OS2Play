@@ -61,5 +61,8 @@
  "qsolocards": [["Mouse", "Move the cards"]],
  "qeodart": [["Mouse", "Click the place on the map"]],
  "qtwister": [["Mouse", "Press Twist!"]],
- "qtmind": [["Mouse", "Place the pegs"]]
+ "qtmind": [["Mouse", "Place the pegs"]],
+ "fairseabattle": [["Mouse", "Place ships and fire"], ["Ctrl+U", "Auto setup"]],
+ "serptrain": [["Mouse", "Click the switches"]],
+ "tetzle": [["Mouse", "Drag pieces together"]]
 }

@@ -664,6 +664,26 @@
    ]
   },
   {
+   "id": "fairseabattle",
+   "title": "Fairseabattle",
+   "category": "Board",
+   "package": "os2game-fairseabattle",
+   "version": "1.0r1",
+   "description": "Battleship against the computer, which does not peek. Auto setup is on Ctrl+U in this port.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Fairseabattle",
+   "controls": [
+    [
+     "Mouse",
+     "Place ships and fire"
+    ],
+    [
+     "Ctrl+U",
+     "Auto setup"
+    ]
+   ]
+  },
+  {
    "id": "formido",
    "title": "Formido",
    "category": "Action",
@@ -1446,6 +1466,22 @@
    ]
   },
   {
+   "id": "serptrain",
+   "title": "SerpTrain",
+   "category": "Puzzle",
+   "package": "os2game-serptrain",
+   "version": "0.6.0r1",
+   "description": "Guide coloured balls through a railway network to their goals. Comes with tutorials, levels and a level editor.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-SerpTrain",
+   "controls": [
+    [
+     "Mouse",
+     "Click the switches"
+    ]
+   ]
+  },
+  {
    "id": "simsu",
    "title": "Simsu",
    "category": "Puzzle",
@@ -1618,6 +1654,22 @@
    "description": "A simple 2D tennis game for one or two players, against the computer or on one keyboard.",
    "license": "GPL-2.0-or-later",
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Tennix"
+  },
+  {
+   "id": "tetzle",
+   "title": "Tetzle",
+   "category": "Puzzle",
+   "package": "os2game-tetzle",
+   "version": "3.0.5r1",
+   "description": "A jigsaw puzzle that uses four-square pieces, made from your own pictures.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Tetzle",
+   "controls": [
+    [
+     "Mouse",
+     "Drag pieces together"
+    ]
+   ]
   },
   {
    "id": "tinytrispc",

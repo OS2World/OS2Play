@@ -18,6 +18,8 @@ SIZE = 128
 
 OWN = {
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
+    "tetzle": "GAME-QT-PUZZLE-Tetzle/icons/hicolor/128x128/apps/tetzle.png",
+    "fairseabattle": "GAME-QT-BOARD-Fairseabattle/images/auto.png",
     "blubbels": "GAME-QT-PUZZLE-Blubbels/icons/logo100x100.png",
     "npuzzle": "GAME-QT-PUZZLE-nPuzzle/sourceCode/client/icon.ico",
     "suqoku": "GAME-QT-PUZZLE-Suqoku/icon.ico",

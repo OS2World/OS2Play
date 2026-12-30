@@ -983,5 +983,20 @@
   "GAME-QT-PUZZLE-QtMind",
   "Mastermind with a built-in solver. No sound in this build.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-Fairseabattle",
+  "Battleship against the computer, which does not peek. Auto setup is on Ctrl+U in this port.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-PUZZLE-SerpTrain",
+  "Guide coloured balls through a railway network to their goals. Comes with tutorials, levels and a level editor.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-PUZZLE-Tetzle",
+  "A jigsaw puzzle that uses four-square pieces, made from your own pictures.",
+  "GPL-3.0-or-later"
  ]
 ]

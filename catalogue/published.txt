@@ -27,6 +27,7 @@ davegnukem
 dd2
 donceferino
 einstein
+fairseabattle
 formido
 gameoflife
 gemdropx
@@ -70,6 +71,7 @@ samegame
 sdlinvaders
 sdlroids
 sdlzombies
+serptrain
 simsu
 snakeme
 sopwith
@@ -78,6 +80,7 @@ syasokoban
 syasokoban2
 tanglet
 tennix
+tetzle
 tinytrispc
 toppler
 tubularix

@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-30",
+   "title": "Fair Sea Battle, SerpTrain and Tetzle",
+   "text": "Battleship, a railway ball puzzle and a jigsaw made from your own pictures."
+  },
+  {
+   "date": "2026-12-30",
    "title": "Eight more Qt games",
    "text": "New: Blubbels, N-puzzle, Nem-Nem, QeoDart, QSoloCards, qtmind, qTwister and Suqoku."
   },
