@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-glpeces
-Version:        5.2r1
+Version:        5.2r2
 Release:        3%{?dist}
 Summary:        Glpeces (Qt 6 game for OS/2)
 License:        GPL-2.0-or-later
@@ -27,9 +27,9 @@ Glpeces for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/glpeces %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-Glpeces/dist/glpeces-5.2r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-Glpeces/dist/glpeces-5.2r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/glpeces-5.2r1/. %{buildroot}%{_prefix}/games/os2/glpeces/
+cp -R stage/glpeces-5.2r2/. %{buildroot}%{_prefix}/games/os2/glpeces/
 cat > %{buildroot}%{_datadir}/os2play/games/glpeces.json <<'EOF'
 {"id": "glpeces", "dir": "/@unixroot/usr/games/os2/glpeces", "run": "glpeces.exe"}
 EOF
