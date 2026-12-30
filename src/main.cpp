@@ -3,11 +3,12 @@
 #include <QtWidgets>
 #include <functional>
 
-#define OS2PLAY_VERSION "0.5"
+#define OS2PLAY_VERSION "0.6"
 
 struct Game {
     QString id, title, category, package, version, description, license, homepage;
     QString installed;              // "version-release" from rpm, empty if not installed
+    QJsonArray controls;            // [keys, what they do] pairs, the game's default keys
 };
 
 enum { IndexRole = Qt::UserRole, InstalledRole };
@@ -45,7 +46,8 @@ static QList<Game> loadCatalogue(const QString &file, QString *error)
         const QJsonObject o = v.toObject();
         auto s = [&o](const char *key) { return o.value(QLatin1String(key)).toString(); };
         games.append({s("id"), s("title"), s("category"), s("package"), s("version"),
-                      s("description"), s("license"), s("homepage"), QString()});
+                      s("description"), s("license"), s("homepage"), QString(),
+                      o.value("controls").toArray()});
     }
     return games;
 }
@@ -143,7 +145,7 @@ public:
     {
         setWindowTitle("OS2Play");
         setWindowIcon(QIcon(logo(64)));
-        resize(980, 660);
+        resize(1000, 710);
         file = catalogue;
         folder = QFileInfo(catalogue).absolutePath();
 
@@ -224,7 +226,7 @@ private:
         facts->setObjectName("facts");
         facts->setWordWrap(true);
         facts->setAlignment(Qt::AlignCenter);
-        info = new QPlainTextEdit;           // scrolls when the description is long
+        info = new QTextEdit;                // description and controls; scrolls when long
         info->setReadOnly(true);
         info->setFrameShape(QFrame::NoFrame);
         play = new QPushButton("&Play");
@@ -259,7 +261,7 @@ private:
         details->addWidget(remove);
         auto *panel = new QWidget;
         panel->setLayout(details);
-        panel->setFixedWidth(260);
+        panel->setFixedWidth(280);
 
         auto *middle = new QHBoxLayout;
         middle->addWidget(grid, 1);
@@ -404,16 +406,33 @@ private:
         show_();
     }
 
+    // The text under the facts: what the game is, then its keys.
+    static QString about(const Game &g)
+    {
+        QString html = "<p>" + g.description.toHtmlEscaped() + "</p>";
+        if (g.controls.isEmpty())
+            return html;
+        auto row = [](const QString &keys, const QString &what, const QString &color) {
+            return QString("<tr><td style=\"color:%3\"><b>%1</b></td><td style=\"color:%3\">%2</td></tr>")
+                .arg(keys.toHtmlEscaped(), what.toHtmlEscaped(), color);
+        };
+        html += "<p style=\"color:#8b93a1\">CONTROLS</p><table width=\"100%\" cellspacing=\"0\" cellpadding=\"2\">";
+        for (const QJsonValue &v : g.controls)
+            html += row(v.toArray().at(0).toString(), v.toArray().at(1).toString(), "#e6e9ef");
+        html += row("Alt+Enter", "Full screen", "#8b93a1") + row("Ctrl+X", "Quit", "#8b93a1");
+        return html + "</table>";
+    }
+
     void show_()
     {
         const Game *g = current();
-        picture->setPixmap(g ? icons.value(g->id).scaled(112, 112, Qt::KeepAspectRatio, Qt::SmoothTransformation)
+        picture->setPixmap(g ? icons.value(g->id).scaled(72, 72, Qt::KeepAspectRatio, Qt::SmoothTransformation)
                              : QPixmap());
         title->setText(g ? g->title : QString());
         facts->setText(g ? QString("%1  |  %2  |  %3\n%4").arg(g->category, g->version, g->license,
                                g->installed.isEmpty() ? QString("Not installed") : "Installed " + g->installed)
                          : QString());
-        info->setPlainText(g ? g->description : QString());
+        info->setHtml(g ? about(*g) : QString());
         play->setEnabled(g && !g->installed.isEmpty());
         install->setEnabled(g && !busy);
         install->setText(g && !g->installed.isEmpty() ? "Check for update (&I)" : "&Install");
@@ -656,7 +675,7 @@ private:
     QCheckBox *onlyInstalled;
     QListWidget *grid;
     QLabel *picture, *title, *facts, *status;
-    QPlainTextEdit *info;
+    QTextEdit *info;
     QPushButton *play, *install, *remove;
     QToolButton *showLog;
     QPlainTextEdit *log;

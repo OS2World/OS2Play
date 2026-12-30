@@ -3,7 +3,7 @@
 %global debug_package %{nil}
 
 Name:           os2play
-Version:        0.5
+Version:        0.6
 Release:        1%{?dist}
 Summary:        Game library for ArcaOS on top of rpm and yum
 License:        BSD-3-Clause

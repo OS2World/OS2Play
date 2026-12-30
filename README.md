@@ -37,11 +37,12 @@ update or remove `SDL3-devel` first.
 
 Three tabs: **Games** (a square with an icon for each game, a tick when it is installed),
 **News** (recent changes, delivered with the game catalogue) and **About**. Every game switches
-between full screen and window with Alt+Enter.
+between full screen and window with Alt+Enter. From version 0.6 the panel of the selected game also
+lists its **controls** (the default keys), where they are known.
 
 ## Games
 
-2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, ColorCode, Connectagram, Cuyo, CuteMaze, Dave Gnukem, DD2, DonCeferino, Einstein, Formido, GemDropX, Gilbert and the Doors, Gottet, Gravitation, Hex-a-Hop, Hexalate, HexGlass, iQPuzzle, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Luola, Meritous, MirrorMagic, OpenPref, Passage, Peg-E, QCheckers, QNetWalk, Ri-li, RockDodger, RocksnDiamonds, Same Game, SDLInvaders, SDLRoids, sdlZombies, Simsu, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tanglet, Tennix, TinyTrisPC, Toppler, Tubularix, xrick, YAPE, Zatacka X.
+2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, ColorCode, Connectagram, Cuyo, CuteMaze, Dave Gnukem, DD2, DonCeferino, Einstein, Formido, GemDropX, Gilbert and the Doors, glPeces, Gottet, Gravitation, Hex-a-Hop, Hexalate, HexGlass, iQPuzzle, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Luola, Meritous, MirrorMagic, OpenPref, Passage, Peg-E, Peg Solitaire, QCheckers, QNetWalk, Ri-li, RockDodger, RocksnDiamonds, Same Game, SDLInvaders, SDLRoids, sdlZombies, Simsu, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tanglet, Tennix, TinyTrisPC, Toppler, Tubularix, xrick, YAPE, Zatacka X.
 
 They are the SDL3 ports of [OS2World](https://github.com/OS2World?q=GAME-SDL) and, starting with Same Game, Qt 6
 ports of its [Qt games](https://github.com/OS2World?q=GAME-QT). Each keeps its own
