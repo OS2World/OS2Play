@@ -332,6 +332,16 @@
    "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Hexalate"
   },
   {
+   "id": "hexglass",
+   "title": "HexGlass",
+   "category": "Puzzle",
+   "package": "os2game-hexglass",
+   "version": "1.2.2r1",
+   "description": "A falling-blocks game on a hexagonal grid.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-HexGlass"
+  },
+  {
    "id": "icebreaker",
    "title": "IceBreaker",
    "category": "Action",
@@ -480,6 +490,16 @@
    "description": "Checkers (draughts) against the computer or another player.",
    "license": "GPL-2.0-or-later",
    "homepage": "https://github.com/OS2World/GAME-QT-BOARD-QCheckers"
+  },
+  {
+   "id": "qnetwalk",
+   "title": "QNetWalk",
+   "category": "Puzzle",
+   "package": "os2game-qnetwalk",
+   "version": "1.9.0r1",
+   "description": "Turn the pieces of cable until every computer is connected to the server. No sound in this build.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-QNetWalk"
   },
   {
    "id": "rili",
@@ -640,6 +660,16 @@
    "description": "",
    "license": "GPL-3.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-Toppler"
+  },
+  {
+   "id": "tubularix",
+   "title": "Tubularix",
+   "category": "Puzzle",
+   "package": "os2game-tubularix",
+   "version": "0.5.1.7r1",
+   "description": "A falling-blocks game seen from above, down a tube.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Tubularix"
   },
   {
    "id": "xrick",

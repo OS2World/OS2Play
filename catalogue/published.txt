@@ -31,6 +31,7 @@ gottet
 gravitation
 hexahop
 hexalate
+hexglass
 icebreaker
 iqpuzzle
 jumpnbump
@@ -46,6 +47,7 @@ openpref
 passage
 pege
 qcheckers
+qnetwalk
 rili
 rockdodger
 rocksndiamonds
@@ -62,6 +64,7 @@ tanglet
 tennix
 tinytrispc
 toppler
+tubularix
 xrick
 yape
 zatacka

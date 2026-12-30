@@ -17,6 +17,7 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
     "iqpuzzle": "GAME-QT-PUZZLE-iQPuzzle/icons/hicolor/128x128/apps/page.codeberg.elth0r0.iqpuzzle.png",
     "gottet": "GAME-QT-PUZZLE-Gottet/icons/hicolor/128x128/apps/gottet.png",
     "hexalate": "GAME-QT-PUZZLE-Hexalate/icons/hicolor/128x128/apps/hexalate.png",

@@ -10,7 +10,8 @@ Tried on ArcaOS 5.1.1 in a virtual machine only.
     yum install https://github.com/OS2World/OS2Play/releases/download/packages/os2play-repo-1-1.oc00.noarch.rpm
     yum install os2play
 
-Then start `os2play.exe` (it is in `\usr\bin`). Installing and removing games needs a normal
+From version 0.5 the package puts an **OS2Play** icon on the Desktop (and removes it on
+uninstall). You can also start `os2play.exe` from a command prompt (it is in `\usr\bin`). Installing and removing games needs a normal
 desktop session.
 
 ## Update
@@ -40,7 +41,7 @@ between full screen and window with Alt+Enter.
 
 ## Games
 
-2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, ColorCode, Connectagram, Cuyo, CuteMaze, Dave Gnukem, DD2, DonCeferino, Einstein, Formido, GemDropX, Gilbert and the Doors, Gottet, Gravitation, Hex-a-Hop, Hexalate, iQPuzzle, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Luola, Meritous, MirrorMagic, OpenPref, Passage, Peg-E, QCheckers, Ri-li, RockDodger, RocksnDiamonds, Same Game, SDLInvaders, SDLRoids, sdlZombies, Simsu, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tanglet, Tennix, TinyTrisPC, Toppler, xrick, YAPE, Zatacka X.
+2H4U, 2Pong, 54321, Abe's Amazing Adventure, AirStrike, Alizarin Tetris, Amoebax, Amphetamine, Anagramarama, Anarch, Atomiks, Barrage, Berusky, Biniax-2, Blob Wars: Metal Blob Solid, BomberClone, Caph, CircusLinux, ColorCode, Connectagram, Cuyo, CuteMaze, Dave Gnukem, DD2, DonCeferino, Einstein, Formido, GemDropX, Gilbert and the Doors, Gottet, Gravitation, Hex-a-Hop, Hexalate, HexGlass, iQPuzzle, IceBreaker, JumpnBump, KoboDeluxe, Kuklomenos, LBreakoutHD, Lopan, LTris, Luola, Meritous, MirrorMagic, OpenPref, Passage, Peg-E, QCheckers, QNetWalk, Ri-li, RockDodger, RocksnDiamonds, Same Game, SDLInvaders, SDLRoids, sdlZombies, Simsu, Snakeme, Sopwith, Still Yet Another Sokoban, Still Yet Another Sokoban 2, Tanglet, Tennix, TinyTrisPC, Toppler, Tubularix, xrick, YAPE, Zatacka X.
 
 They are the SDL3 ports of [OS2World](https://github.com/OS2World?q=GAME-SDL) and, starting with Same Game, Qt 6
 ports of its [Qt games](https://github.com/OS2World?q=GAME-QT). Each keeps its own

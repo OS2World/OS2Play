@@ -2,6 +2,16 @@
  "news": [
   {
    "date": "2026-12-29",
+   "title": "OS2Play 0.5",
+   "text": "OS2Play now has its own icon and puts itself on the Desktop. Update from the About tab."
+  },
+  {
+   "date": "2026-12-29",
+   "title": "HexGlass, QNetWalk and Tubularix",
+   "text": "Three more Qt 6 games."
+  },
+  {
+   "date": "2026-12-29",
    "title": "Safer scores and settings",
    "text": "2H4U, Anarch, Barrage, Gilbert and the Doors, Kobo Deluxe, LBreakoutHD, LTris, SDLInvaders, Snakeme and Tennix now keep your settings, scores and saves in your own folders, not in the game folder."
   },
