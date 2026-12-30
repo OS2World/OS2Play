@@ -18,6 +18,12 @@ SIZE = 128
 
 OWN = {
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
+    "bloqus": "GAME-QT-PUZZLE-Bloqus/images/bloqus_icon_64.png",
+    "cutegomoku": "GAME-QT-BOARD-CuteGomoku/gomokub.png",
+    "minefield": "GAME-QT-PUZZLE-Minefield/icon.ico",
+    "qball": "GAME-QT-ACTION-QBall/QBall.png",
+    "multilotek": "GAME-QT-CARDS-Multilotek/images/multilotek128.png",
+    "gameoflife": "GAME-QT-BOARD-GameOfLife/icon.ico",
     "pegsolitaire": "GAME-QT-BOARD-Peg-Solitaire/images/peg-solitaire.png",
     "glpeces": "GAME-QT-PUZZLE-Glpeces/glpeces.xpm",
     "iqpuzzle": "GAME-QT-PUZZLE-iQPuzzle/icons/hicolor/128x128/apps/page.codeberg.elth0r0.iqpuzzle.png",

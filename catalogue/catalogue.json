@@ -372,6 +372,22 @@
    ]
   },
   {
+   "id": "bloqus",
+   "title": "Bloqus",
+   "category": "Puzzle",
+   "package": "os2game-bloqus",
+   "version": "1.0.0r1",
+   "description": "A polyomino board game for up to four players or against the computer.",
+   "license": "CECILL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Bloqus",
+   "controls": [
+    [
+     "Mouse",
+     "Drag pieces onto the board"
+    ]
+   ]
+  },
+  {
    "id": "bomberclone",
    "title": "BomberClone",
    "category": "Action",
@@ -474,6 +490,22 @@
     [
      "H",
      "Hint"
+    ]
+   ]
+  },
+  {
+   "id": "cutegomoku",
+   "title": "CuteGomoku",
+   "category": "Board",
+   "package": "os2game-cutegomoku",
+   "version": "0.2.2r1",
+   "description": "Gomoku (five in a row) against the computer.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-CuteGomoku",
+   "controls": [
+    [
+     "Mouse",
+     "Click to place a stone"
     ]
    ]
   },
@@ -640,6 +672,22 @@
     [
      "Right Shift",
      "Special"
+    ]
+   ]
+  },
+  {
+   "id": "gameoflife",
+   "title": "GameOfLife",
+   "category": "Board",
+   "package": "os2game-gameoflife",
+   "version": "0.20.0r1",
+   "description": "Conway's Game of Life.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-GameOfLife",
+   "controls": [
+    [
+     "Mouse",
+     "Set and clear cells"
     ]
    ]
   },
@@ -1000,6 +1048,22 @@
    ]
   },
   {
+   "id": "minefield",
+   "title": "Minefield",
+   "category": "Puzzle",
+   "package": "os2game-minefield",
+   "version": "0.49er1",
+   "description": "A minesweeper game.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Minefield",
+   "controls": [
+    [
+     "Left / right click",
+     "Uncover / flag"
+    ]
+   ]
+  },
+  {
    "id": "mirrormagic",
    "title": "MirrorMagic",
    "category": "Strategy",
@@ -1008,6 +1072,22 @@
    "description": "Open source arcade style game in the tradition of Deflektor (C64) or Mindbender (Amiga).",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-MirrorMagic"
+  },
+  {
+   "id": "multilotek",
+   "title": "Multilotek",
+   "category": "Cards",
+   "package": "os2game-multilotek",
+   "version": "1.0r1",
+   "description": "A lottery simulator: pick numbers and see whether they are drawn.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-Multilotek",
+   "controls": [
+    [
+     "Mouse",
+     "Choose numbers and draw"
+    ]
+   ]
   },
   {
    "id": "openpref",
@@ -1072,6 +1152,26 @@
     [
      "Mouse",
      "Jump over a peg to remove it"
+    ]
+   ]
+  },
+  {
+   "id": "qball",
+   "title": "QBall",
+   "category": "Action",
+   "package": "os2game-qball",
+   "version": "1.4r1",
+   "description": "A breakout game: keep the ball up and clear the blocks.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-ACTION-QBall",
+   "controls": [
+    [
+     "Left / Right or mouse",
+     "Move the bat"
+    ],
+    [
+     "Esc",
+     "Back to the menu"
     ]
    ]
   },

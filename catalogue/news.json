@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-30",
+   "title": "Six more Qt games",
+   "text": "New: Bloqus, CuteGomoku, Game of Life, Minefield, Multilotek and QBall."
+  },
+  {
+   "date": "2026-12-30",
    "title": "OS2Play 0.6",
    "text": "The panel of the selected game now lists its controls. Update from the About tab."
   },

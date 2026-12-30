@@ -13,11 +13,13 @@ barrage
 berusky
 biniax2
 blobwars
+bloqus
 bomberclone
 caph
 circuslinux
 colorcode
 connectagram
+cutegomoku
 cutemaze
 cuyo
 davegnukem
@@ -25,6 +27,7 @@ dd2
 donceferino
 einstein
 formido
+gameoflife
 gemdropx
 gilbert
 glpeces
@@ -43,11 +46,14 @@ lopan
 ltris
 luola
 meritous
+minefield
 mirrormagic
+multilotek
 openpref
 passage
 pege
 pegsolitaire
+qball
 qcheckers
 qnetwalk
 rili

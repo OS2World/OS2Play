@@ -47,5 +47,11 @@
  "xrick": [["Arrows or Z X O K", "Move, jump, crawl"], ["Space", "Fire"], ["P", "Pause"], ["E", "End"], ["F5 / F6", "Volume"], ["Esc", "Exit"]],
  "zatacka": [["Left / Right, Up", "Player 1: turn, weapon"], ["Z / C, X", "Player 2: turn, weapon"], ["V / N, B", "Player 3: turn, weapon"]],
  "glpeces": [["Mouse", "Move and turn the pieces"]],
- "pegsolitaire": [["Mouse", "Jump over a peg to remove it"]]
+ "pegsolitaire": [["Mouse", "Jump over a peg to remove it"]],
+ "bloqus": [["Mouse", "Drag pieces onto the board"]],
+ "cutegomoku": [["Mouse", "Click to place a stone"]],
+ "minefield": [["Left / right click", "Uncover / flag"]],
+ "qball": [["Left / Right or mouse", "Move the bat"], ["Esc", "Back to the menu"]],
+ "multilotek": [["Mouse", "Choose numbers and draw"]],
+ "gameoflife": [["Mouse", "Set and clear cells"]]
 }
