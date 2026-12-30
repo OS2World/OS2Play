@@ -47,7 +47,8 @@ LICENSES = {
 # libraries of Qt games and the packages that bring them
 QT_PACKAGES = {"qt6core.dll": "qt6-qtbase", "qt6gui.dll": "qt6-qtbase-gui", "qt6widge.dll": "qt6-qtbase-gui",
                "libcx0.dll": "libcx",
-               "qt6svg.dll": "qt6-qtsvg", "qt6print.dll": "qt6-qtbase-gui", "qt6netwo.dll": "qt6-qtbase"}
+               "qt6svg.dll": "qt6-qtsvg", "qt6print.dll": "qt6-qtbase-gui", "qt6netwo.dll": "qt6-qtbase",
+               "qt6xml.dll": "qt6-qtbase", "qt6concu.dll": "qt6-qtbase"}
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.
@@ -120,6 +121,8 @@ for folder in folders:
     # qTwister draws SVG pictures through the Qt image plugin, which no import shows
     if gid == "qtwister":
         dlls = sorted(set(dlls) | {"qt6-qtsvg"})
+    if gid == "qeodart":
+        release = 4     # 4: release 3 asked for qt6xml.dll, which nothing provides
 
     # "airstrike-1.0p6r2-os2-sdl3.zip", "2pong-1.0.1a-r2-sdl3-os2.zip"
     version = re.sub(r"-(os2|sdl3).*$", "", top)

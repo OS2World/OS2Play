@@ -5,7 +5,7 @@
 
 Name:           os2game-qeodart
 Version:        2.0ar1
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        QeoDart (Qt 6 game for OS/2)
 License:        GPL-3.0-or-later
 Group:          Amusements/Games
@@ -16,7 +16,6 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
-Requires:       qt6xml.dll
 Requires:       stdcpp6.dll
 
 %description
