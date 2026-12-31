@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-30",
+   "title": "Patience",
+   "text": "The classic solitaire card game."
+  },
+  {
+   "date": "2026-12-30",
    "title": "LibreMines",
    "text": "A minesweeper with themes and high scores."
   },

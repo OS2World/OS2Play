@@ -1208,6 +1208,22 @@
    ]
   },
   {
+   "id": "patience",
+   "title": "Patience",
+   "category": "Cards",
+   "package": "os2game-patience",
+   "version": "1.03er1",
+   "description": "The classic Klondike solitaire card game, with high scores and undo.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-Patience",
+   "controls": [
+    [
+     "Mouse",
+     "Move the cards"
+    ]
+   ]
+  },
+  {
    "id": "pege",
    "title": "Peg-E",
    "category": "Board",
