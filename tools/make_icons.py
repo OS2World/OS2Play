@@ -24,6 +24,7 @@ OWN = {
     "pentobi": "_ports/icons/pentobi.png",
     "hearts": "_ports/icons/hearts.png",
     "cines": "GAME-QT-BOARD-CINES/packaging/cines.png",
+    "stackandconquer": "GAME-QT-BOARD-StackAndConquer/icons/hicolor/256x256/apps/page.codeberg.elth0r0.stackandconquer.png",
     "tttfh": "GAME-QT-BOARD-TicTacToeFromHell/tttfh.png",
     "patience": "GAME-QT-CARDS-Patience/icon.ico",
     "libremines": "GAME-QT-BOARD-LibreMines/share/icons/libremines.ico",

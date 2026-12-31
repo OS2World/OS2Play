@@ -83,6 +83,7 @@ serptrain
 simsu
 snakeme
 sopwith
+stackandconquer
 suqoku
 syasokoban
 syasokoban2

@@ -1043,5 +1043,10 @@
   "GAME-QT-CARDS-Hearts",
   "The card game Hearts against three computer players. Online play is not included.",
   "MIT"
+ ],
+ [
+  "GAME-QT-BOARD-StackAndConquer",
+  "A board game of building and conquering towers, against the computer or a friend.",
+  "GPL-3.0-or-later"
  ]
 ]

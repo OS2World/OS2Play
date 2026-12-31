@@ -1740,6 +1740,26 @@
    ]
   },
   {
+   "id": "stackandconquer",
+   "title": "Stack And Conquer",
+   "category": "Board",
+   "package": "os2game-stackandconquer",
+   "version": "0.12.0r1",
+   "description": "A board game of building and conquering towers, against the computer or a friend.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-StackAndConquer",
+   "controls": [
+    [
+     "Mouse",
+     "Place and move stones"
+    ],
+    [
+     "Game > Settings",
+     "Choose human or computer players"
+    ]
+   ]
+  },
+  {
    "id": "syasokoban",
    "title": "Still Yet Another Sokoban",
    "category": "Puzzle",

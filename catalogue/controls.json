@@ -73,5 +73,6 @@
  "qbriscola": [["Mouse", "Click a card to play it"]],
  "pentobi": [["Mouse", "Choose a piece and place it"], ["Ctrl+L", "Computer plays"], ["Ctrl+N", "New game"]],
  "cines": [["Mouse", "Move the pieces"], ["F6, arrows, Enter", "Play with the keyboard"], ["Ctrl+N", "New game"]],
- "hearts": [["Mouse", "Pick cards to pass and play"]]
+ "hearts": [["Mouse", "Pick cards to pass and play"]],
+ "stackandconquer": [["Mouse", "Place and move stones"], ["Game > Settings", "Choose human or computer players"]]
 }

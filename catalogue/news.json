@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Stack And Conquer",
+   "text": "A board game of building and conquering towers, against the computer or a friend."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Sound is back in six games",
    "text": "Blubbels, Nem-Nem, qTwister, QtMind, LibreMines and Hearts now play their sounds."
   },
