@@ -510,6 +510,26 @@
    ]
   },
   {
+   "id": "cutechess",
+   "title": "Cute Chess",
+   "category": "Board",
+   "package": "os2game-cutechess",
+   "version": "1.5.1r1",
+   "description": "Chess board and tournament manager. Plays between two people, or against a UCI/Xboard engine you add.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-CuteChess",
+   "controls": [
+    [
+     "Mouse",
+     "Drag or click the pieces"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ]
+   ]
+  },
+  {
    "id": "cutegomoku",
    "title": "CuteGomoku",
    "category": "Board",
@@ -1700,6 +1720,22 @@
     [
      "Mouse",
      "Drag pieces together"
+    ]
+   ]
+  },
+  {
+   "id": "tttfh",
+   "title": "Tic Tac Toe From Hell",
+   "category": "Board",
+   "package": "os2game-tttfh",
+   "version": "3.3.0r1",
+   "description": "Tic-tac-toe on boards from 3x3 to 9x9 against the computer or a friend. Online play is removed in this port.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-TicTacToeFromHell",
+   "controls": [
+    [
+     "Mouse",
+     "Choose a rule set and place your mark"
     ]
    ]
   },

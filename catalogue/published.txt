@@ -20,6 +20,7 @@ caph
 circuslinux
 colorcode
 connectagram
+cutechess
 cutegomoku
 cutemaze
 cuyo
@@ -85,6 +86,7 @@ tennix
 tetzle
 tinytrispc
 toppler
+tttfh
 tubularix
 xrick
 yape

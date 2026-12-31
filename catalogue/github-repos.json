@@ -1008,5 +1008,15 @@
   "GAME-QT-CARDS-Patience",
   "The classic Klondike solitaire card game, with high scores and undo.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-TicTacToeFromHell",
+  "Tic-tac-toe on boards from 3x3 to 9x9 against the computer or a friend. Online play is removed in this port.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-CuteChess",
+  "Chess board and tournament manager. Plays between two people, or against a UCI/Xboard engine you add.",
+  "GPL-3.0-or-later"
  ]
 ]

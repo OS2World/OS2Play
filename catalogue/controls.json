@@ -66,5 +66,7 @@
  "serptrain": [["Mouse", "Click the switches"]],
  "tetzle": [["Mouse", "Drag pieces together"]],
  "libremines": [["Left / right click", "Uncover / flag"]],
- "patience": [["Mouse", "Move the cards"]]
+ "patience": [["Mouse", "Move the cards"]],
+ "tttfh": [["Mouse", "Choose a rule set and place your mark"]],
+ "cutechess": [["Mouse", "Drag or click the pieces"], ["Ctrl+N", "New game"]]
 }
