@@ -74,5 +74,8 @@
  "pentobi": [["Mouse", "Choose a piece and place it"], ["Ctrl+L", "Computer plays"], ["Ctrl+N", "New game"]],
  "cines": [["Mouse", "Move the pieces"], ["F6, arrows, Enter", "Play with the keyboard"], ["Ctrl+N", "New game"]],
  "hearts": [["Mouse", "Pick cards to pass and play"]],
- "stackandconquer": [["Mouse", "Place and move stones"], ["Game > Settings", "Choose human or computer players"]]
+ "stackandconquer": [["Mouse", "Place and move stones"], ["Game > Settings", "Choose human or computer players"]],
+ "connect": [["Mouse", "Drag from dot to dot"], ["F2", "Restart"], ["Page Up / Down", "Other level"], ["F5", "Show the solution"]],
+ "sudokuqt": [["Mouse", "Choose a cell"], ["W A S D", "Move"], ["1-9", "Enter a number"], ["Space", "Pause"], ["Ctrl+Z / Ctrl+Y", "Undo / redo"]],
+ "q5go": [["Mouse", "Place stones"]]
 }

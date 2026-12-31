@@ -2,6 +2,21 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Connect",
+   "text": "Join the dots with paths that fill the board."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Sudoku Qt",
+   "text": "Sudoku with levels, custom puzzles and a solver."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "q5Go",
+   "text": "The board game Go, for two players and game records."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Stack And Conquer",
    "text": "A board game of building and conquering towers, against the computer or a friend."
   },

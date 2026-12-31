@@ -510,6 +510,34 @@
    ]
   },
   {
+   "id": "connect",
+   "title": "Connect",
+   "category": "Puzzle",
+   "package": "os2game-connect",
+   "version": "1.0r1",
+   "description": "Join the dots of the same colour with paths that fill the whole board. 20 levels and a solver.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Connect",
+   "controls": [
+    [
+     "Mouse",
+     "Drag from dot to dot"
+    ],
+    [
+     "F2",
+     "Restart"
+    ],
+    [
+     "Page Up / Down",
+     "Other level"
+    ],
+    [
+     "F5",
+     "Show the solution"
+    ]
+   ]
+  },
+  {
    "id": "connectagram",
    "title": "Connectagram",
    "category": "Puzzle",
@@ -1340,6 +1368,22 @@
    ]
   },
   {
+   "id": "q5go",
+   "title": "q5Go",
+   "category": "Board",
+   "package": "os2game-q5go",
+   "version": "2.1.3r1",
+   "description": "The board game Go: play on one screen or online, and study game records. Playing the computer needs a separate Go engine, which is not included.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-q5Go",
+   "controls": [
+    [
+     "Mouse",
+     "Place stones"
+    ]
+   ]
+  },
+  {
    "id": "qball",
    "title": "QBall",
    "category": "Action",
@@ -1800,6 +1844,38 @@
    "description": "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares",
    "license": "GPL-2.0 or BSD",
    "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2"
+  },
+  {
+   "id": "sudokuqt",
+   "title": "Sudoku Qt",
+   "category": "Puzzle",
+   "package": "os2game-sudokuqt",
+   "version": "1.0r1",
+   "description": "Sudoku with four difficulty levels, custom puzzles, marks, undo and a solver.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-SudokuQt",
+   "controls": [
+    [
+     "Mouse",
+     "Choose a cell"
+    ],
+    [
+     "W A S D",
+     "Move"
+    ],
+    [
+     "1-9",
+     "Enter a number"
+    ],
+    [
+     "Space",
+     "Pause"
+    ],
+    [
+     "Ctrl+Z / Ctrl+Y",
+     "Undo / redo"
+    ]
+   ]
   },
   {
    "id": "suqoku",

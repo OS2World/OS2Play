@@ -20,6 +20,7 @@ caph
 cines
 circuslinux
 colorcode
+connect
 connectagram
 cutechess
 cutegomoku
@@ -64,6 +65,7 @@ pege
 pegsolitaire
 pentobi
 puzzles
+q5go
 qball
 qbriscola
 qcheckers
@@ -84,6 +86,7 @@ simsu
 snakeme
 sopwith
 stackandconquer
+sudokuqt
 suqoku
 syasokoban
 syasokoban2
