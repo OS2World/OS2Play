@@ -19,6 +19,8 @@ SIZE = 128
 OWN = {
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
     "cutechess": "GAME-QT-BOARD-CuteChess/projects/gui/res/icons/cutechess_256x256.png",
+    "puzzles": "GAME-QT-PUZZLE-SimonTathamPuzzles/os2/puzzles.png",
+    "qbriscola": "GAME-QT-CARDS-QBriscola/resources/icons/logo.ico",
     "tttfh": "GAME-QT-BOARD-TicTacToeFromHell/tttfh.png",
     "patience": "GAME-QT-CARDS-Patience/icon.ico",
     "libremines": "GAME-QT-BOARD-LibreMines/share/icons/libremines.ico",

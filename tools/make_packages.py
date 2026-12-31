@@ -19,7 +19,8 @@ VM_ROOT = "D:/Projects"  # the Projects folder as the ArcaOS build machine sees 
 SDL_PACKAGES = {"sdl3.dll": "sdl3.dll", "sdl3img.dll": "sdl3img.dll", "sdl3mix.dll": "sdl3mix.dll",
                 "sdl3ttf.dll": "sdl3ttf.dll", "sdl3net.dll": "sdl3net.dll"}
 # ids and titles that do not follow from the repository name
-NAMES = {"CuteChess": ("cutechess", "Cute Chess"),
+NAMES = {"SimonTathamPuzzles": ("puzzles", "Simon Tatham's Puzzles"),
+         "CuteChess": ("cutechess", "Cute Chess"),
          "TicTacToeFromHell": ("tttfh", "Tic Tac Toe From Hell"),
          
     "Same_Game": ("samegame", "Same Game"),
@@ -50,7 +51,9 @@ LICENSES = {
 QT_PACKAGES = {"qt6core.dll": "qt6-qtbase", "qt6gui.dll": "qt6-qtbase-gui", "qt6widge.dll": "qt6-qtbase-gui",
                "libcx0.dll": "libcx",
                "qt6svg.dll": "qt6-qtsvg", "qt6print.dll": "qt6-qtbase-gui", "qt6netwo.dll": "qt6-qtbase",
-               "qt6xml.dll": "qt6-qtbase", "qt6concu.dll": "qt6-qtbase"}
+               "qt6xml.dll": "qt6-qtbase", "qt6concu.dll": "qt6-qtbase",
+               "qt6sql.dll": "qt6-qtbase", "qt6svgwi.dll": "qt6-qtsvg", "qt6qml.dll": "qt6-qtdeclarative",
+               "qt6multm.dll": "qt6-qtmultimedia"}
 SYSTEM_DLLS = {"doscalls.dll", "tcpip32.dll"}     # always there on OS/2
 # Oldest libraries the games should run with.  The catalogue package requires them, so the
 # launcher's "New games?" button (which updates it) also delivers a fixed library.

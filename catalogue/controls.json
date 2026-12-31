@@ -68,5 +68,7 @@
  "libremines": [["Left / right click", "Uncover / flag"]],
  "patience": [["Mouse", "Move the cards"]],
  "tttfh": [["Mouse", "Choose a rule set and place your mark"]],
- "cutechess": [["Mouse", "Drag or click the pieces"], ["Ctrl+N", "New game"]]
+ "cutechess": [["Mouse", "Drag or click the pieces"], ["Ctrl+N", "New game"]],
+ "puzzles": [["Mouse", "Left, right and middle buttons make the moves"], ["Arrows / Enter", "Move and select"], ["F1", "How to play"], ["F2", "New game"], ["Ctrl+Z / Ctrl+Y", "Undo / redo"], ["F5", "Solve"]],
+ "qbriscola": [["Mouse", "Click a card to play it"]]
 }

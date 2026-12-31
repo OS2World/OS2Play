@@ -1018,5 +1018,15 @@
   "GAME-QT-BOARD-CuteChess",
   "Chess board and tournament manager. Plays between two people, or against a UCI/Xboard engine you add.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-SimonTathamPuzzles",
+  "About 40 puzzle games in one program: Simon Tatham's Portable Puzzle Collection with a new Qt 6 front end.",
+  "MIT"
+ ],
+ [
+  "GAME-QT-CARDS-QBriscola",
+  "The Italian card game Briscola, against the computer or another player on the network.",
+  "GPL-2.0-or-later"
  ]
 ]

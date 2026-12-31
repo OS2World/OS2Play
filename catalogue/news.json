@@ -2,6 +2,16 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Simon Tatham's Puzzles",
+   "text": "About 40 puzzle games in one program."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "QBriscola",
+   "text": "The Italian card game Briscola."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Cute Chess",
    "text": "A chess board and tournament manager. Add a chess engine to play against the computer."
   },

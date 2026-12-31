@@ -60,7 +60,9 @@ passage
 patience
 pege
 pegsolitaire
+puzzles
 qball
+qbriscola
 qcheckers
 qeodart
 qnetwalk

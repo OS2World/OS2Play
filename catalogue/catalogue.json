@@ -1296,6 +1296,22 @@
    ]
   },
   {
+   "id": "qbriscola",
+   "title": "QBriscola",
+   "category": "Cards",
+   "package": "os2game-qbriscola",
+   "version": "1.1r1",
+   "description": "The Italian card game Briscola, against the computer or another player on the network.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-QBriscola",
+   "controls": [
+    [
+     "Mouse",
+     "Click a card to play it"
+    ]
+   ]
+  },
+  {
    "id": "qcheckers",
    "title": "QCheckers",
    "category": "Board",
@@ -1530,6 +1546,42 @@
     [
      "Mouse",
      "Click the switches"
+    ]
+   ]
+  },
+  {
+   "id": "puzzles",
+   "title": "Simon Tatham's Puzzles",
+   "category": "Puzzle",
+   "package": "os2game-puzzles",
+   "version": "20261228r1",
+   "description": "About 40 puzzle games in one program: Simon Tatham's Portable Puzzle Collection with a new Qt 6 front end.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-SimonTathamPuzzles",
+   "controls": [
+    [
+     "Mouse",
+     "Left, right and middle buttons make the moves"
+    ],
+    [
+     "Arrows / Enter",
+     "Move and select"
+    ],
+    [
+     "F1",
+     "How to play"
+    ],
+    [
+     "F2",
+     "New game"
+    ],
+    [
+     "Ctrl+Z / Ctrl+Y",
+     "Undo / redo"
+    ],
+    [
+     "F5",
+     "Solve"
     ]
    ]
   },
