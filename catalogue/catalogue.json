@@ -434,6 +434,30 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph"
   },
   {
+   "id": "cines",
+   "title": "CINES Chess",
+   "category": "Board",
+   "package": "os2game-cines",
+   "version": "2.0.0r1",
+   "description": "Chess against a built-in computer player or a friend, with puzzles and game review.",
+   "license": "Apache-2.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-CINES",
+   "controls": [
+    [
+     "Mouse",
+     "Move the pieces"
+    ],
+    [
+     "F6, arrows, Enter",
+     "Play with the keyboard"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ]
+   ]
+  },
+  {
    "id": "circuslinux",
    "title": "CircusLinux",
    "category": "Action",
@@ -864,6 +888,22 @@
    ]
   },
   {
+   "id": "hearts",
+   "title": "Hearts",
+   "category": "Cards",
+   "package": "os2game-hearts",
+   "version": "1.9.7r1",
+   "description": "The card game Hearts against three computer players. Sound and online play are not included.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-Hearts",
+   "controls": [
+    [
+     "Mouse",
+     "Pick cards to pass and play"
+    ]
+   ]
+  },
+  {
    "id": "hexahop",
    "title": "Hex-a-Hop",
    "category": "Puzzle",
@@ -1272,6 +1312,30 @@
     [
      "Mouse",
      "Jump over a peg to remove it"
+    ]
+   ]
+  },
+  {
+   "id": "pentobi",
+   "title": "Pentobi",
+   "category": "Board",
+   "package": "os2game-pentobi",
+   "version": "8.2r1",
+   "description": "The board game Blokus against a strong computer player.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Pentobi",
+   "controls": [
+    [
+     "Mouse",
+     "Choose a piece and place it"
+    ],
+    [
+     "Ctrl+L",
+     "Computer plays"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
     ]
    ]
   },

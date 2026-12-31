@@ -70,5 +70,8 @@
  "tttfh": [["Mouse", "Choose a rule set and place your mark"]],
  "cutechess": [["Mouse", "Drag or click the pieces"], ["Ctrl+N", "New game"]],
  "puzzles": [["Mouse", "Left, right and middle buttons make the moves"], ["Arrows / Enter", "Move and select"], ["F1", "How to play"], ["F2", "New game"], ["Ctrl+Z / Ctrl+Y", "Undo / redo"], ["F5", "Solve"]],
- "qbriscola": [["Mouse", "Click a card to play it"]]
+ "qbriscola": [["Mouse", "Click a card to play it"]],
+ "pentobi": [["Mouse", "Choose a piece and place it"], ["Ctrl+L", "Computer plays"], ["Ctrl+N", "New game"]],
+ "cines": [["Mouse", "Move the pieces"], ["F6, arrows, Enter", "Play with the keyboard"], ["Ctrl+N", "New game"]],
+ "hearts": [["Mouse", "Pick cards to pass and play"]]
 }

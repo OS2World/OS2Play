@@ -1028,5 +1028,20 @@
   "GAME-QT-CARDS-QBriscola",
   "The Italian card game Briscola, against the computer or another player on the network.",
   "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-Pentobi",
+  "The board game Blokus against a strong computer player.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-CINES",
+  "Chess against a built-in computer player or a friend, with puzzles and game review.",
+  "Apache-2.0"
+ ],
+ [
+  "GAME-QT-CARDS-Hearts",
+  "The card game Hearts against three computer players. Sound and online play are not included.",
+  "MIT"
  ]
 ]

@@ -2,6 +2,21 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Pentobi",
+   "text": "The board game Blokus against the computer."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "CINES Chess",
+   "text": "Chess with a built-in computer opponent."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hearts",
+   "text": "The card game Hearts."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Simon Tatham's Puzzles",
    "text": "About 40 puzzle games in one program."
   },

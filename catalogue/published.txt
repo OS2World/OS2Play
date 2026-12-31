@@ -17,6 +17,7 @@ bloqus
 blubbels
 bomberclone
 caph
+cines
 circuslinux
 colorcode
 connectagram
@@ -36,6 +37,7 @@ gilbert
 glpeces
 gottet
 gravitation
+hearts
 hexahop
 hexalate
 hexglass
@@ -60,6 +62,7 @@ passage
 patience
 pege
 pegsolitaire
+pentobi
 puzzles
 qball
 qbriscola
