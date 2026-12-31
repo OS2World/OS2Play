@@ -1564,6 +1564,30 @@
    ]
   },
   {
+   "id": "quackle",
+   "title": "Quackle",
+   "category": "Board",
+   "package": "os2game-quackle",
+   "version": "1.1.0r1",
+   "description": "A crossword game with a strong computer opponent. Uses the public domain ENABLE word list; add bonus squares under Settings.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Quackle",
+   "controls": [
+    [
+     "Mouse",
+     "Click a square, type the word, Enter"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "Ctrl+T",
+     "Play the top choice"
+    ]
+   ]
+  },
+  {
    "id": "rili",
    "title": "Ri-li",
    "category": "Puzzle",

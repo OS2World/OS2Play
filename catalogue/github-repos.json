@@ -1068,5 +1068,10 @@
   "GAME-QT-BOARD-GamesHub",
   "22 games in one window: chess, reversi, draughts, solitaire, Mahjong, sudoku, minesweeper, Sea Battle and more.",
   "MIT"
+ ],
+ [
+  "GAME-QT-BOARD-Quackle",
+  "A crossword game with a strong computer opponent. Uses the public domain ENABLE word list; add bonus squares under Settings.",
+  "GPL-3.0"
  ]
 ]

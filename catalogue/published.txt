@@ -75,6 +75,7 @@ qnetwalk
 qsolocards
 qtmind
 qtwister
+quackle
 rili
 rockdodger
 rocksndiamonds
