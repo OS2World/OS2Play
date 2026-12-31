@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "QNetWalk has sound",
+   "text": "QNetWalk 1.9.0r2 plays its sounds again. S turns them off."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Pentobi",
    "text": "The board game Blokus against the computer."
   },

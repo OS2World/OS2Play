@@ -895,11 +895,6 @@
   "GPL-3.0-or-later"
  ],
  [
-  "GAME-QT-PUZZLE-QNetWalk",
-  "Turn the pieces of cable until every computer is connected to the server. No sound in this build.",
-  "GPL-2.0"
- ],
- [
   "GAME-QT-PUZZLE-Tubularix",
   "A falling-blocks game seen from above, down a tube.",
   "GPL-3.0-or-later"
@@ -1043,5 +1038,10 @@
   "GAME-QT-CARDS-Hearts",
   "The card game Hearts against three computer players. Sound and online play are not included.",
   "MIT"
+ ],
+ [
+  "GAME-QT-PUZZLE-QNetWalk",
+  "Turn the pieces of cable until every computer is connected to the server.",
+  "GPL-2.0"
  ]
 ]

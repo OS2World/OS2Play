@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-qnetwalk
-Version:        1.9.0r1
+Version:        1.9.0r2
 Release:        3%{?dist}
 Summary:        QNetWalk (Qt 6 game for OS/2)
 License:        GPL-2.0
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       stdcpp6.dll
 
 %description
@@ -27,19 +28,25 @@ QNetWalk for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/qnetwalk %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-QNetWalk/dist/qnetwalk-1.9.0r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-QNetWalk/dist/qnetwalk-1.9.0r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/qnetwalk-1.9.0r1/. %{buildroot}%{_prefix}/games/os2/qnetwalk/
+cp -R stage/qnetwalk-1.9.0r2/. %{buildroot}%{_prefix}/games/os2/qnetwalk/
 cat > %{buildroot}%{_datadir}/os2play/games/qnetwalk.json <<'EOF'
 {"id": "qnetwalk", "dir": "/@unixroot/usr/games/os2/qnetwalk", "run": "qnetwalk.exe"}
 EOF
 
 %files
 %dir "%{_prefix}/games/os2/qnetwalk"
+%dir "%{_prefix}/games/os2/qnetwalk/sounds"
 %dir "%{_prefix}/games/os2/qnetwalk/translations"
 %config(noreplace) "%{_prefix}/games/os2/qnetwalk/COPYING"
 %config(noreplace) "%{_prefix}/games/os2/qnetwalk/README.md"
 "%{_prefix}/games/os2/qnetwalk/qnetwalk.exe"
+%config(noreplace) "%{_prefix}/games/os2/qnetwalk/sounds/click.wav"
+%config(noreplace) "%{_prefix}/games/os2/qnetwalk/sounds/connect.wav"
+%config(noreplace) "%{_prefix}/games/os2/qnetwalk/sounds/start.wav"
+%config(noreplace) "%{_prefix}/games/os2/qnetwalk/sounds/turn.wav"
+%config(noreplace) "%{_prefix}/games/os2/qnetwalk/sounds/win.wav"
 %config(noreplace) "%{_prefix}/games/os2/qnetwalk/translations/qnetwalk_bn.qm"
 %config(noreplace) "%{_prefix}/games/os2/qnetwalk/translations/qnetwalk_de.qm"
 %config(noreplace) "%{_prefix}/games/os2/qnetwalk/translations/qnetwalk_es.qm"

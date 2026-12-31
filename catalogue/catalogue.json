@@ -1420,11 +1420,15 @@
    "title": "QNetWalk",
    "category": "Puzzle",
    "package": "os2game-qnetwalk",
-   "version": "1.9.0r1",
-   "description": "Turn the pieces of cable until every computer is connected to the server. No sound in this build.",
+   "version": "1.9.0r2",
+   "description": "Turn the pieces of cable until every computer is connected to the server.",
    "license": "GPL-2.0",
    "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-QNetWalk",
    "controls": [
+    [
+     "S",
+     "Sound on / off"
+    ],
     [
      "Mouse",
      "Turn the pieces"

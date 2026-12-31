@@ -35,7 +35,7 @@
  "passage": [["Arrow keys", "Move"], ["B", "Picture size"], ["Q or Esc", "Quit"]],
  "pege": [["Mouse", "Click to jump pegs"]],
  "qcheckers": [["Mouse", "Move the pieces"], ["Ctrl+N", "New game"], ["F1", "Help"]],
- "qnetwalk": [["Mouse", "Turn the pieces"], ["Arrows", "Move the cursor"], ["Z / X", "Turn left / right"], ["Space", "Lock a piece"], ["N", "New game"]],
+ "qnetwalk": [["S", "Sound on / off"], ["Mouse", "Turn the pieces"], ["Arrows", "Move the cursor"], ["Z / X", "Turn left / right"], ["Space", "Lock a piece"], ["N", "New game"]],
  "samegame": [["Mouse", "Click groups of stones"], ["F2", "New game"]],
  "sdlzombies": [["Arrows or mouse", "Move the penguin"], ["K", "Keyboard / mouse"], ["M or Ctrl", "Map"], ["S or Shift", "Sound volume"], ["Esc", "Menu"]],
  "simsu": [["1 - 9", "Enter a number"], ["Arrow keys", "Move"], ["H", "Highlight"], ["C", "Check"], ["F2", "Hint"]],
