@@ -77,5 +77,6 @@
  "stackandconquer": [["Mouse", "Place and move stones"], ["Game > Settings", "Choose human or computer players"]],
  "connect": [["Mouse", "Drag from dot to dot"], ["F2", "Restart"], ["Page Up / Down", "Other level"], ["F5", "Show the solution"]],
  "sudokuqt": [["Mouse", "Choose a cell"], ["W A S D", "Move"], ["1-9", "Enter a number"], ["Space", "Pause"], ["Ctrl+Z / Ctrl+Y", "Undo / redo"]],
- "q5go": [["Mouse", "Place stones"]]
+ "q5go": [["Mouse", "Place stones"]],
+ "gameshub": [["Mouse", "Pick a game and play it"], ["Tab / Space", "Choose from the keyboard"]]
 }

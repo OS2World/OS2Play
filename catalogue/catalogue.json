@@ -800,6 +800,26 @@
    ]
   },
   {
+   "id": "gameshub",
+   "title": "Games Hub",
+   "category": "Board",
+   "package": "os2game-gameshub",
+   "version": "1.4.0r1",
+   "description": "22 games in one window: chess, reversi, draughts, solitaire, Mahjong, sudoku, minesweeper, Sea Battle and more.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-GamesHub",
+   "controls": [
+    [
+     "Mouse",
+     "Pick a game and play it"
+    ],
+    [
+     "Tab / Space",
+     "Choose from the keyboard"
+    ]
+   ]
+  },
+  {
    "id": "gemdropx",
    "title": "GemDropX",
    "category": "Puzzle",

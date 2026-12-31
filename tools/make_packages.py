@@ -19,7 +19,8 @@ VM_ROOT = "D:/Projects"  # the Projects folder as the ArcaOS build machine sees 
 SDL_PACKAGES = {"sdl3.dll": "sdl3.dll", "sdl3img.dll": "sdl3img.dll", "sdl3mix.dll": "sdl3mix.dll",
                 "sdl3ttf.dll": "sdl3ttf.dll", "sdl3net.dll": "sdl3net.dll"}
 # ids and titles that do not follow from the repository name
-NAMES = {"SudokuQt": ("sudokuqt", "Sudoku Qt"),
+NAMES = {"GamesHub": ("gameshub", "Games Hub"),
+         "SudokuQt": ("sudokuqt", "Sudoku Qt"),
          "StackAndConquer": ("stackandconquer", "Stack And Conquer"),
          "CINES": ("cines", "CINES Chess"),
          "SimonTathamPuzzles": ("puzzles", "Simon Tatham's Puzzles"),

@@ -28,6 +28,7 @@ OWN = {
     "connect": "GAME-QT-PUZZLE-Connect/icon/icon.ico",
     "sudokuqt": "GAME-QT-PUZZLE-SudokuQt/sudoku/icons/sudoku.png",
     "q5go": "GAME-QT-BOARD-q5Go/src/images/Bowl.ico",
+    "gameshub": "_ports/icons/gameshub.png",
     "tttfh": "GAME-QT-BOARD-TicTacToeFromHell/tttfh.png",
     "patience": "GAME-QT-CARDS-Patience/icon.ico",
     "libremines": "GAME-QT-BOARD-LibreMines/share/icons/libremines.ico",

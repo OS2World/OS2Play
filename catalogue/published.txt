@@ -33,6 +33,7 @@ einstein
 fairseabattle
 formido
 gameoflife
+gameshub
 gemdropx
 gilbert
 glpeces

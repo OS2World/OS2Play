@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Games Hub",
+   "text": "22 games in one window, from chess and solitaire to Mahjong."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Connect",
    "text": "Join the dots with paths that fill the board."
   },
