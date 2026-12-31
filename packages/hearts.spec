@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-hearts
-Version:        1.9.7r1
+Version:        1.9.7r2
 Release:        3%{?dist}
 Summary:        Hearts (Qt 6 game for OS/2)
 License:        MIT
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       stdcpp6.dll
 
 %description
@@ -27,9 +28,9 @@ Hearts for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/hearts %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-CARDS-Hearts/dist/hearts-1.9.7r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-CARDS-Hearts/dist/hearts-1.9.7r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/hearts-1.9.7r1/. %{buildroot}%{_prefix}/games/os2/hearts/
+cp -R stage/hearts-1.9.7r2/. %{buildroot}%{_prefix}/games/os2/hearts/
 cat > %{buildroot}%{_datadir}/os2play/games/hearts.json <<'EOF'
 {"id": "hearts", "dir": "/@unixroot/usr/games/os2/hearts", "run": "hearts.exe"}
 EOF

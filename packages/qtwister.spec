@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-qtwister
-Version:        1.02r1
+Version:        1.02r2
 Release:        3%{?dist}
 Summary:        qTwister (Qt 6 game for OS/2)
 License:        GPL-3.0
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       qt6-qtsvg
 Requires:       stdcpp6.dll
 
@@ -28,9 +29,9 @@ qTwister for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/qtwister %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-qTwister/dist/qtwister-1.02r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-qTwister/dist/qtwister-1.02r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/qtwister-1.02r1/. %{buildroot}%{_prefix}/games/os2/qtwister/
+cp -R stage/qtwister-1.02r2/. %{buildroot}%{_prefix}/games/os2/qtwister/
 cat > %{buildroot}%{_datadir}/os2play/games/qtwister.json <<'EOF'
 {"id": "qtwister", "dir": "/@unixroot/usr/games/os2/qtwister", "run": "qtwister.exe"}
 EOF
@@ -39,6 +40,13 @@ EOF
 %dir "%{_prefix}/games/os2/qtwister"
 %dir "%{_prefix}/games/os2/qtwister/icons"
 %dir "%{_prefix}/games/os2/qtwister/pictures"
+%dir "%{_prefix}/games/os2/qtwister/sounds"
+%dir "%{_prefix}/games/os2/qtwister/sounds/en"
+%dir "%{_prefix}/games/os2/qtwister/sounds/en/female"
+%dir "%{_prefix}/games/os2/qtwister/sounds/en/male"
+%dir "%{_prefix}/games/os2/qtwister/sounds/ru"
+%dir "%{_prefix}/games/os2/qtwister/sounds/ru/female"
+%dir "%{_prefix}/games/os2/qtwister/sounds/ru/male"
 %config(noreplace) "%{_prefix}/games/os2/qtwister/COPYING"
 %config(noreplace) "%{_prefix}/games/os2/qtwister/README.md"
 %config(noreplace) "%{_prefix}/games/os2/qtwister/icons/qtwister_logo_128.png"
@@ -57,4 +65,70 @@ EOF
 %config(noreplace) "%{_prefix}/games/os2/qtwister/pictures/right_foot.svg"
 %config(noreplace) "%{_prefix}/games/os2/qtwister/pictures/right_hand.svg"
 "%{_prefix}/games/os2/qtwister/qtwister.exe"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/btn.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/en-espeak.sh"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/lhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/female/rhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/lhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/en/male/rhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/lhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/female/rhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/lhy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rfb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rfg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rfr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rfy.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rhb.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rhg.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rhr.wav"
+%config(noreplace) "%{_prefix}/games/os2/qtwister/sounds/ru/male/rhy.wav"
 %{_datadir}/os2play/games/qtwister.json

@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-blubbels
-Version:        1.0r1
+Version:        1.0r2
 Release:        3%{?dist}
 Summary:        Blubbels (Qt 6 game for OS/2)
 License:        GPL-2.0-or-later
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       stdcpp6.dll
 
 %description
@@ -27,9 +28,9 @@ Blubbels for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/blubbels %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-Blubbels/dist/blubbels-1.0r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-Blubbels/dist/blubbels-1.0r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/blubbels-1.0r1/. %{buildroot}%{_prefix}/games/os2/blubbels/
+cp -R stage/blubbels-1.0r2/. %{buildroot}%{_prefix}/games/os2/blubbels/
 cat > %{buildroot}%{_datadir}/os2play/games/blubbels.json <<'EOF'
 {"id": "blubbels", "dir": "/@unixroot/usr/games/os2/blubbels", "run": "blubbels.exe"}
 EOF
@@ -38,6 +39,7 @@ EOF
 %dir "%{_prefix}/games/os2/blubbels"
 %config(noreplace) "%{_prefix}/games/os2/blubbels/COPYING"
 %config(noreplace) "%{_prefix}/games/os2/blubbels/README.md"
+%config(noreplace) "%{_prefix}/games/os2/blubbels/blubb.wav"
 "%{_prefix}/games/os2/blubbels/blubbels.exe"
 %config(noreplace) "%{_prefix}/games/os2/blubbels/blubbels_de.qm"
 %{_datadir}/os2play/games/blubbels.json

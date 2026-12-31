@@ -940,11 +940,6 @@
   "GPL-2.0-or-later"
  ],
  [
-  "GAME-QT-PUZZLE-Blubbels",
-  "Remove groups of bubbles of the same colour. No sound in this build.",
-  "GPL-2.0-or-later"
- ],
- [
   "GAME-QT-PUZZLE-nPuzzle",
   "A sliding picture puzzle and jigsaw that uses your own pictures.",
   "BSD-3-Clause"
@@ -955,11 +950,6 @@
   "GPL-3.0"
  ],
  [
-  "GAME-QT-DICE-Nem-Nem",
-  "A dice game like Yahtzee against the computer. In French and English; no sound in this build.",
-  "GPL-3.0"
- ],
- [
   "GAME-QT-CARDS-QSoloCards",
   "A collection of solitaire card games: Spider, FreeCell, Klondike, Yukon and more.",
   "GPL-3.0-or-later"
@@ -967,16 +957,6 @@
  [
   "GAME-QT-EDUCATIONAL-QeoDart",
   "A geography game: find places on the map.",
-  "GPL-3.0-or-later"
- ],
- [
-  "GAME-QT-BOARD-qTwister",
-  "The spinner for a game of Twister. No sound in this build.",
-  "GPL-3.0"
- ],
- [
-  "GAME-QT-PUZZLE-QtMind",
-  "Mastermind with a built-in solver. No sound in this build.",
   "GPL-3.0-or-later"
  ],
  [
@@ -992,11 +972,6 @@
  [
   "GAME-QT-PUZZLE-Tetzle",
   "A jigsaw puzzle that uses four-square pieces, made from your own pictures.",
-  "GPL-3.0-or-later"
- ],
- [
-  "GAME-QT-BOARD-LibreMines",
-  "A minesweeper with themes, difficulty levels and high scores. No sound in this build.",
   "GPL-3.0-or-later"
  ],
  [
@@ -1035,13 +1010,38 @@
   "Apache-2.0"
  ],
  [
-  "GAME-QT-CARDS-Hearts",
-  "The card game Hearts against three computer players. Sound and online play are not included.",
-  "MIT"
- ],
- [
   "GAME-QT-PUZZLE-QNetWalk",
   "Turn the pieces of cable until every computer is connected to the server.",
   "GPL-2.0"
+ ],
+ [
+  "GAME-QT-PUZZLE-Blubbels",
+  "Remove groups of bubbles of the same colour.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-DICE-Nem-Nem",
+  "A dice game like Yahtzee against the computer. In French and English.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-BOARD-qTwister",
+  "The spinner for a game of Twister.",
+  "GPL-3.0"
+ ],
+ [
+  "GAME-QT-PUZZLE-QtMind",
+  "Mastermind with a built-in solver.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-LibreMines",
+  "A minesweeper with themes, difficulty levels and high scores.",
+  "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-CARDS-Hearts",
+  "The card game Hearts against three computer players. Online play is not included.",
+  "MIT"
  ]
 ]

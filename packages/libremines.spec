@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-libremines
-Version:        3.1.0r1
+Version:        3.1.0r2
 Release:        3%{?dist}
 Summary:        LibreMines (Qt 6 game for OS/2)
 License:        GPL-3.0-or-later
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       stdcpp6.dll
 
 %description
@@ -27,9 +28,9 @@ LibreMines for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/libremines %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-LibreMines/dist/libremines-3.1.0r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-LibreMines/dist/libremines-3.1.0r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/libremines-3.1.0r1/. %{buildroot}%{_prefix}/games/os2/libremines/
+cp -R stage/libremines-3.1.0r2/. %{buildroot}%{_prefix}/games/os2/libremines/
 cat > %{buildroot}%{_datadir}/os2play/games/libremines.json <<'EOF'
 {"id": "libremines", "dir": "/@unixroot/usr/games/os2/libremines", "run": "libremines.exe"}
 EOF

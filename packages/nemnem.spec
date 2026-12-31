@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-nemnem
-Version:        2011.03.2r1
+Version:        2011.03.2r2
 Release:        3%{?dist}
 Summary:        Nem-Nem (Qt 6 game for OS/2)
 License:        GPL-3.0
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       stdcpp6.dll
 
 %description
@@ -27,9 +28,9 @@ Nem-Nem for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/nemnem %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-DICE-Nem-Nem/dist/nemnem-2011.03.2r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-DICE-Nem-Nem/dist/nemnem-2011.03.2r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/nemnem-2011.03.2r1/. %{buildroot}%{_prefix}/games/os2/nemnem/
+cp -R stage/nemnem-2011.03.2r2/. %{buildroot}%{_prefix}/games/os2/nemnem/
 cat > %{buildroot}%{_datadir}/os2play/games/nemnem.json <<'EOF'
 {"id": "nemnem", "dir": "/@unixroot/usr/games/os2/nemnem", "run": "nemnem.exe"}
 EOF

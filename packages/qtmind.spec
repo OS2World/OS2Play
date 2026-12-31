@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-qtmind
-Version:        0.8.2r1
+Version:        0.8.2r2
 Release:        3%{?dist}
 Summary:        QtMind (Qt 6 game for OS/2)
 License:        GPL-3.0-or-later
@@ -16,6 +16,7 @@ Requires:       libcn0.dll
 Requires:       libcx
 Requires:       qt6-qtbase
 Requires:       qt6-qtbase-gui
+Requires:       qt6-qtmultimedia
 Requires:       stdcpp6.dll
 
 %description
@@ -27,9 +28,9 @@ QtMind for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/qtmind %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-QtMind/dist/qtmind-0.8.2r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-QtMind/dist/qtmind-0.8.2r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/qtmind-0.8.2r1/. %{buildroot}%{_prefix}/games/os2/qtmind/
+cp -R stage/qtmind-0.8.2r2/. %{buildroot}%{_prefix}/games/os2/qtmind/
 cat > %{buildroot}%{_datadir}/os2play/games/qtmind.json <<'EOF'
 {"id": "qtmind", "dir": "/@unixroot/usr/games/os2/qtmind", "run": "qtmind.exe"}
 EOF
