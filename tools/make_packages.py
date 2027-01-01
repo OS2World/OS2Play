@@ -10,6 +10,7 @@ import json
 import os
 import re
 import struct
+import sys
 import time
 import zipfile
 
@@ -233,6 +234,10 @@ for g in offered:
     if g["id"] in controls:
         g["controls"] = controls[g["id"]]
 assert len(offered) == len(published) and all(g["license"] != "not declared" for g in offered)
+# A damaged published.txt must not silently shrink the catalogue.
+with open(os.path.join(ROOT, "catalogue", "catalogue.json"), encoding="utf-8") as f:
+    lost = {g["id"] for g in json.load(f)["games"]} - {g["id"] for g in offered}
+assert not lost or "--drop" in sys.argv, "games would leave the catalogue: %s" % sorted(lost)
 with open(os.path.join(ROOT, "catalogue", "catalogue.json"), "w", newline="\n", encoding="utf-8") as f:
     json.dump({"format": 1, "games": sorted(offered, key=lambda g: g["title"].lower())}, f, indent=1)
 

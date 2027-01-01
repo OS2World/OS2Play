@@ -2,6 +2,2302 @@
  "format": 1,
  "games": [
   {
+   "id": "2h4u",
+   "title": "2H4U",
+   "category": "Puzzle",
+   "package": "os2game-2h4u",
+   "version": "1.3r6",
+   "description": "An open source game, and a mix between a Tetris-like game and a wall breaker. It requires good reflexes, coordination, and ambidexters should have some advantages.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-2H4U",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move / rotate block"
+    ],
+    [
+     "Space",
+     "Drop block"
+    ],
+    [
+     "Esc",
+     "Pause / menu"
+    ]
+   ]
+  },
+  {
+   "id": "2pong",
+   "title": "2Pong",
+   "category": "Strategy",
+   "package": "os2game-2pong",
+   "version": "1.0.1a.r5",
+   "description": "A pong clone. However, there is one visible difference from the regular pong - it is played with two balls instead of one.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-2Pong",
+   "controls": [
+    [
+     "Mouse or arrows",
+     "Move paddle"
+    ],
+    [
+     "Esc",
+     "Quit match / back"
+    ]
+   ]
+  },
+  {
+   "id": "54321",
+   "title": "54321",
+   "category": "Puzzle",
+   "package": "os2game-54321",
+   "version": "r4",
+   "description": "54321 is five games in four-, three-, or two-dimensions for one player. 54321 takes five classic two-dimensional puzzle games and extends them into three and four dimensions. For more information, see the help within the game.",
+   "license": "Freeware, no licence stated",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-54321"
+  },
+  {
+   "id": "abe",
+   "title": "Abe's Amazing Adventure",
+   "category": "Adventure",
+   "package": "os2game-abe",
+   "version": "1.2r4",
+   "description": "A scrolling, platform-jumping, key-collecting, ancient pyramid exploring game, vaguely in the style of similar games for the Commodore+4. The game is intended to show young people (I'm writing it for my son's birthday) all the cool games they missed.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ADVENTURE-Abe-s_Amazing_Adventure",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move / climb"
+    ],
+    [
+     "Space",
+     "Jump"
+    ],
+    [
+     "Enter",
+     "Use a balloon"
+    ],
+    [
+     "Esc",
+     "Quit"
+    ]
+   ]
+  },
+  {
+   "id": "airstrike",
+   "title": "AirStrike",
+   "category": "Action",
+   "package": "os2game-airstrike",
+   "version": "1.0p6r5",
+   "description": "A two-player aerial combat game. Fly biplanes, drop bombs, fire cannons, and dogfight against an opponent or an AI over a scrolling landscape \u2014 first player to 5 points wins.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-AirStrike",
+   "controls": [
+    [
+     "Arrow keys",
+     "Steer (right player)"
+    ],
+    [
+     "Enter",
+     "Fire (right player)"
+    ],
+    [
+     "W A S D",
+     "Steer (left player)"
+    ],
+    [
+     "Space",
+     "Fire (left player)"
+    ],
+    [
+     "Esc",
+     "Menu / pause"
+    ]
+   ]
+  },
+  {
+   "id": "alizarintetris",
+   "title": "Alizarin Tetris",
+   "category": "Puzzle",
+   "package": "os2game-alizarintetris",
+   "version": "1.0.7r5",
+   "description": "Alizarin Tetris is a Tetris-like game with a twist for Unix, Win32 and BeOS systems. It includes multi-player support, user-extensible color, shape and sound styles, can use TCP/IP networking and features a few different AI opponents. It was written using the SDL Library. ",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Alizarin_Tetris",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move, rotate, drop (player 2)"
+    ],
+    [
+     "A D W S",
+     "Left, right, rotate, drop (player 1)"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "Q",
+     "Quit"
+    ]
+   ]
+  },
+  {
+   "id": "amoebax",
+   "title": "Amoebax",
+   "category": "Puzzle",
+   "package": "os2game-amoebax",
+   "version": "0.2.1r3",
+   "description": "Amoebax is a cute and addictive action-puzzle game.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Amoebax",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Down",
+     "Push down"
+    ],
+    [
+     "Up, Right Ctrl",
+     "Rotate clockwise"
+    ],
+    [
+     "Left Ctrl",
+     "Rotate the other way"
+    ],
+    [
+     "Esc",
+     "Pause"
+    ]
+   ]
+  },
+  {
+   "id": "amphetamine",
+   "title": "Amphetamine",
+   "category": "Action",
+   "package": "os2game-amphetamine",
+   "version": "1.1r4",
+   "description": "Amphetamine is a cool Jump'n Run game offering some unique visual effects.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Amphetamine",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Space",
+     "Jump"
+    ],
+    [
+     "Left Ctrl",
+     "Fire"
+    ],
+    [
+     "Tab",
+     "Press buttons"
+    ],
+    [
+     "Esc",
+     "Menu"
+    ]
+   ]
+  },
+  {
+   "id": "anagramarama",
+   "title": "Anagramarama",
+   "category": "Puzzle",
+   "package": "os2game-anagramarama",
+   "version": "0.9r4",
+   "description": "A multi-platform, multi-lingual anagram finding game.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Anagramarama",
+   "controls": [
+    [
+     "a - z",
+     "Pick a letter"
+    ],
+    [
+     "Space",
+     "Shuffle"
+    ],
+    [
+     "Esc",
+     "Clear the guess"
+    ],
+    [
+     "Mouse",
+     "Click letters and buttons"
+    ]
+   ]
+  },
+  {
+   "id": "anarch",
+   "title": "Anarch",
+   "category": "Action",
+   "package": "os2game-anarch",
+   "version": "1.1dr3",
+   "description": "A very small public domain 1990s style first person shooter.",
+   "license": "CC0-1.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Anarch"
+  },
+  {
+   "id": "atomiks",
+   "title": "Atomiks",
+   "category": "Puzzle",
+   "package": "os2game-atomiks",
+   "version": "1.0.4.1r4",
+   "description": "Atomiks port to OS/2. Atomiks is a faithful remake of, and a tribute to, Atomix, a classic puzzle game",
+   "license": "GPL program; Atomix artwork used with permission",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Atomiks",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move cursor"
+    ],
+    [
+     "Enter",
+     "Pick up / drop atom"
+    ],
+    [
+     "Home / End",
+     "First / last level"
+    ],
+    [
+     "Esc",
+     "Level select"
+    ]
+   ]
+  },
+  {
+   "id": "barrage",
+   "title": "Barrage",
+   "category": "Action",
+   "package": "os2game-barrage",
+   "version": "1.0.8r2",
+   "description": "An artillery shooting range: hit as many targets as you can in three minutes. Played with the mouse.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Barrage"
+  },
+  {
+   "id": "berusky",
+   "title": "Berusky",
+   "category": "Puzzle",
+   "package": "os2game-berusky",
+   "version": "1.7.2r3",
+   "description": "Advanced sokoban clone with nice graphics",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Berusky",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move the bug"
+    ],
+    [
+     "Shift+arrows",
+     "Move fast"
+    ],
+    [
+     "F1",
+     "Help"
+    ],
+    [
+     "F2 / F3",
+     "Save / load level"
+    ]
+   ]
+  },
+  {
+   "id": "biniax2",
+   "title": "Biniax-2",
+   "category": "Puzzle",
+   "package": "os2game-biniax2",
+   "version": "1.30r4",
+   "description": "Biniax-2 is a game of logic and reaction. The 3 game modes allow you to play against the time, pure tactical play or challenge with a friend in a multiplayer game. Biniax series are also child-friendly games no kills, no violence, no weapons.",
+   "license": "Zlib",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Biniax-2",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "W A S D",
+     "Move player 2"
+    ],
+    [
+     "Space",
+     "Shield (realtime mode)"
+    ],
+    [
+     "Enter",
+     "Select"
+    ],
+    [
+     "Esc",
+     "Back / pause"
+    ]
+   ]
+  },
+  {
+   "id": "blobwars",
+   "title": "Blob Wars: Metal Blob Solid",
+   "category": "Action",
+   "package": "os2game-blobwars",
+   "version": "2.00r3",
+   "description": "Metal Blob Solid is a 2D platform game, the first in the Blobwars series. You take on the role of a fearless Blob agent, Bob, who's mission is to infiltrate various enemy bases and rescue as many MIAs as possible, while battling many vicious aliens.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Blobwars_Metal_Blob_Solid",
+   "controls": [
+    [
+     "Arrows or W A S D",
+     "Move"
+    ],
+    [
+     "Space",
+     "Jump"
+    ],
+    [
+     "Ctrl",
+     "Fire"
+    ],
+    [
+     "Esc",
+     "Back / menu"
+    ]
+   ]
+  },
+  {
+   "id": "bloqus",
+   "title": "Bloqus",
+   "category": "Puzzle",
+   "package": "os2game-bloqus",
+   "version": "1.0.0r1",
+   "description": "A polyomino board game for up to four players or against the computer.",
+   "license": "CECILL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Bloqus",
+   "controls": [
+    [
+     "Mouse",
+     "Drag pieces onto the board"
+    ]
+   ]
+  },
+  {
+   "id": "blubbels",
+   "title": "Blubbels",
+   "category": "Puzzle",
+   "package": "os2game-blubbels",
+   "version": "1.0r2",
+   "description": "Remove groups of bubbles of the same colour.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Blubbels",
+   "controls": [
+    [
+     "Mouse",
+     "Click a group of bubbles"
+    ]
+   ]
+  },
+  {
+   "id": "bomberclone",
+   "title": "BomberClone",
+   "category": "Action",
+   "package": "os2game-bomberclone",
+   "version": "0.12.0r2",
+   "description": "This is an open source clone of the classic \"Bomber Man\" game.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-BomberClone",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "Space",
+     "Drop bomb"
+    ]
+   ]
+  },
+  {
+   "id": "cdogs",
+   "title": "C-Dogs SDL",
+   "category": "Action",
+   "package": "os2game-cdogs",
+   "version": "2.4.0r1",
+   "description": "C-Dogs SDL, an overhead run-and-gun game.",
+   "license": "GPL-2.0 (data under Creative Commons licences)",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-C-Dogs",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move (player 2 by default)"
+    ],
+    [
+     "Keypad Enter",
+     "Join and confirm"
+    ],
+    [
+     "Enter",
+     "Choose in menus"
+    ],
+    [
+     "Esc",
+     "Menu / back"
+    ]
+   ]
+  },
+  {
+   "id": "caph",
+   "title": "Caph",
+   "category": "Educational",
+   "package": "os2game-caph",
+   "version": "1.1r5",
+   "description": "It is a sandbox game, based on physics. The game aim is to make contact red object with green object. You can use various objects, solid, wire (rope), and bendable objects. Gravitation will help you.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph"
+  },
+  {
+   "id": "cines",
+   "title": "CINES Chess",
+   "category": "Board",
+   "package": "os2game-cines",
+   "version": "2.0.0r1",
+   "description": "Chess against a built-in computer player or a friend, with puzzles and game review.",
+   "license": "Apache-2.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-CINES",
+   "controls": [
+    [
+     "Mouse",
+     "Move the pieces"
+    ],
+    [
+     "F6, arrows, Enter",
+     "Play with the keyboard"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ]
+   ]
+  },
+  {
+   "id": "circuslinux",
+   "title": "CircusLinux",
+   "category": "Action",
+   "package": "os2game-circuslinux",
+   "version": "1.0.3",
+   "description": "Bounce circus clowns off a teeter-totter to pop rows of balloons; one or two players.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-CircusLinux",
+   "controls": [
+    [
+     "Left / Right or mouse",
+     "Move"
+    ],
+    [
+     "Enter / click",
+     "Start"
+    ],
+    [
+     "G",
+     "Grab the mouse"
+    ],
+    [
+     "Esc",
+     "Quit the game"
+    ]
+   ]
+  },
+  {
+   "id": "colorcode",
+   "title": "ColorCode",
+   "category": "Puzzle",
+   "package": "os2game-colorcode",
+   "version": "0.8.7r1",
+   "description": "Guess the hidden row of colours, like Mastermind.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-ColorCode",
+   "controls": [
+    [
+     "Mouse",
+     "Place the colours"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "F1",
+     "Help"
+    ]
+   ]
+  },
+  {
+   "id": "connect",
+   "title": "Connect",
+   "category": "Puzzle",
+   "package": "os2game-connect",
+   "version": "1.0r1",
+   "description": "Join the dots of the same colour with paths that fill the whole board. 20 levels and a solver.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Connect",
+   "controls": [
+    [
+     "Mouse",
+     "Drag from dot to dot"
+    ],
+    [
+     "F2",
+     "Restart"
+    ],
+    [
+     "Page Up / Down",
+     "Other level"
+    ],
+    [
+     "F5",
+     "Show the solution"
+    ]
+   ]
+  },
+  {
+   "id": "connectagram",
+   "title": "Connectagram",
+   "category": "Puzzle",
+   "package": "os2game-connectagram",
+   "version": "1.3.10r2",
+   "description": "A word puzzle: unscramble crossing words.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Connectagram",
+   "controls": [
+    [
+     "Mouse",
+     "Move letters"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "H",
+     "Hint"
+    ]
+   ]
+  },
+  {
+   "id": "cutechess",
+   "title": "Cute Chess",
+   "category": "Board",
+   "package": "os2game-cutechess",
+   "version": "1.5.1r1",
+   "description": "Chess board and tournament manager. Plays between two people, or against a UCI/Xboard engine you add.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-CuteChess",
+   "controls": [
+    [
+     "Mouse",
+     "Drag or click the pieces"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ]
+   ]
+  },
+  {
+   "id": "cutegomoku",
+   "title": "CuteGomoku",
+   "category": "Board",
+   "package": "os2game-cutegomoku",
+   "version": "0.2.2r2",
+   "description": "Gomoku (five in a row) against the computer.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-CuteGomoku",
+   "controls": [
+    [
+     "Mouse",
+     "Click to place a stone"
+    ]
+   ]
+  },
+  {
+   "id": "cutemaze",
+   "title": "CuteMaze",
+   "category": "Puzzle",
+   "package": "os2game-cutemaze",
+   "version": "1.3.7r1",
+   "description": "A maze game seen from above: find all the targets. Needs the qt6-qtsvg package.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-CuteMaze",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "Space",
+     "Drop a flag"
+    ],
+    [
+     "P",
+     "Pause"
+    ]
+   ]
+  },
+  {
+   "id": "cuyo",
+   "title": "Cuyo",
+   "category": "Puzzle",
+   "package": "os2game-cuyo",
+   "version": "2.1.0r5",
+   "description": "Cuyo, a Tetris-style puzzle game for up to two players.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Cuyo",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move, turn, drop (player 2)"
+    ],
+    [
+     "A D W S",
+     "Left, right, turn, down (player 1)"
+    ]
+   ]
+  },
+  {
+   "id": "davegnukem",
+   "title": "Dave Gnukem",
+   "category": "Action",
+   "package": "os2game-davegnukem",
+   "version": "1.0.3r4",
+   "description": "A retro 2D platform shooter in the style of the first Duke Nukem.",
+   "license": "MIT (data: MIT or GPL)",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Dave_Gnukem",
+   "controls": [
+    [
+     "Ctrl",
+     "Jump"
+    ],
+    [
+     "Up",
+     "Open doors, use lifts"
+    ],
+    [
+     "Esc",
+     "Menu"
+    ]
+   ]
+  },
+  {
+   "id": "dd2",
+   "title": "DD2",
+   "category": "Action",
+   "package": "os2game-dd2",
+   "version": "0.2.2b_r4",
+   "description": "Dodgin Diamonds 2D Vertical Scrolling space shooter.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAMES-SDL-ACTION-DD2",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move (player 1)"
+    ],
+    [
+     "Space",
+     "Fire (player 1)"
+    ],
+    [
+     "W A S D",
+     "Move (player 2)"
+    ],
+    [
+     "Left Ctrl",
+     "Fire (player 2)"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Menu"
+    ]
+   ]
+  },
+  {
+   "id": "donceferino",
+   "title": "DonCeferino",
+   "category": "Action",
+   "package": "os2game-donceferino",
+   "version": "0.97.8r5",
+   "description": "A game similar to the classic Super Pang. Don Ceferino Haza\u00f1a is a gaucho from Argentina who must rescue his cow from the aliens. In the best Super Pang style, in this game the most important thing is the skill of the player.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-DonCeferino"
+  },
+  {
+   "id": "edgar",
+   "title": "Edgar",
+   "category": "Action",
+   "package": "os2game-edgar",
+   "version": "1.38r1",
+   "description": "The Legend of Edgar, a 2D platform adventure: a young knight searches for his missing father.",
+   "license": "GPL-2.0-or-later code; music and sounds under their own licences",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Edgar",
+   "controls": [
+    [
+     "Arrow keys",
+     "Walk and climb"
+    ],
+    [
+     "Space",
+     "Jump, next dialog"
+    ],
+    [
+     "Left Ctrl",
+     "Attack"
+    ],
+    [
+     "Left Alt",
+     "Block"
+    ],
+    [
+     "C",
+     "Interact"
+    ],
+    [
+     "A",
+     "Use item"
+    ],
+    [
+     "Z",
+     "Inventory"
+    ],
+    [
+     ", and .",
+     "Previous or next item"
+    ],
+    [
+     "P or Esc",
+     "Pause and menu"
+    ],
+    [
+     "Enter",
+     "Choose in menus"
+    ],
+    [
+     "F10",
+     "Screenshot"
+    ]
+   ]
+  },
+  {
+   "id": "einstein",
+   "title": "Einstein",
+   "category": "Puzzle",
+   "package": "os2game-einstein",
+   "version": "2.0",
+   "description": "A logic puzzle after the riddle attributed to Einstein: work out where each symbol goes from the clues. Played with the mouse. Needs the zlib package (z.dll).",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Einstein",
+   "controls": [
+    [
+     "Left button",
+     "Choose a card"
+    ],
+    [
+     "Right button",
+     "Exclude a card or remove a tip"
+    ],
+    [
+     "Esc",
+     "Back"
+    ]
+   ]
+  },
+  {
+   "id": "fairseabattle",
+   "title": "Fairseabattle",
+   "category": "Board",
+   "package": "os2game-fairseabattle",
+   "version": "1.0r2",
+   "description": "Battleship against the computer, which does not peek. Auto setup is on Ctrl+U in this port.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Fairseabattle",
+   "controls": [
+    [
+     "Mouse",
+     "Place ships and fire"
+    ],
+    [
+     "Ctrl+U",
+     "Auto setup"
+    ]
+   ]
+  },
+  {
+   "id": "fishfillets",
+   "title": "Fish Fillets NG",
+   "category": "Puzzle",
+   "package": "os2game-fishfillets",
+   "version": "1.0.1r1",
+   "description": "Fish Fillets NG, a puzzle game with two fish.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Fish_Fillets",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move the fish"
+    ],
+    [
+     "Space",
+     "Switch fish"
+    ],
+    [
+     "Tab, Enter",
+     "Choose and open a level"
+    ],
+    [
+     "F2 / F3",
+     "Save / load"
+    ],
+    [
+     "Backspace",
+     "Restart the level"
+    ],
+    [
+     "Esc",
+     "Back to the map"
+    ]
+   ]
+  },
+  {
+   "id": "formido",
+   "title": "Formido",
+   "category": "Action",
+   "package": "os2game-formido",
+   "version": "1.0.1r6",
+   "description": "Formido is one of those games, where you are loaded with some guns and you go shooting different things.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Formido",
+   "controls": [
+    [
+     "Up / Down",
+     "Forwards / backwards"
+    ],
+    [
+     "Left / Right",
+     "Turn"
+    ],
+    [
+     "Left Ctrl",
+     "Shoot"
+    ],
+    [
+     "Right Shift",
+     "Special"
+    ]
+   ]
+  },
+  {
+   "id": "gameoflife",
+   "title": "GameOfLife",
+   "category": "Board",
+   "package": "os2game-gameoflife",
+   "version": "0.20.0r1",
+   "description": "Conway's Game of Life.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-GameOfLife",
+   "controls": [
+    [
+     "Mouse",
+     "Set and clear cells"
+    ]
+   ]
+  },
+  {
+   "id": "gameshub",
+   "title": "Games Hub",
+   "category": "Board",
+   "package": "os2game-gameshub",
+   "version": "1.4.0r1",
+   "description": "22 games in one window: chess, reversi, draughts, solitaire, Mahjong, sudoku, minesweeper, Sea Battle and more.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-GamesHub",
+   "controls": [
+    [
+     "Mouse",
+     "Pick a game and play it"
+    ],
+    [
+     "Tab / Space",
+     "Choose from the keyboard"
+    ]
+   ]
+  },
+  {
+   "id": "gemdropx",
+   "title": "GemDropX",
+   "category": "Puzzle",
+   "package": "os2game-gemdropx",
+   "version": "0.9",
+   "description": "A match-three puzzle: catch falling gems and throw them back to make columns of three or more.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-GemDropX",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Down / Up",
+     "Grab / throw gems"
+    ],
+    [
+     "Q or Esc",
+     "Quit the game"
+    ]
+   ]
+  },
+  {
+   "id": "gilbert",
+   "title": "Gilbert and the Doors",
+   "category": "Action",
+   "package": "os2game-gilbert",
+   "version": "2.2.3r5",
+   "description": "A 2D Platform game. ",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Gilbert_and_the_Doors",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Left Shift",
+     "Jump"
+    ],
+    [
+     "Left Ctrl",
+     "Action"
+    ],
+    [
+     "Esc",
+     "Menu"
+    ]
+   ]
+  },
+  {
+   "id": "glpeces",
+   "title": "Glpeces",
+   "category": "Puzzle",
+   "package": "os2game-glpeces",
+   "version": "5.2r2",
+   "description": "Tangram and similar puzzles with thousands of figures to build.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Glpeces",
+   "controls": [
+    [
+     "Mouse",
+     "Move and turn the pieces"
+    ]
+   ]
+  },
+  {
+   "id": "gottet",
+   "title": "Gottet",
+   "category": "Puzzle",
+   "package": "os2game-gottet",
+   "version": "1.2.8r1",
+   "description": "A falling-blocks game.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Gottet",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move and rotate"
+    ],
+    [
+     "P",
+     "Pause"
+    ]
+   ]
+  },
+  {
+   "id": "gravitation",
+   "title": "Gravitation",
+   "category": "Other",
+   "package": "os2game-gravitation",
+   "version": "3",
+   "description": "A short game about inspiration, work and family, by Jason Rohrer.",
+   "license": "Public domain",
+   "homepage": "https://github.com/OS2World/GAME-SDL-OTHER-Gravitation",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Space",
+     "Jump"
+    ],
+    [
+     "B",
+     "Picture size"
+    ],
+    [
+     "Q or Esc",
+     "Quit"
+    ]
+   ]
+  },
+  {
+   "id": "hearts",
+   "title": "Hearts",
+   "category": "Cards",
+   "package": "os2game-hearts",
+   "version": "1.9.7r2",
+   "description": "The card game Hearts against three computer players. Online play is not included.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-Hearts",
+   "controls": [
+    [
+     "Mouse",
+     "Pick cards to pass and play"
+    ]
+   ]
+  },
+  {
+   "id": "hexahop",
+   "title": "Hex-a-Hop",
+   "category": "Puzzle",
+   "package": "os2game-hexahop",
+   "version": "1.1.0",
+   "description": "A puzzle game on hexagonal tiles: jump so as to break all the green ones without stranding yourself.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Hex-a-Hop"
+  },
+  {
+   "id": "hexalate",
+   "title": "Hexalate",
+   "category": "Puzzle",
+   "package": "os2game-hexalate",
+   "version": "1.2.7r1",
+   "description": "A colour matching puzzle: turn and swap discs until the colours of neighbours agree.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Hexalate",
+   "controls": [
+    [
+     "Drag",
+     "Move circles"
+    ],
+    [
+     "Right click",
+     "Rotate circles"
+    ]
+   ]
+  },
+  {
+   "id": "hexglass",
+   "title": "HexGlass",
+   "category": "Puzzle",
+   "package": "os2game-hexglass",
+   "version": "1.2.2r2",
+   "description": "A falling-blocks game on a hexagonal grid.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-HexGlass",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move and rotate"
+    ],
+    [
+     "Space",
+     "Drop"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "N",
+     "New game"
+    ],
+    [
+     "1 - 5",
+     "Window size"
+    ]
+   ]
+  },
+  {
+   "id": "icebreaker",
+   "title": "IceBreaker",
+   "category": "Action",
+   "package": "os2game-icebreaker",
+   "version": "2.2.1",
+   "description": "Catch penguins on an iceberg by drawing lines that fence them into ever smaller areas. Played with the mouse.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-IceBreaker",
+   "controls": [
+    [
+     "Left button",
+     "Draw lines"
+    ],
+    [
+     "Right button",
+     "Vertical / horizontal"
+    ]
+   ]
+  },
+  {
+   "id": "iqpuzzle",
+   "title": "iQPuzzle",
+   "category": "Puzzle",
+   "package": "os2game-iqpuzzle",
+   "version": "1.5.1r1",
+   "description": "A pentomino puzzle: fit all the pieces onto the board.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-iQPuzzle",
+   "controls": [
+    [
+     "Left button",
+     "Drag the pieces"
+    ]
+   ]
+  },
+  {
+   "id": "jag",
+   "title": "JAG",
+   "category": "Puzzle",
+   "package": "os2game-jag",
+   "version": "0.3.8r2",
+   "description": "Arcade puzzle: swap pieces into rows of three or more and break all the targets before the time runs out.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-JAG",
+   "controls": [
+    [
+     "Mouse",
+     "Swap two neighbouring pieces, choose tools"
+    ],
+    [
+     "Esc",
+     "Pause / menu"
+    ]
+   ]
+  },
+  {
+   "id": "jumpnbump",
+   "title": "JumpnBump",
+   "category": "Action",
+   "package": "os2game-jumpnbump",
+   "version": "1.61r3",
+   "description": "Game. You're a cute little bunny and you have to avoid the other bunnies from stomping on you and at the same time try to stomp as many opponents as possible. ",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-JumpnBump"
+  },
+  {
+   "id": "kobodeluxe",
+   "title": "KoboDeluxe",
+   "category": "Action",
+   "package": "os2game-kobodeluxe",
+   "version": "0.5.1r5",
+   "description": "Kobo Deluxe is an enhanced version of Akira Higuchi's game XKobo for Un*x systems with X11.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-KoboDeluxe",
+   "controls": [
+    [
+     "Arrow keys",
+     "Steer the ship"
+    ],
+    [
+     "Shift / Ctrl",
+     "Fire"
+    ],
+    [
+     "Numpad 1 3 7 9",
+     "Diagonals"
+    ],
+    [
+     "Esc",
+     "Menu / pause"
+    ]
+   ]
+  },
+  {
+   "id": "kuklomenos",
+   "title": "Kuklomenos",
+   "category": "Action",
+   "package": "os2game-kuklomenos",
+   "version": "0.4.5r5",
+   "description": "An abstract shoot-em-up. Minimalistic graphics, short game-length. ",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Kuklomenos",
+   "controls": [
+    [
+     "Left / Right",
+     "Turn"
+    ],
+    [
+     "Up / Down",
+     "Aim"
+    ],
+    [
+     "1 2 3",
+     "Fire green / yellow / red"
+    ],
+    [
+     "4",
+     "Capture pod"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Menu"
+    ]
+   ]
+  },
+  {
+   "id": "lbreakouthd",
+   "title": "LBreakoutHD",
+   "category": "Action",
+   "package": "os2game-lbreakouthd",
+   "version": "1.2.4r2",
+   "description": "A polished breakout game: steer the paddle with mouse or keys, with many level sets, bonuses and a level editor.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-LBreakoutHD"
+  },
+  {
+   "id": "libremines",
+   "title": "LibreMines",
+   "category": "Board",
+   "package": "os2game-libremines",
+   "version": "3.1.0r2",
+   "description": "A minesweeper with themes, difficulty levels and high scores.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-LibreMines",
+   "controls": [
+    [
+     "Left / right click",
+     "Uncover / flag"
+    ]
+   ]
+  },
+  {
+   "id": "lopan",
+   "title": "Lopan",
+   "category": "Board",
+   "package": "os2game-lopan",
+   "version": "0.9r3",
+   "description": "Lopan is a game similar to Mahjong. It is a game when you have to unload all the titles to clean up the board.",
+   "license": "Freeware, no licence stated",
+   "homepage": "https://github.com/OS2World/GAME-SDL-BOARD-Lopan"
+  },
+  {
+   "id": "ltris",
+   "title": "LTris",
+   "category": "Puzzle",
+   "package": "os2game-ltris",
+   "version": "2.0.4r2",
+   "description": "A falling-blocks puzzle game with several modes, multiplayer on one keyboard and computer opponents.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-LTris"
+  },
+  {
+   "id": "luola",
+   "title": "Luola",
+   "category": "Action",
+   "package": "os2game-luola",
+   "version": "1.3.2r3",
+   "description": "Luola is a 2D arcade game where you fly a small V shaped ship in different kinds of levels.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Luola"
+  },
+  {
+   "id": "meritous",
+   "title": "Meritous",
+   "category": "Adventure",
+   "package": "os2game-meritous",
+   "version": "1.5",
+   "description": "An action-adventure dungeon crawl: explore thousands of rooms and fight monsters with a charged energy circuit.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ADVENTURE-Meritous",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "Space",
+     "Hold to charge, release to attack"
+    ],
+    [
+     "Tab",
+     "Map"
+    ],
+    [
+     "Esc",
+     "Exit"
+    ]
+   ]
+  },
+  {
+   "id": "minefield",
+   "title": "Minefield",
+   "category": "Puzzle",
+   "package": "os2game-minefield",
+   "version": "0.49er1",
+   "description": "A minesweeper game.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Minefield",
+   "controls": [
+    [
+     "Left / right click",
+     "Uncover / flag"
+    ]
+   ]
+  },
+  {
+   "id": "mirrormagic",
+   "title": "MirrorMagic",
+   "category": "Strategy",
+   "package": "os2game-mirrormagic",
+   "version": "3.3.0r2",
+   "description": "Open source arcade style game in the tradition of Deflektor (C64) or Mindbender (Amiga).",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-MirrorMagic"
+  },
+  {
+   "id": "multilotek",
+   "title": "Multilotek",
+   "category": "Cards",
+   "package": "os2game-multilotek",
+   "version": "1.0r1",
+   "description": "A lottery simulator: pick numbers and see whether they are drawn.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-Multilotek",
+   "controls": [
+    [
+     "Mouse",
+     "Choose numbers and draw"
+    ]
+   ]
+  },
+  {
+   "id": "nemnem",
+   "title": "Nem-Nem",
+   "category": "Dice",
+   "package": "os2game-nemnem",
+   "version": "2011.03.2r2",
+   "description": "A dice game like Yahtzee against the computer. In French and English.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-DICE-Nem-Nem",
+   "controls": [
+    [
+     "Mouse",
+     "Roll and keep dice"
+    ]
+   ]
+  },
+  {
+   "id": "npuzzle",
+   "title": "nPuzzle",
+   "category": "Puzzle",
+   "package": "os2game-npuzzle",
+   "version": "1.0.3r1",
+   "description": "A sliding picture puzzle and jigsaw that uses your own pictures.",
+   "license": "BSD-3-Clause",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-nPuzzle",
+   "controls": [
+    [
+     "Mouse",
+     "Move the pieces"
+    ]
+   ]
+  },
+  {
+   "id": "openpref",
+   "title": "OpenPref",
+   "category": "Cards",
+   "package": "os2game-openpref",
+   "version": "0.1.3r1",
+   "description": "The card game Preferans against two computer players.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-OpenPref"
+  },
+  {
+   "id": "passage",
+   "title": "Passage",
+   "category": "Other",
+   "package": "os2game-passage",
+   "version": "4",
+   "description": "A very short game about a life, by Jason Rohrer.",
+   "license": "Public domain",
+   "homepage": "https://github.com/OS2World/GAME-SDL-OTHER-Passage",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "B",
+     "Picture size"
+    ],
+    [
+     "Q or Esc",
+     "Quit"
+    ]
+   ]
+  },
+  {
+   "id": "patience",
+   "title": "Patience",
+   "category": "Cards",
+   "package": "os2game-patience",
+   "version": "1.03er1",
+   "description": "The classic Klondike solitaire card game, with high scores and undo.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-Patience",
+   "controls": [
+    [
+     "Mouse",
+     "Move the cards"
+    ]
+   ]
+  },
+  {
+   "id": "pege",
+   "title": "Peg-E",
+   "category": "Board",
+   "package": "os2game-pege",
+   "version": "1.3.7r1",
+   "description": "Peg solitaire with random boards: jump pegs until only one is left.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Peg-E",
+   "controls": [
+    [
+     "Mouse",
+     "Click to jump pegs"
+    ]
+   ]
+  },
+  {
+   "id": "pegsolitaire",
+   "title": "Peg-Solitaire",
+   "category": "Board",
+   "package": "os2game-pegsolitaire",
+   "version": "2.2r1",
+   "description": "The classic peg solitaire board puzzle with hundreds of boards and their solutions.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Peg-Solitaire",
+   "controls": [
+    [
+     "Mouse",
+     "Jump over a peg to remove it"
+    ]
+   ]
+  },
+  {
+   "id": "pentobi",
+   "title": "Pentobi",
+   "category": "Board",
+   "package": "os2game-pentobi",
+   "version": "8.2r1",
+   "description": "The board game Blokus against a strong computer player.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Pentobi",
+   "controls": [
+    [
+     "Mouse",
+     "Choose a piece and place it"
+    ],
+    [
+     "Ctrl+L",
+     "Computer plays"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ]
+   ]
+  },
+  {
+   "id": "q5go",
+   "title": "q5Go",
+   "category": "Board",
+   "package": "os2game-q5go",
+   "version": "2.1.3r1",
+   "description": "The board game Go: play on one screen or online, and study game records. Playing the computer needs a separate Go engine, which is not included.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-q5Go",
+   "controls": [
+    [
+     "Mouse",
+     "Place stones"
+    ]
+   ]
+  },
+  {
+   "id": "qball",
+   "title": "QBall",
+   "category": "Action",
+   "package": "os2game-qball",
+   "version": "1.4r1",
+   "description": "A breakout game: keep the ball up and clear the blocks.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-ACTION-QBall",
+   "controls": [
+    [
+     "Left / Right or mouse",
+     "Move the bat"
+    ],
+    [
+     "Esc",
+     "Back to the menu"
+    ]
+   ]
+  },
+  {
+   "id": "qbriscola",
+   "title": "QBriscola",
+   "category": "Cards",
+   "package": "os2game-qbriscola",
+   "version": "1.1r1",
+   "description": "The Italian card game Briscola, against the computer or another player on the network.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-QBriscola",
+   "controls": [
+    [
+     "Mouse",
+     "Click a card to play it"
+    ]
+   ]
+  },
+  {
+   "id": "qcheckers",
+   "title": "QCheckers",
+   "category": "Board",
+   "package": "os2game-qcheckers",
+   "version": "0.9.0r1",
+   "description": "Checkers (draughts) against the computer or another player.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-QCheckers",
+   "controls": [
+    [
+     "Mouse",
+     "Move the pieces"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "F1",
+     "Help"
+    ]
+   ]
+  },
+  {
+   "id": "qeodart",
+   "title": "QeoDart",
+   "category": "Educational",
+   "package": "os2game-qeodart",
+   "version": "2.0ar1",
+   "description": "A geography game: find places on the map.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-EDUCATIONAL-QeoDart",
+   "controls": [
+    [
+     "Mouse",
+     "Click the place on the map"
+    ]
+   ]
+  },
+  {
+   "id": "qnetwalk",
+   "title": "QNetWalk",
+   "category": "Puzzle",
+   "package": "os2game-qnetwalk",
+   "version": "1.9.0r2",
+   "description": "Turn the pieces of cable until every computer is connected to the server.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-QNetWalk",
+   "controls": [
+    [
+     "S",
+     "Sound on / off"
+    ],
+    [
+     "Mouse",
+     "Turn the pieces"
+    ],
+    [
+     "Arrows",
+     "Move the cursor"
+    ],
+    [
+     "Z / X",
+     "Turn left / right"
+    ],
+    [
+     "Space",
+     "Lock a piece"
+    ],
+    [
+     "N",
+     "New game"
+    ]
+   ]
+  },
+  {
+   "id": "qsolocards",
+   "title": "QSoloCards",
+   "category": "Cards",
+   "package": "os2game-qsolocards",
+   "version": "0.99.1r1",
+   "description": "A collection of solitaire card games: Spider, FreeCell, Klondike, Yukon and more.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-QSoloCards",
+   "controls": [
+    [
+     "Mouse",
+     "Move the cards"
+    ]
+   ]
+  },
+  {
+   "id": "qtdigits",
+   "title": "Qt Digits",
+   "category": "Puzzle",
+   "package": "os2game-qtdigits",
+   "version": "1.0r1",
+   "description": "Bulls and Cows: guess the secret four-digit number in fifteen attempts.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Qt_Digits",
+   "controls": [
+    [
+     "0-9 and Enter",
+     "Enter a four-digit number"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "F4",
+     "Records"
+    ]
+   ]
+  },
+  {
+   "id": "qtpairs",
+   "title": "Qt Pairs",
+   "category": "Puzzle",
+   "package": "os2game-qtpairs",
+   "version": "1.0r1",
+   "description": "Find the pairs: a memory game with sixteen cards and a table of records.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Qt_Pairs",
+   "controls": [
+    [
+     "Mouse",
+     "Turn a card"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "F4",
+     "Records"
+    ]
+   ]
+  },
+  {
+   "id": "qtmind",
+   "title": "QtMind",
+   "category": "Puzzle",
+   "package": "os2game-qtmind",
+   "version": "0.8.2r2",
+   "description": "Mastermind with a built-in solver.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-QtMind",
+   "controls": [
+    [
+     "Mouse",
+     "Place the pegs"
+    ]
+   ]
+  },
+  {
+   "id": "qtwister",
+   "title": "qTwister",
+   "category": "Board",
+   "package": "os2game-qtwister",
+   "version": "1.02r2",
+   "description": "The spinner for a game of Twister.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-qTwister",
+   "controls": [
+    [
+     "Mouse",
+     "Press Twist!"
+    ]
+   ]
+  },
+  {
+   "id": "quackle",
+   "title": "Quackle",
+   "category": "Board",
+   "package": "os2game-quackle",
+   "version": "1.1.0r1",
+   "description": "A crossword game with a strong computer opponent. Uses the public domain ENABLE word list; add bonus squares under Settings.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Quackle",
+   "controls": [
+    [
+     "Mouse",
+     "Click a square, type the word, Enter"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "Ctrl+T",
+     "Play the top choice"
+    ]
+   ]
+  },
+  {
+   "id": "rili",
+   "title": "Ri-li",
+   "category": "Puzzle",
+   "package": "os2game-rili",
+   "version": "3.1.6",
+   "description": "Drive a wooden toy train around the track and collect all the wagons.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Ri-li"
+  },
+  {
+   "id": "rockdodger",
+   "title": "RockDodger",
+   "category": "Action",
+   "package": "os2game-rockdodger",
+   "version": "1.1.4r4",
+   "description": "Dodge the rocks for as long as possible until you die. Kill greeblies to make the universe safe for non-greeblie life once again.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-RockDodger"
+  },
+  {
+   "id": "rocksndiamonds",
+   "title": "RocksnDiamonds",
+   "category": "Strategy",
+   "package": "os2game-rocksndiamonds",
+   "version": "4.3.6.0r2",
+   "description": "Rocks'n'Diamonds is a puzzle video game with elements of Boulder Dash, Supaplex, Emerald Mine, Solomon's Key, and Sokoban clone. ",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-RocksnDiamonds"
+  },
+  {
+   "id": "samegame",
+   "title": "Same Game",
+   "category": "Board",
+   "package": "os2game-samegame",
+   "version": "1.1.0r2",
+   "description": "Remove groups of balls of one colour: a Qt 6 version of the classic SameGame puzzle.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Same_Game",
+   "controls": [
+    [
+     "Mouse",
+     "Click groups of stones"
+    ],
+    [
+     "F2",
+     "New game"
+    ]
+   ]
+  },
+  {
+   "id": "sdlinvaders",
+   "title": "SDLInvaders",
+   "category": "Action",
+   "package": "os2game-sdlinvaders",
+   "version": "0.8.0r6",
+   "description": "Invaders game created with SDL.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SDLInvaders"
+  },
+  {
+   "id": "sdlroids",
+   "title": "SDLRoids",
+   "category": "Action",
+   "package": "os2game-sdlroids",
+   "version": "1.3.4r4",
+   "description": "Asteroids game SDL Clone.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SDLRoids"
+  },
+  {
+   "id": "sdlzombies",
+   "title": "sdlZombies",
+   "category": "Action",
+   "package": "os2game-sdlzombies",
+   "version": "1.0.0r6",
+   "description": "\"SdlZombies\" is based on a very old game who run on ZX81 (Sinclair).",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-sdlZombies",
+   "controls": [
+    [
+     "Arrows or mouse",
+     "Move the penguin"
+    ],
+    [
+     "K",
+     "Keyboard / mouse"
+    ],
+    [
+     "M or Ctrl",
+     "Map"
+    ],
+    [
+     "S or Shift",
+     "Sound volume"
+    ],
+    [
+     "Esc",
+     "Menu"
+    ]
+   ]
+  },
+  {
+   "id": "serptrain",
+   "title": "SerpTrain",
+   "category": "Puzzle",
+   "package": "os2game-serptrain",
+   "version": "0.6.0r1",
+   "description": "Guide coloured balls through a railway network to their goals. Comes with tutorials, levels and a level editor.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-SerpTrain",
+   "controls": [
+    [
+     "Mouse",
+     "Click the switches"
+    ]
+   ]
+  },
+  {
+   "id": "puzzles",
+   "title": "Simon Tatham's Puzzles",
+   "category": "Puzzle",
+   "package": "os2game-puzzles",
+   "version": "20261228r1",
+   "description": "About 40 puzzle games in one program: Simon Tatham's Portable Puzzle Collection with a new Qt 6 front end.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-SimonTathamPuzzles",
+   "controls": [
+    [
+     "Mouse",
+     "Left, right and middle buttons make the moves"
+    ],
+    [
+     "Arrows / Enter",
+     "Move and select"
+    ],
+    [
+     "F1",
+     "How to play"
+    ],
+    [
+     "F2",
+     "New game"
+    ],
+    [
+     "Ctrl+Z / Ctrl+Y",
+     "Undo / redo"
+    ],
+    [
+     "F5",
+     "Solve"
+    ]
+   ]
+  },
+  {
+   "id": "simsu",
+   "title": "Simsu",
+   "category": "Puzzle",
+   "package": "os2game-simsu",
+   "version": "1.4.8r1",
+   "description": "A Sudoku game with a puzzle generator.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Simsu",
+   "controls": [
+    [
+     "1 - 9",
+     "Enter a number"
+    ],
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "H",
+     "Highlight"
+    ],
+    [
+     "C",
+     "Check"
+    ],
+    [
+     "F2",
+     "Hint"
+    ]
+   ]
+  },
+  {
+   "id": "snakeme",
+   "title": "Snakeme",
+   "category": "Puzzle",
+   "package": "os2game-snakeme",
+   "version": "1.0.0r5",
+   "description": "Vintage snake game from year 2000",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Snakeme"
+  },
+  {
+   "id": "sopwith",
+   "title": "Sopwith",
+   "category": "Action",
+   "package": "os2game-sopwith",
+   "version": "2.9.0",
+   "description": "The classic 1984 biplane shoot-em-up: fly, bomb and dogfight over a scrolling landscape.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Sopwith",
+   "controls": [
+    [
+     ", / /",
+     "Pull up / down"
+    ],
+    [
+     "X / Z",
+     "Faster / slower"
+    ],
+    [
+     ".",
+     "Flip"
+    ],
+    [
+     "Space",
+     "Fire"
+    ],
+    [
+     "B",
+     "Bomb"
+    ],
+    [
+     "V / C",
+     "Missile / starburst"
+    ],
+    [
+     "H",
+     "Fly home"
+    ],
+    [
+     "S",
+     "Sound"
+    ]
+   ]
+  },
+  {
+   "id": "stackandconquer",
+   "title": "Stack And Conquer",
+   "category": "Board",
+   "package": "os2game-stackandconquer",
+   "version": "0.12.0r1",
+   "description": "A board game of building and conquering towers, against the computer or a friend.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-StackAndConquer",
+   "controls": [
+    [
+     "Mouse",
+     "Place and move stones"
+    ],
+    [
+     "Game > Settings",
+     "Choose human or computer players"
+    ]
+   ]
+  },
+  {
+   "id": "syasokoban",
+   "title": "Still Yet Another Sokoban",
+   "category": "Puzzle",
+   "package": "os2game-syasokoban",
+   "version": "1.02r3",
+   "description": "An implementation of the popular Sokoban puzzle game. The goal is to push the crates onto the designated squares without getting stuck. Crates can only be pushed forward.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "U",
+     "Undo"
+    ],
+    [
+     "R",
+     "Restart level"
+    ],
+    [
+     "N",
+     "Previous level"
+    ],
+    [
+     "S",
+     "Shadows"
+    ]
+   ]
+  },
+  {
+   "id": "syasokoban2",
+   "title": "Still Yet Another Sokoban 2",
+   "category": "Puzzle",
+   "package": "os2game-syasokoban2",
+   "version": "2.0.2r3",
+   "description": "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares",
+   "license": "GPL-2.0 or BSD",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Still_Yet_Another_Sokoban_2"
+  },
+  {
+   "id": "sudokuqt",
+   "title": "Sudoku Qt",
+   "category": "Puzzle",
+   "package": "os2game-sudokuqt",
+   "version": "1.0r1",
+   "description": "Sudoku with four difficulty levels, custom puzzles, marks, undo and a solver.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-SudokuQt",
+   "controls": [
+    [
+     "Mouse",
+     "Choose a cell"
+    ],
+    [
+     "W A S D",
+     "Move"
+    ],
+    [
+     "1-9",
+     "Enter a number"
+    ],
+    [
+     "Space",
+     "Pause"
+    ],
+    [
+     "Ctrl+Z / Ctrl+Y",
+     "Undo / redo"
+    ]
+   ]
+  },
+  {
+   "id": "suqoku",
+   "title": "Suqoku",
+   "category": "Puzzle",
+   "package": "os2game-suqoku",
+   "version": "0.68er1",
+   "description": "A Sudoku game with a puzzle generator.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Suqoku",
+   "controls": [
+    [
+     "1 - 9 or mouse",
+     "Enter a number"
+    ]
+   ]
+  },
+  {
+   "id": "tanglet",
+   "title": "Tanglet",
+   "category": "Puzzle",
+   "package": "os2game-tanglet",
+   "version": "1.6.10r1",
+   "description": "A word finding game on a grid of letters. Needs the zlib package.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Tanglet",
+   "controls": [
+    [
+     "Type",
+     "Enter words"
+    ],
+    [
+     "Ctrl+P",
+     "Pause"
+    ]
+   ]
+  },
+  {
+   "id": "tennix",
+   "title": "Tennix",
+   "category": "Action",
+   "package": "os2game-tennix",
+   "version": "1.3.4r2",
+   "description": "A simple 2D tennis game for one or two players, against the computer or on one keyboard.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Tennix"
+  },
+  {
+   "id": "tetzle",
+   "title": "Tetzle",
+   "category": "Puzzle",
+   "package": "os2game-tetzle",
+   "version": "3.0.5r1",
+   "description": "A jigsaw puzzle that uses four-square pieces, made from your own pictures.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Tetzle",
+   "controls": [
+    [
+     "Mouse",
+     "Drag pieces together"
+    ]
+   ]
+  },
+  {
+   "id": "tttfh",
+   "title": "Tic Tac Toe From Hell",
+   "category": "Board",
+   "package": "os2game-tttfh",
+   "version": "3.3.0r1",
+   "description": "Tic-tac-toe on boards from 3x3 to 9x9 against the computer or a friend. Online play is removed in this port.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-TicTacToeFromHell",
+   "controls": [
+    [
+     "Mouse",
+     "Choose a rule set and place your mark"
+    ]
+   ]
+  },
+  {
+   "id": "tileworld2",
+   "title": "Tile World 2",
+   "category": "Puzzle",
+   "package": "os2game-tileworld2",
+   "version": "2.1.0r1",
+   "description": "A Chip's Challenge clone",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Tile-World-2",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "Enter",
+     "Proceed"
+    ],
+    [
+     "Backspace",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Leave the level"
+    ],
+    [
+     "Ctrl+N / Ctrl+P",
+     "Next / previous level"
+    ],
+    [
+     "Ctrl+R",
+     "Restart the level"
+    ]
+   ]
+  },
+  {
+   "id": "tinytrispc",
+   "title": "TinyTrisPC",
+   "category": "Puzzle",
+   "package": "os2game-tinytrispc",
+   "version": "2.3r4",
+   "description": "A compact Tetris-style game rendered like a classic 128x64 OLED screen.",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-TinyTrisPC",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Down",
+     "Fast drop"
+    ],
+    [
+     "Left Ctrl",
+     "Rotate / start"
+    ],
+    [
+     "Esc",
+     "End the game"
+    ]
+   ]
+  },
+  {
+   "id": "toppler",
+   "title": "Toppler",
+   "category": "Strategy",
+   "package": "os2game-toppler",
+   "version": "1.3.6r4",
+   "description": "",
+   "license": "GPL-3.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-STRATEGY-Toppler"
+  },
+  {
+   "id": "tubularix",
+   "title": "Tubularix",
+   "category": "Puzzle",
+   "package": "os2game-tubularix",
+   "version": "0.5.1.7r1",
+   "description": "A falling-blocks game seen from above, down a tube.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Tubularix",
+   "controls": [
+    [
+     "Left / Right",
+     "Move"
+    ],
+    [
+     "Up",
+     "Rotate"
+    ],
+    [
+     "Down",
+     "Move down faster"
+    ],
+    [
+     "B",
+     "Drop the piece"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "R",
+     "Restart"
+    ]
+   ]
+  },
+  {
    "id": "windys",
    "title": "Windys",
    "category": "Action",
@@ -22,6 +2318,128 @@
     [
      "Enter",
      "Menu"
+    ],
+    [
+     "Esc",
+     "Quit"
+    ]
+   ]
+  },
+  {
+   "id": "xbill",
+   "title": "xBill",
+   "category": "Action",
+   "package": "os2game-xbill",
+   "version": "2.1a2",
+   "description": "xBill: stop Bill from installing Wingdows on your computers.",
+   "license": "Freeware, no licence stated",
+   "homepage": "https://github.com/OS2World/GAME-ACTION-XBill",
+   "controls": [
+    [
+     "Mouse",
+     "Squash Bill, drag the bucket and systems"
+    ],
+    [
+     "N",
+     "New game"
+    ],
+    [
+     "H",
+     "High scores"
+    ],
+    [
+     "Ctrl+P",
+     "Pause"
+    ]
+   ]
+  },
+  {
+   "id": "xrick",
+   "title": "xrick",
+   "category": "Action",
+   "package": "os2game-xrick",
+   "version": "021212r4",
+   "description": "xrick is a clone of Rick Dangerous game. ",
+   "license": "Freeware; game data from Rick Dangerous",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-xrick",
+   "controls": [
+    [
+     "Arrows or Z X O K",
+     "Move, jump, crawl"
+    ],
+    [
+     "Space",
+     "Fire"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "E",
+     "End"
+    ],
+    [
+     "F5 / F6",
+     "Volume"
+    ],
+    [
+     "Esc",
+     "Exit"
+    ]
+   ]
+  },
+  {
+   "id": "yape",
+   "title": "YAPE",
+   "category": "Emulators",
+   "package": "os2game-yape",
+   "version": "0.32.3r3",
+   "description": "Comodore Emulator?",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-SDL-YAPE"
+  },
+  {
+   "id": "zatacka",
+   "title": "Zatacka",
+   "category": "Action",
+   "package": "os2game-zatacka",
+   "version": "1.1.0",
+   "description": "Steer your growing line and do not crash: a multiplayer game on one keyboard, with weapons.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Zatacka",
+   "controls": [
+    [
+     "Left / Right, Up",
+     "Player 1: turn, weapon"
+    ],
+    [
+     "Z / C, X",
+     "Player 2: turn, weapon"
+    ],
+    [
+     "V / N, B",
+     "Player 3: turn, weapon"
+    ]
+   ]
+  },
+  {
+   "id": "zeropoint",
+   "title": "ZeroPoint",
+   "category": "Strategy",
+   "package": "os2game-zeropoint",
+   "version": "0.9.6",
+   "description": "ZeroPoint: slow a bouncing polygon to a stop.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-STRATEGY-ZeroPoint",
+   "controls": [
+    [
+     "Arrow keys",
+     "Push against the motion"
+    ],
+    [
+     "P",
+     "Pause"
     ],
     [
      "Esc",
