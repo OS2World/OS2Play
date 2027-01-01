@@ -2104,6 +2104,42 @@
    ]
   },
   {
+   "id": "tileworld2",
+   "title": "Tile World 2",
+   "category": "Puzzle",
+   "package": "os2game-tileworld2",
+   "version": "2.1.0r1",
+   "description": "A Chip's Challenge clone",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Tile-World-2",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move"
+    ],
+    [
+     "Enter",
+     "Proceed"
+    ],
+    [
+     "Backspace",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Leave the level"
+    ],
+    [
+     "Ctrl+N / Ctrl+P",
+     "Next / previous level"
+    ],
+    [
+     "Ctrl+R",
+     "Restart the level"
+    ]
+   ]
+  },
+  {
    "id": "tinytrispc",
    "title": "TinyTrisPC",
    "category": "Puzzle",

@@ -93,6 +93,7 @@ OWN = {
     "amoebax": "GAME-SDL-PUZZLE-Amoebax/data/amoebax.ico",
     "qtdigits": "GAME-QT-PUZZLE-Qt_Digits/images/cow.png",
     "qtpairs": "GAME-QT-PUZZLE-Qt_Pairs/images/6.png",
+    "tileworld2": "GAME-SDL-PUZZLE-Tile-World-2/tworld2.png",
     "edgar": "GAME-SDL-ACTION-Edgar/icons/128x128.png",
     "bomberclone": "GAME-SDL-ACTION-BomberClone/data/pixmaps/bomberclone.ico",
     "caph": "_sdl3work/GAME-SDL-EDUCATIONAL-Caph/icon.png",

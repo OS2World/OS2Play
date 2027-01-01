@@ -13,6 +13,7 @@
  "blobwars": [["Arrows or W A S D", "Move"], ["Space", "Jump"], ["Ctrl", "Fire"], ["Esc", "Back / menu"]],
  "qtdigits": [["0-9 and Enter", "Enter a four-digit number"], ["Ctrl+N", "New game"], ["F4", "Records"]],
   "qtpairs": [["Mouse", "Turn a card"], ["Ctrl+N", "New game"], ["F4", "Records"]],
+  "tileworld2": [["Arrow keys", "Move"], ["Enter", "Proceed"], ["Backspace", "Pause"], ["Esc", "Leave the level"], ["Ctrl+N / Ctrl+P", "Next / previous level"], ["Ctrl+R", "Restart the level"]],
   "edgar": [["Arrow keys", "Walk and climb"], ["Space", "Jump, next dialog"], ["Left Ctrl", "Attack"], ["Left Alt", "Block"], ["C", "Interact"], ["A", "Use item"], ["Z", "Inventory"], [", and .", "Previous or next item"], ["P or Esc", "Pause and menu"], ["Enter", "Choose in menus"], ["F10", "Screenshot"]],
   "bomberclone": [["Arrow keys", "Move"], ["Space", "Drop bomb"]],
  "circuslinux": [["Left / Right or mouse", "Move"], ["Enter / click", "Start"], ["G", "Grab the mouse"], ["Esc", "Quit the game"]],

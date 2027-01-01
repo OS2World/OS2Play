@@ -28,6 +28,7 @@ NAMES = {"GamesHub": ("gameshub", "Games Hub"),
          "TicTacToeFromHell": ("tttfh", "Tic Tac Toe From Hell"),
          
     "Same_Game": ("samegame", "Same Game"),
+    "Tile-World-2": ("tileworld2", "Tile World 2"),
     "Blobwars_Metal_Blob_Solid": ("blobwars", "Blob Wars: Metal Blob Solid"),
     "Abe-s_Amazing_Adventure": ("abe", "Abe's Amazing Adventure"),
     "Gilbert_and_the_Doors": ("gilbert", "Gilbert and the Doors"),
@@ -44,6 +45,7 @@ LICENSES = {
     "berusky": "GPL-2.0", "biniax2": "Zlib", "blobwars": "GPL-2.0", "cuyo": "GPL-2.0-or-later",
     "dd2": "GPL-2.0-or-later", "donceferino": "GPL-2.0", "snakeme": "GPL-2.0",
     "syasokoban2": "GPL-2.0 or BSD",
+    "tileworld2": "GPL-2.0-or-later",
     "edgar": "GPL-2.0-or-later code; music and sounds under their own licences",
     # freeware: free of charge, without a full open source licence
     "atomiks": "GPL program; Atomix artwork used with permission",
@@ -97,7 +99,7 @@ for folder in folders:
     repo = os.path.basename(folder)
     if not zips:
         continue
-    qt = "-QT-" in repo
+    qt = "-QT-" in repo or repo.endswith("Tile-World-2")   # Qt 6 under its older name
     short = re.split("-(?:SDL|QT)-", repo, maxsplit=1)[1]
     category, _, name = short.partition("-")
     if not name:  # GAME-SDL-YAPE

@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Tile World 2",
+   "text": "The Chip's Challenge engine with its introductory levels."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Qt Digits and Qt Pairs",
    "text": "Bulls and Cows, and a find-the-pairs memory game."
   },
