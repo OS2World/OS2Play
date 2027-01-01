@@ -1170,6 +1170,26 @@
    ]
   },
   {
+   "id": "jag",
+   "title": "JAG",
+   "category": "Puzzle",
+   "package": "os2game-jag",
+   "version": "0.3.8r2",
+   "description": "Arcade puzzle: swap pieces into rows of three or more and break all the targets before the time runs out.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-JAG",
+   "controls": [
+    [
+     "Mouse",
+     "Swap two neighbouring pieces, choose tools"
+    ],
+    [
+     "Esc",
+     "Pause / menu"
+    ]
+   ]
+  },
+  {
    "id": "jumpnbump",
    "title": "JumpnBump",
    "category": "Action",

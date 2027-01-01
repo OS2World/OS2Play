@@ -1098,5 +1098,10 @@
   "GAME-QT-PUZZLE-Qt_Pairs",
   "Find the pairs: a memory game with sixteen cards and a table of records.",
   "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-JAG",
+  "Arcade puzzle: swap pieces into rows of three or more and break all the targets before the time runs out.",
+  "GPL-3.0-or-later"
  ]
 ]

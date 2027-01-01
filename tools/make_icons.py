@@ -17,6 +17,7 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "jag": "GAME-QT-PUZZLE-JAG/src/images/icon256.png",
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",
     "cutechess": "GAME-QT-BOARD-CuteChess/projects/gui/res/icons/cutechess_256x256.png",
     "puzzles": "GAME-QT-PUZZLE-SimonTathamPuzzles/os2/puzzles.png",

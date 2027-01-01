@@ -17,6 +17,7 @@ bloqus
 blubbels
 bomberclone
 caph
+cdogs
 cines
 circuslinux
 colorcode
@@ -32,6 +33,7 @@ donceferino
 edgar
 einstein
 fairseabattle
+fishfillets
 formido
 gameoflife
 gameshub
@@ -46,6 +48,7 @@ hexalate
 hexglass
 icebreaker
 iqpuzzle
+jag
 jumpnbump
 kobodeluxe
 kuklomenos
@@ -98,15 +101,13 @@ syasokoban2
 tanglet
 tennix
 tetzle
+tileworld2
 tinytrispc
 toppler
 tttfh
 tubularix
+xbill
 xrick
 yape
 zatacka
-tileworld2
-fishfillets
 zeropoint
-xbill
-cdogs
