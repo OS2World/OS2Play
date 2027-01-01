@@ -712,6 +712,62 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-DonCeferino"
   },
   {
+   "id": "edgar",
+   "title": "Edgar",
+   "category": "Action",
+   "package": "os2game-edgar",
+   "version": "1.38r1",
+   "description": "The Legend of Edgar, a 2D platform adventure: a young knight searches for his missing father.",
+   "license": "GPL-2.0-or-later code; music and sounds under their own licences",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Edgar",
+   "controls": [
+    [
+     "Arrow keys",
+     "Walk and climb"
+    ],
+    [
+     "Space",
+     "Jump, next dialog"
+    ],
+    [
+     "Left Ctrl",
+     "Attack"
+    ],
+    [
+     "Left Alt",
+     "Block"
+    ],
+    [
+     "C",
+     "Interact"
+    ],
+    [
+     "A",
+     "Use item"
+    ],
+    [
+     "Z",
+     "Inventory"
+    ],
+    [
+     ", and .",
+     "Previous or next item"
+    ],
+    [
+     "P or Esc",
+     "Pause and menu"
+    ],
+    [
+     "Enter",
+     "Choose in menus"
+    ],
+    [
+     "F10",
+     "Screenshot"
+    ]
+   ]
+  },
+  {
    "id": "einstein",
    "title": "Einstein",
    "category": "Puzzle",
@@ -1528,6 +1584,54 @@
     [
      "Mouse",
      "Move the cards"
+    ]
+   ]
+  },
+  {
+   "id": "qtdigits",
+   "title": "Qt Digits",
+   "category": "Puzzle",
+   "package": "os2game-qtdigits",
+   "version": "1.0r1",
+   "description": "Bulls and Cows: guess the secret four-digit number in fifteen attempts.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Qt_Digits",
+   "controls": [
+    [
+     "0-9 and Enter",
+     "Enter a four-digit number"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "F4",
+     "Records"
+    ]
+   ]
+  },
+  {
+   "id": "qtpairs",
+   "title": "Qt Pairs",
+   "category": "Puzzle",
+   "package": "os2game-qtpairs",
+   "version": "1.0r1",
+   "description": "Find the pairs: a memory game with sixteen cards and a table of records.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-Qt_Pairs",
+   "controls": [
+    [
+     "Mouse",
+     "Turn a card"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ],
+    [
+     "F4",
+     "Records"
     ]
    ]
   },

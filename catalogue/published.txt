@@ -29,6 +29,7 @@ cuyo
 davegnukem
 dd2
 donceferino
+edgar
 einstein
 fairseabattle
 formido
@@ -73,7 +74,9 @@ qcheckers
 qeodart
 qnetwalk
 qsolocards
+qtdigits
 qtmind
+qtpairs
 qtwister
 quackle
 rili

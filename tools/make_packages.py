@@ -44,6 +44,7 @@ LICENSES = {
     "berusky": "GPL-2.0", "biniax2": "Zlib", "blobwars": "GPL-2.0", "cuyo": "GPL-2.0-or-later",
     "dd2": "GPL-2.0-or-later", "donceferino": "GPL-2.0", "snakeme": "GPL-2.0",
     "syasokoban2": "GPL-2.0 or BSD",
+    "edgar": "GPL-2.0-or-later code; music and sounds under their own licences",
     # freeware: free of charge, without a full open source licence
     "atomiks": "GPL program; Atomix artwork used with permission",
     "xrick": "Freeware; game data from Rick Dangerous",

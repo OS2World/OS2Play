@@ -2,6 +2,16 @@
  "news": [
   {
    "date": "2026-12-31",
+   "title": "Qt Digits and Qt Pairs",
+   "text": "Bulls and Cows, and a find-the-pairs memory game."
+  },
+  {
+   "date": "2026-12-31",
+   "title": "The Legend of Edgar",
+   "text": "A big platform adventure: a young knight searches for his missing father."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Quackle",
    "text": "A crossword game with a strong computer opponent."
   },

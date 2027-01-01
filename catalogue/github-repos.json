@@ -1,5 +1,10 @@
 [
  [
+  "GAME-SDL-ACTION-Edgar",
+  "The Legend of Edgar, a 2D platform adventure: a young knight searches for his missing father.",
+  "GPL-2.0"
+ ],
+ [
   "GAME-ACTION-MakMan",
   "Makman is Pacman clone for OS/2",
   null
@@ -1073,5 +1078,15 @@
   "GAME-QT-BOARD-Quackle",
   "A crossword game with a strong computer opponent. Uses the public domain ENABLE word list; add bonus squares under Settings.",
   "GPL-3.0"
+ ],
+ [
+  "GAME-QT-PUZZLE-Qt_Digits",
+  "Bulls and Cows: guess the secret four-digit number in fifteen attempts.",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-PUZZLE-Qt_Pairs",
+  "Find the pairs: a memory game with sixteen cards and a table of records.",
+  "GPL-2.0-or-later"
  ]
 ]
