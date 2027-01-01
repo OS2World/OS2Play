@@ -28,6 +28,9 @@ NAMES = {"GamesHub": ("gameshub", "Games Hub"),
          "TicTacToeFromHell": ("tttfh", "Tic Tac Toe From Hell"),
          
     "Same_Game": ("samegame", "Same Game"),
+    "Fish_Fillets": ("fishfillets", "Fish Fillets NG"),
+    "XBill": ("xbill", "xBill"),
+    "C-Dogs": ("cdogs", "C-Dogs SDL"),
     "Tile-World-2": ("tileworld2", "Tile World 2"),
     "Blobwars_Metal_Blob_Solid": ("blobwars", "Blob Wars: Metal Blob Solid"),
     "Abe-s_Amazing_Adventure": ("abe", "Abe's Amazing Adventure"),
@@ -45,6 +48,9 @@ LICENSES = {
     "berusky": "GPL-2.0", "biniax2": "Zlib", "blobwars": "GPL-2.0", "cuyo": "GPL-2.0-or-later",
     "dd2": "GPL-2.0-or-later", "donceferino": "GPL-2.0", "snakeme": "GPL-2.0",
     "syasokoban2": "GPL-2.0 or BSD",
+    "fishfillets": "GPL-2.0-or-later", "zeropoint": "GPL-2.0",
+    "cdogs": "GPL-2.0 (data under Creative Commons licences)",
+    "xbill": "Freeware, no licence stated",
     "tileworld2": "GPL-2.0-or-later",
     "edgar": "GPL-2.0-or-later code; music and sounds under their own licences",
     # freeware: free of charge, without a full open source licence
@@ -93,14 +99,19 @@ def zips_of(folder):
 games, build = [], []
 folders = sorted(glob.glob(os.path.join(GAMES, "GAME*SDL*")) + glob.glob(os.path.join(GAMES, "_sdl3work", "GAME*SDL*")) +
                  glob.glob(os.path.join(GAMES, "GAME-QT-*")))
+# SDL games whose folders are not named GAME-SDL-...: folder -> (repository, name to file it under)
+EXTRA = {"GAME-STRATEGY-ZeroPoint": ("GAME-STRATEGY-ZeroPoint", "GAME-SDL-STRATEGY-ZeroPoint"),
+         "GAME-ACTION-XBill": ("GAME-ACTION-XBill", "GAME-SDL-ACTION-XBill"),
+         "cdogs-sdl": ("GAME-SDL-ACTION-C-Dogs", "GAME-SDL-ACTION-C-Dogs")}
+folders += [os.path.join(GAMES, f) for f in EXTRA]
 os.makedirs(os.path.join(ROOT, "packages"), exist_ok=True)
 for folder in folders:
     zips = zips_of(folder)
-    repo = os.path.basename(folder)
+    repo, filed = EXTRA.get(os.path.basename(folder), (os.path.basename(folder),) * 2)
     if not zips:
         continue
     qt = "-QT-" in repo or repo.endswith("Tile-World-2")   # Qt 6 under its older name
-    short = re.split("-(?:SDL|QT)-", repo, maxsplit=1)[1]
+    short = re.split("-(?:SDL|QT)-", filed, maxsplit=1)[1]
     category, _, name = short.partition("-")
     if not name:  # GAME-SDL-YAPE
         category, name = "OTHER", category

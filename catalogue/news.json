@@ -1,6 +1,26 @@
 {
  "news": [
   {
+   "date": "2027-01-01",
+   "title": "Fish Fillets NG",
+   "text": "Guide two fish out of each room without getting hurt."
+  },
+  {
+   "date": "2027-01-01",
+   "title": "ZeroPoint",
+   "text": "Slow a bouncing polygon to a stop."
+  },
+  {
+   "date": "2027-01-01",
+   "title": "xBill",
+   "text": "Stop Bill from installing Wingdows on your computers."
+  },
+  {
+   "date": "2027-01-01",
+   "title": "C-Dogs SDL",
+   "text": "An overhead run-and-gun game."
+  },
+  {
    "date": "2026-12-31",
    "title": "Tile World 2",
    "text": "The Chip's Challenge engine with its introductory levels."

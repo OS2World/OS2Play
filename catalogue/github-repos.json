@@ -1,5 +1,25 @@
 [
  [
+  "GAME-SDL-PUZZLE-Fish_Fillets",
+  "Fish Fillets NG, a puzzle game with two fish.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-STRATEGY-ZeroPoint",
+  "ZeroPoint: slow a bouncing polygon to a stop.",
+  "GPL-2.0"
+ ],
+ [
+  "GAME-ACTION-XBill",
+  "xBill: stop Bill from installing Wingdows on your computers.",
+  null
+ ],
+ [
+  "GAME-SDL-ACTION-C-Dogs",
+  "C-Dogs SDL, an overhead run-and-gun game.",
+  "GPL-2.0"
+ ],
+ [
   "GAME-SDL-ACTION-Edgar",
   "The Legend of Edgar, a 2D platform adventure: a young knight searches for his missing father.",
   "GPL-2.0"
@@ -723,16 +743,6 @@
   "GAME-SDL-PUZZLE-TinyTrisPC",
   "A compact Tetris-style game rendered like a classic 128x64 OLED screen.",
   "GPL-3.0"
- ],
- [
-  "GAME-STRATEGY-ZeroPoint",
-  "Zero Point is a simple but addictive video game which involves slowing and stopping a bouncing line or polygon using the arrow keys on the keyboard to change the motion of the line(s). It is simple in concept, but it seems to be quite difficult to actually play.",
-  null
- ],
- [
-  "GAME-ACTION-XBill",
-  "The goal is to prevent Bill's legions of clones, referred to as \"micro-Bills\",[3] from installing \"Wingdows\", a virus \"cleverly designed to resemble a popular operating system\" (a parody of Windows), on a variety of computers running other operating systems.",
-  null
  ],
  [
   "GAME-PUZZLE-WarpTris",

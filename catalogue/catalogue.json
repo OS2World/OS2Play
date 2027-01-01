@@ -424,6 +424,34 @@
    ]
   },
   {
+   "id": "cdogs",
+   "title": "C-Dogs SDL",
+   "category": "Action",
+   "package": "os2game-cdogs",
+   "version": "2.4.0r1",
+   "description": "C-Dogs SDL, an overhead run-and-gun game.",
+   "license": "GPL-2.0 (data under Creative Commons licences)",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-C-Dogs",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move (player 2 by default)"
+    ],
+    [
+     "Keypad Enter",
+     "Join and confirm"
+    ],
+    [
+     "Enter",
+     "Choose in menus"
+    ],
+    [
+     "Esc",
+     "Menu / back"
+    ]
+   ]
+  },
+  {
    "id": "caph",
    "title": "Caph",
    "category": "Educational",
@@ -808,6 +836,42 @@
     [
      "Ctrl+U",
      "Auto setup"
+    ]
+   ]
+  },
+  {
+   "id": "fishfillets",
+   "title": "Fish Fillets NG",
+   "category": "Puzzle",
+   "package": "os2game-fishfillets",
+   "version": "1.0.1r1",
+   "description": "Fish Fillets NG, a puzzle game with two fish.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Fish_Fillets",
+   "controls": [
+    [
+     "Arrow keys",
+     "Move the fish"
+    ],
+    [
+     "Space",
+     "Switch fish"
+    ],
+    [
+     "Tab, Enter",
+     "Choose and open a level"
+    ],
+    [
+     "F2 / F3",
+     "Save / load"
+    ],
+    [
+     "Backspace",
+     "Restart the level"
+    ],
+    [
+     "Esc",
+     "Back to the map"
     ]
    ]
   },
@@ -2214,6 +2278,34 @@
    ]
   },
   {
+   "id": "xbill",
+   "title": "xBill",
+   "category": "Action",
+   "package": "os2game-xbill",
+   "version": "2.1a2",
+   "description": "xBill: stop Bill from installing Wingdows on your computers.",
+   "license": "Freeware, no licence stated",
+   "homepage": "https://github.com/OS2World/GAME-ACTION-XBill",
+   "controls": [
+    [
+     "Mouse",
+     "Squash Bill, drag the bucket and systems"
+    ],
+    [
+     "N",
+     "New game"
+    ],
+    [
+     "H",
+     "High scores"
+    ],
+    [
+     "Ctrl+P",
+     "Pause"
+    ]
+   ]
+  },
+  {
    "id": "xrick",
    "title": "xrick",
    "category": "Action",
@@ -2280,6 +2372,30 @@
     [
      "V / N, B",
      "Player 3: turn, weapon"
+    ]
+   ]
+  },
+  {
+   "id": "zeropoint",
+   "title": "ZeroPoint",
+   "category": "Strategy",
+   "package": "os2game-zeropoint",
+   "version": "0.9.6",
+   "description": "ZeroPoint: slow a bouncing polygon to a stop.",
+   "license": "GPL-2.0",
+   "homepage": "https://github.com/OS2World/GAME-STRATEGY-ZeroPoint",
+   "controls": [
+    [
+     "Arrow keys",
+     "Push against the motion"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Quit"
     ]
    ]
   }
