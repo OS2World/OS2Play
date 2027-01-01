@@ -1,4 +1,5 @@
 {
+ "windys": [["Arrow keys", "Move / climb ladders"], ["Space", "Throw ketchup"], ["Enter", "Menu"], ["Esc", "Quit"]],
  "jag": [["Mouse", "Swap two neighbouring pieces, choose tools"], ["Esc", "Pause / menu"]],
  "2h4u": [["Arrow keys", "Move / rotate block"], ["Space", "Drop block"], ["Esc", "Pause / menu"]],
  "2pong": [["Mouse or arrows", "Move paddle"], ["Esc", "Quit match / back"]],
