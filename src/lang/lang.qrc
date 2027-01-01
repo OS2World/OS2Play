@@ -1,0 +1,15 @@
+<RCC>
+ <qresource prefix="/lang">
+  <file>es.json</file>
+  <file>de.json</file>
+  <file>it.json</file>
+  <file>nl.json</file>
+  <file>fr.json</file>
+  <file>pt.json</file>
+  <file>ru.json</file>
+  <file>el.json</file>
+  <file>ja.json</file>
+  <file>zh.json</file>
+  <file>ko.json</file>
+ </qresource>
+</RCC>

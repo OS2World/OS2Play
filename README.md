@@ -35,10 +35,14 @@ update or remove `SDL3-devel` first.
 
 ## The window
 
-Three tabs: **Games** (a square with an icon for each game, a tick when it is installed),
+Four tabs: **Games** (a square with an icon for each game, a tick when it is installed),
 **News** (recent changes, delivered with the game catalogue) and **About**. Every game switches
 between full screen and window with Alt+Enter. From version 0.6 the panel of the selected game also
 lists its **controls** (the default keys), where they are known.
+
+**Settings** chooses the language: English, German, Spanish, French, Italian, Dutch, Portuguese,
+Russian, Greek, Japanese, Chinese (simplified) or Korean. The translations are in `src/lang`.
+Game descriptions, controls and news are still in English.
 
 ## Games
 

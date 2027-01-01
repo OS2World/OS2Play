@@ -1,9 +1,9 @@
 // OS2Play - game library for ArcaOS on top of rpm and yum.
-// usage: os2play [--catalogue file] [--tab games|news|about] [--shot file.png]
+// usage: os2play [--catalogue file] [--tab games|news|settings|about] [--lang code] [--shot file.png]
 #include <QtWidgets>
 #include <functional>
 
-#define OS2PLAY_VERSION "0.6"
+#define OS2PLAY_VERSION "0.7"
 
 struct Game {
     QString id, title, category, package, version, description, license, homepage;
@@ -12,6 +12,55 @@ struct Game {
 };
 
 enum { IndexRole = Qt::UserRole, InstalledRole };
+
+// The languages of the program, each under its own name.  English is the text in this
+// file; the others are in lang/<code>.json, built into the program.
+static const struct { const char *code; const char *name; } LANGUAGES[] = {
+    {"en", "English"},  {"de", "Deutsch"},  {"es", "Español"},  {"fr", "Français"},
+    {"it", "Italiano"}, {"nl", "Nederlands"}, {"pt", "Português"}, {"ru", "Русский"},
+    {"el", "Ελληνικά"}, {"ja", "日本語"},   {"zh", "中文（简体）"}, {"ko", "한국어"}};
+static QJsonObject strings;          // English -> the chosen language
+static QString currentLanguage = "en";
+
+static QString T(const QString &english)
+{
+    const QString text = strings.value(english).toString();
+    return text.isEmpty() ? english : text;
+}
+
+static bool knownLanguage(const QString &code)
+{
+    for (const auto &l : LANGUAGES)
+        if (code == QLatin1String(l.code))
+            return true;
+    return false;
+}
+
+// Where the choice is kept: %HOME%\.config\OS2Play\OS2Play.ini
+static QSettings *settings()
+{
+    static QSettings s(QSettings::IniFormat, QSettings::UserScope, "OS2Play", "OS2Play");
+    return &s;
+}
+
+static void loadLanguage(const QString &code)
+{
+    currentLanguage = code;
+    strings = QJsonObject();
+    QFile f(":/lang/" + code + ".json");
+    if (f.open(QIODevice::ReadOnly))
+        strings = QJsonDocument::fromJson(f.readAll()).object();
+}
+
+// The saved choice, else the system's language if the program has it, else English.
+static QString chosenLanguage()
+{
+    const QString saved = settings()->value("language").toString();
+    if (knownLanguage(saved))
+        return saved;
+    const QString system = QLocale::system().name().left(2);
+    return knownLanguage(system) ? system : QString("en");
+}
 
 // OS/2 has no /usr of its own: the RPM world lives below %UNIXROOT%.
 static QString unixPath(const QString &path)
@@ -149,14 +198,22 @@ public:
         file = catalogue;
         folder = QFileInfo(catalogue).absolutePath();
 
-        tabs = new QTabWidget;
-        tabs->setDocumentMode(true);
-        tabs->addTab(gamesPage(), "&Games");
-        tabs->addTab(newsPage(), "&News");
-        tabs->addTab(aboutPage(), "&About");
         auto *all = new QVBoxLayout(this);
         all->setContentsMargins(6, 6, 6, 6);
-        all->addWidget(tabs);
+        build();
+        refreshInstalled();
+    }
+
+    // Everything on screen, in the current language.
+    void build()
+    {
+        tabs = new QTabWidget;
+        tabs->setDocumentMode(true);
+        tabs->addTab(gamesPage(), T("&Games"));
+        tabs->addTab(newsPage(), T("&News"));
+        tabs->addTab(settingsPage(), T("&Settings"));
+        tabs->addTab(aboutPage(), T("&About"));
+        layout()->addWidget(tabs);
 
         reload();
 
@@ -175,32 +232,47 @@ public:
         connect(check, &QPushButton::clicked, this, [this] { checkVersion(); });
         connect(upgrade, &QPushButton::clicked, this, [this] { upgradeSelf(); });
         connect(tabs, &QTabWidget::currentChanged, this, [this](int tab) {
-            if (tab == 2 && !checked)       // look once, the first time About is opened
+            if (tab == 3 && !checked)       // look once, the first time About is opened
                 checkVersion();
         });
         connect(showLog, &QToolButton::toggled, this, [this](bool on) {
             log->setVisible(on);
-            showLog->setText(on ? "Hide messages" : "Show messages");
+            showLog->setText(T(on ? "Hide messages" : "Show messages"));
         });
 
         fill();
-        refreshInstalled();
+    }
+
+    void changeLanguage(const QString &code)
+    {
+        settings()->setValue("language", code);
+        loadLanguage(code);
+        const QString messages = log->toPlainText();
+        const bool shown = showLog->isChecked();
+        const int installedRows = grid->currentRow();
+        delete tabs;
+        checkResult.clear();
+        build();
+        log->setPlainText(messages);
+        showLog->setChecked(shown);
+        grid->setCurrentRow(installedRows);
+        openTab("settings");
     }
 
     void openTab(const QString &name)
     {
-        tabs->setCurrentIndex(qMax(0, QStringList({"games", "news", "about"}).indexOf(name)));
+        tabs->setCurrentIndex(qMax(0, QStringList({"games", "news", "settings", "about"}).indexOf(name)));
     }
 
 private:
     QWidget *gamesPage()
     {
         search = new QLineEdit;
-        search->setPlaceholderText("Search games");
+        search->setPlaceholderText(T("Search games"));
         search->setClearButtonEnabled(true);
         category = new QComboBox;
-        onlyInstalled = new QCheckBox("Installed only");
-        refresh = new QPushButton("New games?");
+        onlyInstalled = new QCheckBox(T("Installed only"));
+        refresh = new QPushButton(T("New games?"));
 
         grid = new QListWidget;
         grid->setViewMode(QListView::IconMode);
@@ -229,10 +301,10 @@ private:
         info = new QTextEdit;                // description and controls; scrolls when long
         info->setReadOnly(true);
         info->setFrameShape(QFrame::NoFrame);
-        play = new QPushButton("&Play");
+        play = new QPushButton(T("&Play"));
         play->setObjectName("play");
-        install = new QPushButton("&Install");
-        remove = new QPushButton("&Remove");
+        install = new QPushButton(T("&Install"));
+        remove = new QPushButton(T("&Remove"));
 
         log = new QPlainTextEdit;
         log->setReadOnly(true);
@@ -242,7 +314,7 @@ private:
         status = new QLabel;
         status->setObjectName("facts");
         showLog = new QToolButton;
-        showLog->setText("Show messages");
+        showLog->setText(T("Show messages"));
         showLog->setCheckable(true);
 
         auto *top = new QHBoxLayout;
@@ -288,28 +360,55 @@ private:
         return news;
     }
 
+    QWidget *settingsPage()
+    {
+        auto *box = new QComboBox;
+        for (const auto &l : LANGUAGES)
+            box->addItem(QString::fromUtf8(l.name), QString::fromLatin1(l.code));
+        box->setCurrentIndex(box->findData(currentLanguage));
+        box->setMinimumWidth(220);
+        box->setEnabled(!busy);
+        language = box;
+        connect(box, &QComboBox::activated, this, [this, box](int i) {
+            const QString code = box->itemData(i).toString();
+            if (!busy)          // rebuild after the combo has finished with its event
+                QTimer::singleShot(0, this, [this, code] { changeLanguage(code); });
+        });
+        auto *form = new QFormLayout;
+        form->addRow(T("Language"), box);
+        auto *note = new QLabel(T("Game descriptions and news are in English."));
+        note->setObjectName("facts");
+        note->setWordWrap(true);
+        auto *page = new QWidget;
+        auto *all = new QVBoxLayout(page);
+        all->setContentsMargins(30, 30, 30, 30);
+        all->addLayout(form);
+        all->addWidget(note);
+        all->addStretch(1);
+        return page;
+    }
+
     QWidget *aboutPage()
     {
         auto *mark = new QLabel;
         mark->setPixmap(logo(112));
         mark->setAlignment(Qt::AlignCenter);
-        auto *text = new QLabel(QString(
-            "<h1>OS2Play</h1>"
-            "<p>Version %1 (early prototype), Qt %2</p>"
-            "<p>A game library for ArcaOS and OS/2: browse, install, play and remove<br>"
-            "freeware and open source games. It installs them with <b>yum</b> and <b>rpm</b>.</p>"
-            "<p>Made by the OS2World community.<br>"
+        auto *text = new QLabel(
+            "<h1>OS2Play</h1><p>" + T("Version %1 (early prototype), Qt %2").arg(OS2PLAY_VERSION, qVersion()) + "</p><p>" +
+            T("A game library for ArcaOS and OS/2: browse, install, play and remove freeware and open source games. It installs them with <b>yum</b> and <b>rpm</b>.") +
+            "</p><p>" + T("Made by the OS2World community.") + "<br>"
             "<a href=\"https://github.com/OS2World/OS2Play\">github.com/OS2World/OS2Play</a><br>"
-            "<a href=\"https://www.os2world.com\">www.os2world.com</a></p>"
-            "<p>OS2Play is under the BSD 3-Clause licence. The games belong to their authors;<br>"
-            "each keeps its own licence, shown with the game.</p>").arg(OS2PLAY_VERSION, qVersion()));
+            "<a href=\"https://www.os2world.com\">www.os2world.com</a></p><p>" +
+            T("OS2Play is under the BSD 3-Clause licence. The games belong to their authors; each keeps its own licence, shown with the game.") + "</p>");
+        text->setWordWrap(true);
+        text->setMinimumWidth(640);
         text->setAlignment(Qt::AlignCenter);
         text->setOpenExternalLinks(true);
         text->setTextInteractionFlags(Qt::TextBrowserInteraction);
         newer = new QLabel;
         newer->setAlignment(Qt::AlignCenter);
         newer->setWordWrap(true);
-        check = new QPushButton("&Check for a new version");
+        check = new QPushButton(T("&Check for a new version"));
         upgrade = new QPushButton;
         upgrade->setObjectName("play");
         upgrade->hide();
@@ -342,13 +441,15 @@ private:
                         .arg(o.value("title").toString().toHtmlEscaped(), o.value("date").toString().toHtmlEscaped(),
                              o.value("text").toString().toHtmlEscaped().replace("\n", "<br>"));
         }
-        news->setHtml(html.isEmpty() ? QString("<p>No news yet. \"New games?\" on the Games tab fetches it.</p>") : html);
+        news->setHtml(html.isEmpty() ? "<p>" + T("No news yet. \"New games?\" on the Games tab fetches it.").toHtmlEscaped() + "</p>" : html);
     }
 
     void reload()
     {
         QString error;
         games = loadCatalogue(file, &error);
+        for (Game &g : games)       // what rpm last said; a fresh answer follows after yum
+            g.installed = installedPackages.value(g.package);
         if (!error.isEmpty())
             message(error);
         icons.clear();
@@ -361,8 +462,9 @@ private:
         categories.sort();
         const QSignalBlocker block(category);
         category->clear();
-        category->addItem("All categories");
-        category->addItems(categories);
+        category->addItem(T("All categories"));
+        for (const QString &c : categories)
+            category->addItem(T(c), c);
         loadNews();
     }
 
@@ -389,7 +491,7 @@ private:
             if (!needle.isEmpty() && !g.title.contains(needle, Qt::CaseInsensitive)
                 && !g.description.contains(needle, Qt::CaseInsensitive))
                 continue;
-            if (category->currentIndex() > 0 && g.category != category->currentText())
+            if (category->currentIndex() > 0 && g.category != category->currentData().toString())
                 continue;
             if (onlyInstalled->isChecked() && g.installed.isEmpty())
                 continue;
@@ -402,7 +504,7 @@ private:
         }
         if (!grid->currentItem() && grid->count())
             grid->setCurrentRow(0);
-        status->setText(QString("%1 games, %2 installed, %3 shown").arg(games.size()).arg(installed).arg(grid->count()));
+        status->setText(T("%1 games, %2 installed, %3 shown").arg(games.size()).arg(installed).arg(grid->count()));
         show_();
     }
 
@@ -416,10 +518,10 @@ private:
             return QString("<tr><td style=\"color:%3\"><b>%1</b></td><td style=\"color:%3\">%2</td></tr>")
                 .arg(keys.toHtmlEscaped(), what.toHtmlEscaped(), color);
         };
-        html += "<p style=\"color:#8b93a1\">CONTROLS</p><table width=\"100%\" cellspacing=\"0\" cellpadding=\"2\">";
+        html += "<p style=\"color:#8b93a1\">" + T("CONTROLS") + "</p><table width=\"100%\" cellspacing=\"0\" cellpadding=\"2\">";
         for (const QJsonValue &v : g.controls)
             html += row(v.toArray().at(0).toString(), v.toArray().at(1).toString(), "#e6e9ef");
-        html += row("Alt+Enter", "Full screen", "#8b93a1") + row("Ctrl+X", "Quit", "#8b93a1");
+        html += row("Alt+Enter", T("Full screen"), "#8b93a1") + row("Ctrl+X", T("Quit"), "#8b93a1");
         return html + "</table>";
     }
 
@@ -429,13 +531,13 @@ private:
         picture->setPixmap(g ? icons.value(g->id).scaled(72, 72, Qt::KeepAspectRatio, Qt::SmoothTransformation)
                              : QPixmap());
         title->setText(g ? g->title : QString());
-        facts->setText(g ? QString("%1  |  %2  |  %3\n%4").arg(g->category, g->version, g->license,
-                               g->installed.isEmpty() ? QString("Not installed") : "Installed " + g->installed)
+        facts->setText(g ? QString("%1  |  %2  |  %3\n%4").arg(T(g->category), g->version, g->license,
+                               g->installed.isEmpty() ? T("Not installed") : T("Installed %1").arg(g->installed))
                          : QString());
         info->setHtml(g ? about(*g) : QString());
         play->setEnabled(g && !g->installed.isEmpty());
         install->setEnabled(g && !busy);
-        install->setText(g && !g->installed.isEmpty() ? "Check for update (&I)" : "&Install");
+        install->setText(T(g && !g->installed.isEmpty() ? "Check for update (&I)" : "&Install"));
         remove->setEnabled(g && !g->installed.isEmpty() && !busy);
         showVersion();
     }
@@ -447,12 +549,12 @@ private:
         const bool restart = QVersionNumber::fromString(installedSelf) > running;
         const bool update = !restart && QVersionNumber::fromString(available) > running;
         if (restart)
-            newer->setText("Version " + installedSelf + " is installed. Restart OS2Play to use it.");
+            newer->setText(T("Version %1 is installed. Restart OS2Play to use it.").arg(installedSelf));
         else if (update)
-            newer->setText("Version " + available + " is available.");
+            newer->setText(T("Version %1 is available.").arg(available));
         else
             newer->setText(checkResult);
-        upgrade->setText(restart ? "&Restart now" : "&Update and restart");
+        upgrade->setText(T(restart ? "&Restart now" : "&Update and restart"));
         upgrade->setVisible(restart || update);
         upgrade->setEnabled(!busy);
         check->setEnabled(!busy);
@@ -461,12 +563,12 @@ private:
     void checkVersion()
     {
         if (busy) {
-            checkResult = "yum is busy. Check again when it has finished.";
+            checkResult = T("yum is busy. Check again when it has finished.");
             showVersion();
             return;
         }
         checked = true;
-        checkResult = "Looking for a new version...";
+        checkResult = T("Looking for a new version...");
         available.clear();
         // Only what yum lists counts: its exit code does not always get through, and a
         // failed run may list nothing.
@@ -484,10 +586,10 @@ private:
                 }
             }
             if (best.isNull()) {
-                checkResult = "Could not check. See the messages on the Games tab.";
-                message(QString("yum failed (%1)").arg(code));
+                checkResult = T("Could not check. See the messages on the Games tab.");
+                message(T("yum failed (%1)").arg(code));
             } else {
-                checkResult = "You have the newest version.";
+                checkResult = T("You have the newest version.");
             }
         }, false);
     }
@@ -511,15 +613,15 @@ private:
             restartSelf();
             return;
         }
-        checkResult = "Updating...";
+        checkResult = T("Updating...");
         available.clear();
         run({"-y", "--setopt=metadata_expire=0", "update", "os2play", "os2play-catalogue"},
             [this](int code, const QString &) {
                 if (newerThanRunning(installedVersion())) {
                     restartSelf();
                 } else {
-                    checkResult = "The update failed. See the messages on the Games tab.";
-                    message(QString("yum failed (%1)").arg(code));
+                    checkResult = T("The update failed. See the messages on the Games tab.");
+                    message(T("yum failed (%1)").arg(code));
                 }
             });
     }
@@ -536,7 +638,7 @@ private:
             quitting = true;
             qApp->quit();
         } else {
-            checkResult = "Please close OS2Play and start it again.";
+            checkResult = T("Please close OS2Play and start it again.");
             showVersion();
         }
     }
@@ -552,6 +654,7 @@ private:
                 if (f.size() == 2)
                     have.insert(f[0], f[1]);
             }
+            installedPackages = have;
             for (Game &g : games)
                 g.installed = have.value(g.package);
             installedSelf = have.value("os2play").section('-', 0, 0);
@@ -559,8 +662,9 @@ private:
             for (const Game &g : games)
                 if (g.id == expect) {
                     const bool ok = g.installed.isEmpty() != expectInstalled;
-                    message(g.title + (expectInstalled ? (ok ? " is installed." : " was NOT installed, see above.")
-                                                       : (ok ? " was removed." : " was NOT removed, see above.")));
+                    message(T(expectInstalled ? (ok ? "%1 is installed." : "%1 was NOT installed, see above.")
+                                              : (ok ? "%1 was removed." : "%1 was NOT removed, see above."))
+                                .arg(g.title));
                     expect.clear();
                 }
             rpm->deleteLater();
@@ -601,19 +705,20 @@ private:
             if (after)
                 after(code, output);
             else if (code)
-                message(QString("yum failed (%1)").arg(code));
+                message(T("yum failed (%1)").arg(code));
             done();
         });
         connect(busy, &QProcess::errorOccurred, this, [this](QProcess::ProcessError e) {
             if (e == QProcess::FailedToStart) {
                 message("yum: " + busy->errorString());
-                checkResult = "Could not run yum.";
+                checkResult = T("Could not run yum.");
                 done();
             }
         });
         if (showMessages)
             showLog->setChecked(true);      // yum takes a while: let people watch it
         message("> yum " + arguments.join(' '));
+        language->setEnabled(false);
         busy->start(tool("yum"), arguments);
         show_();
     }
@@ -624,6 +729,7 @@ private:
         busy = nullptr;
         if (quitting)           // nothing new to show, and it would delay the restart
             return;
+        language->setEnabled(true);
         reload();               // the catalogue package may have changed
         fill();
         refreshInstalled();
@@ -637,7 +743,7 @@ private:
             return;
         QFile f(unixPath("/usr/share/os2play/games/" + g->id + ".json"));
         if (!f.open(QIODevice::ReadOnly)) {
-            message("Cannot open " + f.fileName());
+            message(T("Cannot open %1").arg(f.fileName()));
             showLog->setChecked(true);
             return;
         }
@@ -651,12 +757,13 @@ private:
             program = qEnvironmentVariable("COMSPEC", "cmd.exe");
         }
         if (!QProcess::startDetached(program, args, dir)) {
-            message("Could not start " + program);
+            message(T("Could not start %1").arg(program));
             showLog->setChecked(true);
         }
     }
 
     QList<Game> games;
+    QHash<QString, QString> installedPackages;
     QHash<QString, QPixmap> icons;
     QString file, folder;
     QString expect;                 // id of the game yum is working on
@@ -668,6 +775,7 @@ private:
     QPushButton *check, *upgrade;
     QProcess *busy = nullptr;
     QTabWidget *tabs;
+    QComboBox *language;
     QTextBrowser *news;
     QPushButton *refresh;
     QLineEdit *search;
@@ -731,6 +839,9 @@ int main(int argc, char **argv)
         catalogue = app.applicationDirPath() + "/catalogue.json";
     if (!option("--catalogue").isEmpty())
         catalogue = option("--catalogue");
+
+    const QString lang = option("--lang");
+    loadLanguage(knownLanguage(lang) ? lang : chosenLanguage());
 
     Library library(catalogue);
     library.openTab(option("--tab"));

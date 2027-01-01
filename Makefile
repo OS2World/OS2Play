@@ -8,9 +8,9 @@ CXXFLAGS = -std=c++17 -O2 -Zomf -march=i686 -mstackrealign -Wall -DQT_NO_IPV6 -D
 LDFLAGS = -Zomf -Zstack 0x2000 -Zhigh-mem -Zlinker "DISABLE 1121" -Zlinker /PM:PM -Zno-fork
 LIBS = -L$(QT)/lib -lQt6Widgets_dll -lQt6Gui_dll -lQt6Core_dll -lpthread -lcx
 
-bin/os2play.exe: obj/main.o obj/os2play.res
+bin/os2play.exe: obj/main.o obj/lang.o obj/os2play.res
 	@mkdir -p bin
-	g++ $(LDFLAGS) -o $@ obj/main.o $(LIBS)
+	g++ $(LDFLAGS) -o $@ obj/main.o obj/lang.o $(LIBS)
 	wrc -q -bt=os2 obj/os2play.res $@
 
 obj/os2play.res: src/os2play.rc assets/os2play.ico
@@ -19,6 +19,13 @@ obj/os2play.res: src/os2play.rc assets/os2play.ico
 
 obj/main.o: src/main.cpp
 	@mkdir -p obj
+	g++ $(CXXFLAGS) -c -o $@ $<
+
+obj/lang.cpp: src/lang/lang.qrc $(wildcard src/lang/*.json)
+	@mkdir -p obj
+	$(QT)/bin/rcc.exe -name lang src/lang/lang.qrc -o $@
+
+obj/lang.o: obj/lang.cpp
 	g++ $(CXXFLAGS) -c -o $@ $<
 
 clean:
