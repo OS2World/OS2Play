@@ -2,6 +2,11 @@
  "news": [
   {
    "date": "2027-01-01",
+   "title": "OS2Play 0.7 in your language",
+   "text": "A new Settings tab chooses between 12 languages. Update OS2Play from the About tab."
+  },
+  {
+   "date": "2027-01-01",
    "title": "Fish Fillets NG",
    "text": "Guide two fish out of each room without getting hurt."
   },
