@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-fairseabattle
-Version:        1.0r1
+Version:        1.0r2
 Release:        3%{?dist}
 Summary:        Fairseabattle (Qt 6 game for OS/2)
 License:        GPL-3.0
@@ -27,9 +27,9 @@ Fairseabattle for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/fairseabattle %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-Fairseabattle/dist/fairseabattle-1.0r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-Fairseabattle/dist/fairseabattle-1.0r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/fairseabattle-1.0r1/. %{buildroot}%{_prefix}/games/os2/fairseabattle/
+cp -R stage/fairseabattle-1.0r2/. %{buildroot}%{_prefix}/games/os2/fairseabattle/
 cat > %{buildroot}%{_datadir}/os2play/games/fairseabattle.json <<'EOF'
 {"id": "fairseabattle", "dir": "/@unixroot/usr/games/os2/fairseabattle", "run": "fairseabattle.exe"}
 EOF

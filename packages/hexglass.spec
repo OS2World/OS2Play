@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-hexglass
-Version:        1.2.2r1
+Version:        1.2.2r2
 Release:        3%{?dist}
 Summary:        HexGlass (Qt 6 game for OS/2)
 License:        GPL-3.0-or-later
@@ -27,9 +27,9 @@ HexGlass for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/hexglass %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-HexGlass/dist/hexglass-1.2.2r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-HexGlass/dist/hexglass-1.2.2r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/hexglass-1.2.2r1/. %{buildroot}%{_prefix}/games/os2/hexglass/
+cp -R stage/hexglass-1.2.2r2/. %{buildroot}%{_prefix}/games/os2/hexglass/
 cat > %{buildroot}%{_datadir}/os2play/games/hexglass.json <<'EOF'
 {"id": "hexglass", "dir": "/@unixroot/usr/games/os2/hexglass", "run": "hexglass.exe"}
 EOF

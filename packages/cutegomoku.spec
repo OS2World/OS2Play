@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-cutegomoku
-Version:        0.2.2r1
+Version:        0.2.2r2
 Release:        3%{?dist}
 Summary:        CuteGomoku (Qt 6 game for OS/2)
 License:        GPL-3.0
@@ -27,9 +27,9 @@ CuteGomoku for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/cutegomoku %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-CuteGomoku/dist/cutegomoku-0.2.2r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-CuteGomoku/dist/cutegomoku-0.2.2r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/cutegomoku-0.2.2r1/. %{buildroot}%{_prefix}/games/os2/cutegomoku/
+cp -R stage/cutegomoku-0.2.2r2/. %{buildroot}%{_prefix}/games/os2/cutegomoku/
 cat > %{buildroot}%{_datadir}/os2play/games/cutegomoku.json <<'EOF'
 {"id": "cutegomoku", "dir": "/@unixroot/usr/games/os2/cutegomoku", "run": "cutegomoku.exe"}
 EOF

@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-connectagram
-Version:        1.3.10r1
+Version:        1.3.10r2
 Release:        3%{?dist}
 Summary:        Connectagram (Qt 6 game for OS/2)
 License:        GPL-3.0-or-later
@@ -27,9 +27,9 @@ Connectagram for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/connectagram %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-Connectagram/dist/connectagram-1.3.10r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-PUZZLE-Connectagram/dist/connectagram-1.3.10r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/connectagram-1.3.10r1/. %{buildroot}%{_prefix}/games/os2/connectagram/
+cp -R stage/connectagram-1.3.10r2/. %{buildroot}%{_prefix}/games/os2/connectagram/
 cat > %{buildroot}%{_datadir}/os2play/games/connectagram.json <<'EOF'
 {"id": "connectagram", "dir": "/@unixroot/usr/games/os2/connectagram", "run": "connectagram.exe"}
 EOF
