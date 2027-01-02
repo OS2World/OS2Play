@@ -1,4 +1,5 @@
 {
+ "powermanga": [["Arrow keys", "Fly"], ["Space or Enter", "Fire"], ["Ctrl", "Take the highlighted upgrade"], ["P", "Pause"], ["Esc", "Quit the game"]],
  "supertux": [["Arrow keys", "Walk, duck"], ["Space", "Jump"], ["Left Ctrl", "Run / shoot"], ["Enter", "Enter a level"], ["Esc", "Menu / pause"]],
  "wizznic": [["Arrows or mouse", "Move the cursor"], ["Left Ctrl", "Grab a brick"], ["Space", "Reset the level"], ["Esc", "Menu"]],
  "wimsudoku": [["Mouse or arrows", "Choose a field"], ["1 - 9", "Enter a number"], ["P", "Pause"], ["R", "Reset"], ["Ctrl+N", "New game"]],

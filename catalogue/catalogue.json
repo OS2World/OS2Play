@@ -1556,6 +1556,38 @@
    ]
   },
   {
+   "id": "powermanga",
+   "title": "Powermanga",
+   "category": "Action",
+   "package": "os2game-powermanga",
+   "version": "0.94.0r1",
+   "description": "Arcade shoot-em-up with 41 levels, upgradeable spaceship and large guardians, by TLK Games.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Powermanga",
+   "controls": [
+    [
+     "Arrow keys",
+     "Fly"
+    ],
+    [
+     "Space or Enter",
+     "Fire"
+    ],
+    [
+     "Ctrl",
+     "Take the highlighted upgrade"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Quit the game"
+    ]
+   ]
+  },
+  {
    "id": "q5go",
    "title": "q5Go",
    "category": "Board",
