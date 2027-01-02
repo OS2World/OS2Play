@@ -1,5 +1,6 @@
 {
  "news": [
+  {"date": "2027-01-02", "title": "SuperTux", "text": "The classic jump and run with Tux the penguin (SuperTux 0.1, Milestone 1), with its world map and level editor."},
   {"date": "2027-01-02", "title": "Minesweeper", "text": "Classic Minesweeper with three board sizes, flags, statistics and high scores."},
   {"date": "2027-01-02", "title": "WimSudoku", "text": "Sudoku with generated puzzles in several levels, hints on mistakes, saving and printing."},
   {"date": "2027-01-02", "title": "Wizznic", "text": "Puzzle game: move bricks next to their twins to clear them, with level packs and a level editor."},

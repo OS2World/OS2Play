@@ -1123,5 +1123,10 @@
   "GAME-SDL-PUZZLE-Wizznic",
   "Puzzle game: move bricks next to their twins to clear them, with level packs and a level editor.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-SuperTux",
+  "The classic jump and run with Tux the penguin (SuperTux 0.1, Milestone 1), with its world map and level editor.",
+  "GPL-2.0-or-later"
  ]
 ]

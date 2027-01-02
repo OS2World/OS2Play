@@ -2138,6 +2138,38 @@
    ]
   },
   {
+   "id": "supertux",
+   "title": "SuperTux",
+   "category": "Action",
+   "package": "os2game-supertux",
+   "version": "0.1.4r1",
+   "description": "The classic jump and run with Tux the penguin (SuperTux 0.1, Milestone 1), with its world map and level editor.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-SuperTux",
+   "controls": [
+    [
+     "Arrow keys",
+     "Walk, duck"
+    ],
+    [
+     "Space",
+     "Jump"
+    ],
+    [
+     "Left Ctrl",
+     "Run / shoot"
+    ],
+    [
+     "Enter",
+     "Enter a level"
+    ],
+    [
+     "Esc",
+     "Menu / pause"
+    ]
+   ]
+  },
+  {
    "id": "suqoku",
    "title": "Suqoku",
    "category": "Puzzle",
