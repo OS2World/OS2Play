@@ -17,6 +17,7 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "pokerth": "GAME-QT-CARDS-PokerTH/data/gfx/gui/misc/windowicon_transparent.png",
     "defendguin": "GAME-SDL-ACTION-Defendguin/defendguin-icon.png",
     "madbomber": "GAME-SDL-ACTION-MadBomber/data/images/icon.png",
     "vectoroids": "GAME-SDL-ACTION-Vectoroids/data/images/icon.png",

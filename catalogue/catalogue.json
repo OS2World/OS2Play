@@ -1616,6 +1616,38 @@
    ]
   },
   {
+   "id": "pokerth",
+   "title": "PokerTH",
+   "category": "Cards",
+   "package": "os2game-pokerth",
+   "version": "2.1.6r1",
+   "description": "Texas Hold'em poker against up to nine computer players, or on the network and the pokerth.net server.",
+   "license": "AGPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-QT-CARDS-PokerTH",
+   "controls": [
+    [
+     "F1",
+     "Fold"
+    ],
+    [
+     "F2",
+     "Check / call"
+    ],
+    [
+     "F3",
+     "Bet / raise"
+    ],
+    [
+     "F4",
+     "All in"
+    ],
+    [
+     "Alt+1",
+     "Start a local game"
+    ]
+   ]
+  },
+  {
    "id": "powermanga",
    "title": "Powermanga",
    "category": "Action",

@@ -1,5 +1,6 @@
 {
  "news": [
+  {"date": "2027-01-02", "title": "PokerTH", "text": "Texas Hold'em poker against up to nine computer players, or on the network and the pokerth.net server."},
   {"date": "2027-01-02", "title": "Defendguin", "text": "A Defender clone with penguins: save them from the alien ships. By Bill Kendrick."},
   {"date": "2027-01-02", "title": "Mad Bomber", "text": "Catch the bombs with your buckets of water, a Kaboom! clone by Bill Kendrick; one or two players."},
   {"date": "2027-01-02", "title": "Vectoroids", "text": "Asteroids-like shooter with vector graphics, by Bill Kendrick (New Breed Software)."},

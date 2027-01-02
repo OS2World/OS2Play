@@ -1,4 +1,5 @@
 {
+ "pokerth": [["F1", "Fold"], ["F2", "Check / call"], ["F3", "Bet / raise"], ["F4", "All in"], ["Alt+1", "Start a local game"]],
  "defendguin": [["Left / Right", "Turn and thrust"], ["Up / Down", "Move"], ["Space", "Fire"], ["Ctrl, Shift or Alt", "Smart bomb"], ["P", "Pause"], ["Esc", "Back / quit"]],
  "madbomber": [["Left / Right or mouse", "Move the buckets"], ["Space", "Start the next round"], ["Esc", "Back / quit"]],
  "vectoroids": [["Left / Right", "Turn"], ["Up", "Thrust"], ["Space", "Fire"], ["Esc", "Back / quit"]],

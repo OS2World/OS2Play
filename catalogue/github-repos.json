@@ -1148,5 +1148,10 @@
   "GAME-SDL-ACTION-Defendguin",
   "A Defender clone with penguins: save them from the alien ships. By Bill Kendrick.",
   "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-QT-CARDS-PokerTH",
+  "Texas Hold'em poker against up to nine computer players, or on the network and the pokerth.net server.",
+  "AGPL-3.0-or-later"
  ]
 ]
