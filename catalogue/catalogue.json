@@ -924,7 +924,7 @@
    "title": "Games Hub",
    "category": "Board",
    "package": "os2game-gameshub",
-   "version": "1.4.0r1",
+   "version": "1.4.0r2",
    "description": "22 games in one window: chess, reversi, draughts, solitaire, Mahjong, sudoku, minesweeper, Sea Battle and more.",
    "license": "MIT",
    "homepage": "https://github.com/OS2World/GAME-QT-BOARD-GamesHub",
@@ -1360,6 +1360,34 @@
     [
      "Left / right click",
      "Uncover / flag"
+    ]
+   ]
+  },
+  {
+   "id": "minesweeper",
+   "title": "Minesweeper",
+   "category": "Board",
+   "package": "os2game-minesweeper",
+   "version": "1.1.8r1",
+   "description": "Classic Minesweeper with three board sizes, flags, statistics and high scores.",
+   "license": "MIT",
+   "homepage": "https://github.com/OS2World/GAME-QT-BOARD-Minesweeper",
+   "controls": [
+    [
+     "Left click",
+     "Open a field"
+    ],
+    [
+     "Right click",
+     "Set a flag"
+    ],
+    [
+     "Both buttons",
+     "Open the neighbours"
+    ],
+    [
+     "F2",
+     "New game"
     ]
    ]
   },
@@ -2298,6 +2326,38 @@
    ]
   },
   {
+   "id": "wimsudoku",
+   "title": "WimSudoku",
+   "category": "Puzzle",
+   "package": "os2game-wimsudoku",
+   "version": "1.0r1",
+   "description": "Sudoku with generated puzzles in several levels, hints on mistakes, saving and printing.",
+   "license": "Unlicense",
+   "homepage": "https://github.com/OS2World/GAME-QT-PUZZLE-WimSudoku",
+   "controls": [
+    [
+     "Mouse or arrows",
+     "Choose a field"
+    ],
+    [
+     "1 - 9",
+     "Enter a number"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "R",
+     "Reset"
+    ],
+    [
+     "Ctrl+N",
+     "New game"
+    ]
+   ]
+  },
+  {
    "id": "windys",
    "title": "Windys",
    "category": "Action",
@@ -2322,6 +2382,34 @@
     [
      "Esc",
      "Quit"
+    ]
+   ]
+  },
+  {
+   "id": "wizznic",
+   "title": "Wizznic",
+   "category": "Puzzle",
+   "package": "os2game-wizznic",
+   "version": "1.0.0r1",
+   "description": "Puzzle game: move bricks next to their twins to clear them, with level packs and a level editor.",
+   "license": "GPL-3.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-PUZZLE-Wizznic",
+   "controls": [
+    [
+     "Arrows or mouse",
+     "Move the cursor"
+    ],
+    [
+     "Left Ctrl",
+     "Grab a brick"
+    ],
+    [
+     "Space",
+     "Reset the level"
+    ],
+    [
+     "Esc",
+     "Menu"
     ]
    ]
   },

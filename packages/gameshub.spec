@@ -4,7 +4,7 @@
 %global __check_files %{nil}
 
 Name:           os2game-gameshub
-Version:        1.4.0r1
+Version:        1.4.0r2
 Release:        3%{?dist}
 Summary:        Games Hub (Qt 6 game for OS/2)
 License:        MIT
@@ -28,9 +28,9 @@ Games Hub for OS/2 and ArcaOS, from the OS2World release.
 %install
 rm -rf %{buildroot} stage
 mkdir -p stage %{buildroot}%{_prefix}/games/os2/gameshub %{buildroot}%{_datadir}/os2play/games
-unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-GamesHub/dist/gameshub-1.4.0r1-os2-qt6.zip" -d stage
+unzip -q -o "D:/Projects/Games/GAME-QT-BOARD-GamesHub/dist/gameshub-1.4.0r2-os2-qt6.zip" -d stage
 find stage -iname 'sdl3*.dll' -exec rm -f {} +
-cp -R stage/gameshub-1.4.0r1/. %{buildroot}%{_prefix}/games/os2/gameshub/
+cp -R stage/gameshub-1.4.0r2/. %{buildroot}%{_prefix}/games/os2/gameshub/
 cat > %{buildroot}%{_datadir}/os2play/games/gameshub.json <<'EOF'
 {"id": "gameshub", "dir": "/@unixroot/usr/games/os2/gameshub", "run": "gameshub.exe"}
 EOF

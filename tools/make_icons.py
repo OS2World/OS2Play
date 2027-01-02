@@ -17,6 +17,9 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "minesweeper": "GAME-QT-BOARD-Minesweeper/resources/images/mine.png",
+    "wimsudoku": "GAME-QT-PUZZLE-WimSudoku/src/resources/images/icon.png",
+    "wizznic": "GAME-SDL-PUZZLE-Wizznic/data/wmicon.png",
     "windys": "GAME-QT-ACTION-Windys/data/Graphics/Icon.png",
     "jag": "GAME-QT-PUZZLE-JAG/src/images/icon256.png",
     "hexglass": "GAME-QT-PUZZLE-HexGlass/resources/logo512x512.xpm",

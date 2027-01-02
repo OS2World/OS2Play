@@ -1108,5 +1108,20 @@
   "GAME-QT-ACTION-Windys",
   "Retro ASCII platform game: fight your way out of a restaurant full of zombies, armed with ketchup.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-QT-BOARD-Minesweeper",
+  "Classic Minesweeper with three board sizes, flags, statistics and high scores.",
+  "MIT"
+ ],
+ [
+  "GAME-QT-PUZZLE-WimSudoku",
+  "Sudoku with generated puzzles in several levels, hints on mistakes, saving and printing.",
+  "Unlicense"
+ ],
+ [
+  "GAME-SDL-PUZZLE-Wizznic",
+  "Puzzle game: move bricks next to their twins to clear them, with level packs and a level editor.",
+  "GPL-3.0-or-later"
  ]
 ]

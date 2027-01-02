@@ -1,5 +1,9 @@
 {
  "news": [
+  {"date": "2027-01-02", "title": "Minesweeper", "text": "Classic Minesweeper with three board sizes, flags, statistics and high scores."},
+  {"date": "2027-01-02", "title": "WimSudoku", "text": "Sudoku with generated puzzles in several levels, hints on mistakes, saving and printing."},
+  {"date": "2027-01-02", "title": "Wizznic", "text": "Puzzle game: move bricks next to their twins to clear them, with level packs and a level editor."},
+  {"date": "2027-01-02", "title": "Games Hub fix", "text": "Every start dealt the same cards and boards; each deal is now random. Select Games Hub and check for an update (press New games? first)."},
   {"date": "2027-01-01", "title": "Windys", "text": "Retro ASCII platform game: fight your way out of a restaurant full of zombies, armed with ketchup."},
   {
    "date": "2027-01-01",

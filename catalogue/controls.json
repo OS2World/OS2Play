@@ -1,4 +1,7 @@
 {
+ "wizznic": [["Arrows or mouse", "Move the cursor"], ["Left Ctrl", "Grab a brick"], ["Space", "Reset the level"], ["Esc", "Menu"]],
+ "wimsudoku": [["Mouse or arrows", "Choose a field"], ["1 - 9", "Enter a number"], ["P", "Pause"], ["R", "Reset"], ["Ctrl+N", "New game"]],
+ "minesweeper": [["Left click", "Open a field"], ["Right click", "Set a flag"], ["Both buttons", "Open the neighbours"], ["F2", "New game"]],
  "windys": [["Arrow keys", "Move / climb ladders"], ["Space", "Throw ketchup"], ["Enter", "Menu"], ["Esc", "Quit"]],
  "jag": [["Mouse", "Swap two neighbouring pieces, choose tools"], ["Esc", "Pause / menu"]],
  "2h4u": [["Arrow keys", "Move / rotate block"], ["Space", "Drop block"], ["Esc", "Pause / menu"]],

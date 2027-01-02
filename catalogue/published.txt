@@ -112,3 +112,6 @@ yape
 zatacka
 zeropoint
 windys
+minesweeper
+wimsudoku
+wizznic
