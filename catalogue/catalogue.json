@@ -730,6 +730,42 @@
    ]
   },
   {
+   "id": "defendguin",
+   "title": "Defendguin",
+   "category": "Action",
+   "package": "os2game-defendguin",
+   "version": "0.0.13r1",
+   "description": "A Defender clone with penguins: save them from the alien ships. By Bill Kendrick.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Defendguin",
+   "controls": [
+    [
+     "Left / Right",
+     "Turn and thrust"
+    ],
+    [
+     "Up / Down",
+     "Move"
+    ],
+    [
+     "Space",
+     "Fire"
+    ],
+    [
+     "Ctrl, Shift or Alt",
+     "Smart bomb"
+    ],
+    [
+     "P",
+     "Pause"
+    ],
+    [
+     "Esc",
+     "Back / quit"
+    ]
+   ]
+  },
+  {
    "id": "donceferino",
    "title": "DonCeferino",
    "category": "Action",

@@ -17,6 +17,7 @@ GAMES = os.path.normpath(os.path.join(ROOT, "..", "..", "Games"))
 SIZE = 128
 
 OWN = {
+    "defendguin": "GAME-SDL-ACTION-Defendguin/defendguin-icon.png",
     "madbomber": "GAME-SDL-ACTION-MadBomber/data/images/icon.png",
     "vectoroids": "GAME-SDL-ACTION-Vectoroids/data/images/icon.png",
     "powermanga": "GAME-SDL-ACTION-Powermanga/powermanga.xpm",

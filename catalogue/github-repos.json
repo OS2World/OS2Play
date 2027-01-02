@@ -1143,5 +1143,10 @@
   "GAME-SDL-ACTION-MadBomber",
   "Catch the bombs with your buckets of water, a Kaboom! clone by Bill Kendrick; one or two players.",
   "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-Defendguin",
+  "A Defender clone with penguins: save them from the alien ships. By Bill Kendrick.",
+  "GPL-2.0-or-later"
  ]
 ]
