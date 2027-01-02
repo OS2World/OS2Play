@@ -1,5 +1,7 @@
 {
  "news": [
+  {"date": "2027-01-02", "title": "Mad Bomber", "text": "Catch the bombs with your buckets of water, a Kaboom! clone by Bill Kendrick; one or two players."},
+  {"date": "2027-01-02", "title": "Vectoroids", "text": "Asteroids-like shooter with vector graphics, by Bill Kendrick (New Breed Software)."},
   {"date": "2027-01-02", "title": "Powermanga", "text": "Arcade shoot-em-up with 41 levels, upgradeable spaceship and large guardians, by TLK Games."},
   {"date": "2027-01-02", "title": "SuperTux", "text": "The classic jump and run with Tux the penguin (SuperTux 0.1, Milestone 1), with its world map and level editor."},
   {"date": "2027-01-02", "title": "Minesweeper", "text": "Classic Minesweeper with three board sizes, flags, statistics and high scores."},

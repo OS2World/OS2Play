@@ -117,3 +117,5 @@ wimsudoku
 wizznic
 supertux
 powermanga
+vectoroids
+madbomber

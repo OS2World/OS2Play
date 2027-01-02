@@ -1320,6 +1320,30 @@
    "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Luola"
   },
   {
+   "id": "madbomber",
+   "title": "MadBomber",
+   "category": "Action",
+   "package": "os2game-madbomber",
+   "version": "0.3.1r1",
+   "description": "Catch the bombs with your buckets of water, a Kaboom! clone by Bill Kendrick; one or two players.",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-MadBomber",
+   "controls": [
+    [
+     "Left / Right or mouse",
+     "Move the buckets"
+    ],
+    [
+     "Space",
+     "Start the next round"
+    ],
+    [
+     "Esc",
+     "Back / quit"
+    ]
+   ]
+  },
+  {
    "id": "meritous",
    "title": "Meritous",
    "category": "Adventure",
@@ -2386,6 +2410,34 @@
     [
      "R",
      "Restart"
+    ]
+   ]
+  },
+  {
+   "id": "vectoroids",
+   "title": "Vectoroids",
+   "category": "Action",
+   "package": "os2game-vectoroids",
+   "version": "1.2.0r1",
+   "description": "Asteroids-like shooter with vector graphics, by Bill Kendrick (New Breed Software).",
+   "license": "GPL-2.0-or-later",
+   "homepage": "https://github.com/OS2World/GAME-SDL-ACTION-Vectoroids",
+   "controls": [
+    [
+     "Left / Right",
+     "Turn"
+    ],
+    [
+     "Up",
+     "Thrust"
+    ],
+    [
+     "Space",
+     "Fire"
+    ],
+    [
+     "Esc",
+     "Back / quit"
     ]
    ]
   },

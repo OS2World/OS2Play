@@ -1133,5 +1133,15 @@
   "GAME-SDL-ACTION-Powermanga",
   "Arcade shoot-em-up with 41 levels, upgradeable spaceship and large guardians, by TLK Games.",
   "GPL-3.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-Vectoroids",
+  "Asteroids-like shooter with vector graphics, by Bill Kendrick (New Breed Software).",
+  "GPL-2.0-or-later"
+ ],
+ [
+  "GAME-SDL-ACTION-MadBomber",
+  "Catch the bombs with your buckets of water, a Kaboom! clone by Bill Kendrick; one or two players.",
+  "GPL-2.0-or-later"
  ]
 ]
